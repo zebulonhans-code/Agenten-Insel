@@ -13,9 +13,10 @@ parallel = true               # alle Inseln gleichzeitig simulieren
 [[insel]]
 name = "Claude"
 anbieter = "anthropic"        # nutzt ANTHROPIC_API_KEY oder `ant auth login`
-modell = "claude-opus-5-5"
+modell = "claude-haiku-5-5"   # günstig; stärker: "claude-opus-5-5"
 api_key_env = "ANTHROPIC_API_KEY"
 effort = "medium"             # low | medium | high | xhigh | max
+fallbacks = false             # Ausweichmodell gibt es nur für Opus/Sonnet/Fable
 
 [[insel]]
 name = "GPT"
