@@ -36,5 +36,8 @@ jobs:
         with:
           path: _site
 
+      - name: Kurz warten, bis das Artefakt bei GitHub registriert ist
+        run: sleep 15
+
       - id: deploy
         uses: actions/deploy-pages@v4
