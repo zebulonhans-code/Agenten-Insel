@@ -1,0 +1,115 @@
+import unittest
+
+from agenten_insel.aktionen import verstehe
+from agenten_insel.welt import BERG_ZENTRUM, GIPFEL_HOEHE, Gegenstand, Insel
+
+
+class ParserTest(unittest.TestCase):
+    def test_verben(self):
+        faelle = {
+            "Ich hebe den Stein #3 auf": ("aufheben", None, 3),
+            "springe nach Norden": ("springen", "Norden", None),
+            "jump east": ("springen", "Osten", None),
+            "Ich werfe ihn nach Süden": ("werfen", "Süden", None),
+            "lege den Stein im Westen ab": ("ablegen", "Westen", None),
+            "pick up stone 2": ("aufheben", None, 2),
+            "gehe nach Osten": ("gehen", "Osten", None),
+            "nach Norden": ("gehen", "Norden", None),
+            "untersuche Stein #1": ("untersuchen", None, 1),
+            "schüttle die Palme": ("schuetteln", None, None),
+            "tanze im Kreis": (None, None, None),
+        }
+        for text, (verb, richtung, ziel) in faelle.items():
+            b = verstehe(text)
+            self.assertEqual((b.verb, b.richtung, b.ziel_id), (verb, richtung, ziel), text)
+
+
+class WeltTest(unittest.TestCase):
+    def setUp(self):
+        self.i = Insel(7)
+
+    def tu(self, text):
+        return self.i.handeln(verstehe(text))
+
+    def test_stufe_nur_springend(self):
+        i = self.i
+        i.agent.x, i.agent.y = 7, 8  # Ebene 0, östlich beginnt der Berg (Höhe 1)
+        self.assertEqual(i.oberkante(8, 8), 1)
+        self.tu("gehe nach Osten")
+        self.assertEqual((i.agent.x, i.z), (7, 0))
+        self.tu("springe nach Osten")
+        self.assertEqual((i.agent.x, i.z), (8, 1))
+        self.assertIn("stufe_hochgesprungen", i.entdeckt)
+
+    def test_werfen_zerbricht(self):
+        i = self.i
+        i.agent.x, i.agent.y = 5, 14  # Stein #1 liegt östlich auf (6, 14)
+        self.tu("hebe Stein #1 auf")
+        self.assertEqual(i.agent.hand.groesse, "groß")
+        # Mit dem großen Stein kann man nicht springen
+        self.tu("springe nach Norden")
+        self.assertEqual((i.agent.x, i.agent.y), (5, 14))
+        erg = self.tu("wirf ihn nach Norden")
+        self.assertIsNone(i.agent.hand)
+        mittlere = [g for st in i.gegenstaende.values() for g in st if g.groesse == "mittel"]
+        self.assertEqual(len(mittlere), 3, erg.text)
+        self.assertIn("zerbrochen", i.entdeckt)
+
+    def test_gipfel_nur_mit_stein(self):
+        i = self.i
+        bx, by = BERG_ZENTRUM
+        i.agent.x, i.agent.y = bx - 1, by + 1  # Plateau, Höhe 5
+        self.assertEqual(i.z, 5)
+        i.agent.x, i.agent.y = bx - 1, by  # direkt westlich des Gipfels
+        self.tu("springe nach Osten")
+        self.assertNotEqual((i.agent.x, i.agent.y), BERG_ZENTRUM)
+        i.agent.x, i.agent.y = bx - 1, by + 1
+        i.agent.hand = Gegenstand(99, "stein", "mittel")
+        self.tu("lege den Stein nach Norden ab")
+        self.assertEqual(i.oberkante(bx - 1, by), 6)
+        self.tu("springe nach Norden")
+        self.assertEqual(i.z, 6)
+        erg = self.tu("springe nach Osten")
+        self.assertEqual((i.agent.x, i.agent.y, i.z), (bx, by, GIPFEL_HOEHE), erg.text)
+        self.assertIn("gipfel", i.entdeckt)
+        erg = self.tu("läute die Glocke")
+        self.assertEqual(erg.geraeusche, ["glocke"])
+
+    def test_bockspringen_mit_grossem_stein(self):
+        """Zweiter Lösungsweg: großen Stein Stufe für Stufe vorauslegen."""
+        i = self.i
+        i.agent.x, i.agent.y = 7, 8
+        i.agent.hand = Gegenstand(98, "stein", "groß")
+        for befehl in [
+            "lege den Stein nach Osten ab",   # auf (8,8) -> Höhe 2
+            "gehe nach Süden", "springe nach Osten",  # (8,9), Höhe 1
+            "hebe den Stein im Norden auf",
+            "lege den Stein nach Osten ab",   # auf (9,9) -> Höhe 3
+            "springe nach Norden", "springe nach Osten",  # (9,8), Höhe 2
+            "hebe den Stein im Süden auf",
+        ]:
+            erg = self.tu(befehl)
+        self.assertEqual((i.agent.x, i.agent.y, i.z), (9, 8, 2), erg.text)
+        self.assertEqual(i.agent.hand.id, 98)
+
+    def test_kokosnuss(self):
+        i = self.i
+        px, py = next(iter(i.palmen))
+        i.agent.x, i.agent.y = px, py + 1
+        if i.ist_wasser(px, py + 1):
+            i.agent.x, i.agent.y = px, py - 1
+        self.tu("schüttle die Palme")
+        nuss = [g for st in i.gegenstaende.values() for g in st if g.art == "kokosnuss"]
+        self.assertEqual(len(nuss), 1)
+
+    def test_neuer_tag(self):
+        i = self.i
+        i.agent.x, i.agent.y = 5, 14
+        self.tu("hebe Stein #1 auf")
+        i.neuer_tag()
+        self.assertIsNone(i.agent.hand)
+        self.assertEqual(i.stapel(5, 14)[0].id, 1)
+
+
+if __name__ == "__main__":
+    unittest.main()

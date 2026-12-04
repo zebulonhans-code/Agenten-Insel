@@ -1,0 +1,50 @@
+# Demo ohne API-Schlüssel.
+# Drei "Zufalls-Agenten" probieren wild herum, ein Skript führt einen möglichen
+# Lösungsweg vor (Stein werfen -> Bruchstück den Berg hinauftragen -> Stufe bauen -> Gipfel).
+# Start:  python -m agenten_insel start --config config.demo.toml --name demo
+
+[simulation]
+tage = 2
+momente_pro_tag = 40
+seed = 7
+welt_zuruecksetzen = false
+notizbuch_max_zeichen = 12000
+parallel = true
+
+[[insel]]
+name = "Skript (Lösungsweg)"
+anbieter = "skript"
+abendnotiz = [
+  "Großen Stein geworfen: er zerbrach in drei kleinere. Eines davon auf den Berg getragen und neben die Spitze gelegt, draufgesprungen, oben! Dort hängt eine Glocke.",
+  "Der Stein liegt noch neben der Spitze. Wieder oben gewesen.",
+]
+aktionen = [
+  [ # Tag 1
+    "gehe nach Osten", "gehe nach Norden", "hebe Stein #1 auf", "wirf den Stein nach Norden",
+    "hebe den Stein im Norden auf",
+    "springe nach Osten", "springe nach Norden", "springe nach Norden", "springe nach Norden",
+    "springe nach Norden", "springe nach Norden", "springe nach Norden",
+    "springe nach Osten", "springe nach Osten", "springe nach Osten", "springe nach Osten", "springe nach Osten", "springe nach Osten",
+    "springe nach Osten",
+    "gehe nach Süden", "lege den Stein nach Osten ab", "springe nach Osten", "springe nach Norden",
+    "läute die Glocke", "läute die Glocke",
+  ],
+  [ # Tag 2: die Welt ist geblieben, der Stein liegt noch oben
+    "springe nach Osten", "springe nach Norden", "springe nach Osten",
+    "springe nach Norden", "springe nach Norden", "springe nach Norden", "springe nach Norden", "springe nach Norden", "springe nach Norden",
+    "springe nach Osten", "springe nach Osten", "springe nach Osten", "springe nach Osten", "springe nach Osten", "springe nach Osten",
+    "gehe nach Süden", "springe nach Osten", "springe nach Norden", "läute die Glocke",
+  ],
+]
+
+[[insel]]
+name = "Zufall A"
+anbieter = "zufall"
+
+[[insel]]
+name = "Zufall B"
+anbieter = "zufall"
+
+[[insel]]
+name = "Zufall C"
+anbieter = "zufall"

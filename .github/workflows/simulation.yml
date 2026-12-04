@@ -1,0 +1,81 @@
+# Startet die Simulation auf GitHub – bedienbar vom Handy aus:
+# Repository > Actions > "Simulation starten" > "Run workflow".
+# Die API-Schlüssel liegen als Secrets im Repository (Settings > Secrets and variables > Actions).
+# Inseln, für die kein Schlüssel hinterlegt ist, werden übersprungen.
+name: Simulation starten
+
+on:
+  workflow_dispatch:
+    inputs:
+      tage:
+        description: "Wie viele Tage simulieren?"
+        default: "1"
+      lauf:
+        description: "Name des Laufs (gleicher Name = dort weiterspielen)"
+        default: "insel"
+      momente:
+        description: "Momente pro Tag (nur beim ersten Start eines Laufs)"
+        default: "40"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: simulation
+  cancel-in-progress: false
+
+jobs:
+  simulation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Abhängigkeiten installieren
+        run: pip install -r requirements.txt
+
+      - name: Simulieren
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          LAUF_EINGABE: ${{ inputs.lauf }}
+          TAGE_EINGABE: ${{ inputs.tage }}
+          MOMENTE_EINGABE: ${{ inputs.momente }}
+        run: |
+          LAUF=$(printf '%s' "$LAUF_EINGABE" | tr -cd 'a-zA-Z0-9_-')
+          TAGE=$(printf '%s' "$TAGE_EINGABE" | tr -cd '0-9')
+          MOMENTE=$(printf '%s' "$MOMENTE_EINGABE" | tr -cd '0-9')
+          LAUF=${LAUF:-insel}; TAGE=${TAGE:-1}; MOMENTE=${MOMENTE:-40}
+          echo "LAUF=$LAUF" >> "$GITHUB_ENV"
+          if [ -f "runs/$LAUF/meta.json" ]; then
+            echo "Lauf '$LAUF' gibt es schon – spiele $TAGE weitere Tag(e)."
+            python -m agenten_insel weiter --lauf "runs/$LAUF" --tage "$TAGE" --nur-mit-schluessel
+          else
+            echo "Neuer Lauf '$LAUF' mit $TAGE Tag(en) zu je $MOMENTE Momenten."
+            sed -i "s/^momente_pro_tag = [0-9]*/momente_pro_tag = $MOMENTE/" config.toml
+            python -m agenten_insel start --name "$LAUF" --tage "$TAGE" --nur-mit-schluessel
+          fi
+
+      - name: Ergebnisse ins Repository speichern
+        if: always()
+        run: |
+          python -m agenten_insel index
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f runs/
+          git commit -m "Simulation: ${LAUF:-insel}" || { echo "Nichts Neues zu speichern."; exit 0; }
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+
+  viewer:
+    needs: simulation
+    if: always()
+    uses: ./.github/workflows/pages.yml

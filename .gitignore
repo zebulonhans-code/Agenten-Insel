@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+# Eigene Läufe nicht einchecken – nur die Demo
+runs/*
+!runs/demo/
+!runs/index.json
