@@ -67,13 +67,17 @@ async function oeffneLauf(name) {
   history.replaceState(null, "", "?lauf=" + encodeURIComponent(name));
   const main = $("#inseln");
   main.innerHTML = "";
+  $("#hinweis-demo").hidden = name !== "demo";
   zustand.inseln = zustand.meta.inseln.map((info, i) => {
     const el = $("#insel-vorlage").content.firstElementChild.cloneNode(true);
     main.appendChild(el);
     const farbe = FARBEN[i % FARBEN.length];
     $(".farbe", el).style.background = farbe;
     $(".name", el).textContent = info.name;
-    $(".modell", el).textContent = `${info.anbieter || ""} · ${info.modell || ""}`;
+    $(".modell", el).textContent =
+      info.anbieter === "zufall" ? "keine KI – würfelt einfach Handlungen" :
+      info.anbieter === "skript" ? "keine KI – spielt einen festen Lösungsweg ab" :
+      `${info.anbieter || ""} · ${info.modell || ""}`;
     const insel = { info, el, farbe, eintraege: [], ordnungen: [], canvas: $("canvas", el) };
     $(".btn-notizbuch", el).onclick = () => zeigeNotizbuch(insel);
     $(".btn-verlauf", el).onclick = () => zeigeVerlauf(insel);

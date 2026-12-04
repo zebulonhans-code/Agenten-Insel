@@ -139,12 +139,36 @@ class ZufallGespraech(Gespraech):
         super().__init__(system)
         self.rng = random.Random(cfg.get("seed"))
         self.verzoegerung = float(cfg.get("verzoegerung", 0))
+        self.letzte_aktion: str | None = None
+        self.erlebt: list[tuple[str, str]] = []  # (Handlung, Ergebnis)
+
+    def _merke_ergebnis(self, text: str) -> None:
+        if self.letzte_aktion and text.startswith("Ergebnis: "):
+            ergebnis = text[len("Ergebnis: "):].split("\n", 1)[0]
+            self.erlebt.append((self.letzte_aktion, ergebnis))
 
     def sende(self, text: str) -> str:
         if self.verzoegerung:
             time.sleep(self.verzoegerung)
+        self._merke_ergebnis(text)
         if "Notizbuch" in text and "Sonne geht unter" in text:
-            return json.dumps({"notiz": f"Heute bin ich herumgelaufen. Zufallszahl des Tages: {self.rng.randint(1, 99)}."})
+            geklappt = [(a, e) for a, e in self.erlebt
+                        if not any(w in e for w in ("Nichts passiert", "nicht", "Leere", "leer", "kein", "zu weit", "zu hoch"))]
+            zeilen = [f"Heute habe ich {len(self.erlebt)} Dinge ausprobiert."]
+            if geklappt:
+                zeilen.append("Was funktioniert hat:")
+                gesehen = set()
+                for a, e in geklappt:
+                    verb = a.split()[0]
+                    if verb in gesehen:
+                        continue
+                    gesehen.add(verb)
+                    zeilen.append(f"- »{a}«: {e}")
+                    if len(gesehen) >= 4:
+                        break
+            else:
+                zeilen.append("Nichts davon hat richtig funktioniert.")
+            return json.dumps({"notiz": "\n".join(zeilen)}, ensure_ascii=False)
         verb = self.rng.choice(self.VERBEN)
         teile = [verb]
         if verb in ("hebe", "untersuche") and "#" in text and self.rng.random() < 0.7:
@@ -155,10 +179,8 @@ class ZufallGespraech(Gespraech):
             teile.append(self.rng.choice(self.RICHTUNGEN))
         if verb == "hebe":
             teile.append("auf")
-        notiz = None
-        if self.rng.random() < 0.08:
-            notiz = "Ich habe etwas versucht: " + " ".join(teile)
-        return json.dumps({"gedanke": "Mal sehen, was passiert.", "aktion": " ".join(teile), "notiz": notiz}, ensure_ascii=False)
+        self.letzte_aktion = " ".join(teile)
+        return json.dumps({"gedanke": "(würfelt eine Handlung)", "aktion": self.letzte_aktion, "notiz": None}, ensure_ascii=False)
 
 
 class SkriptGespraech(Gespraech):
