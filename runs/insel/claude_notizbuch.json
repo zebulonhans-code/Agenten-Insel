@@ -1,0 +1,54 @@
+[
+ {
+  "tag": 1,
+  "text": "Tag 1: Ich bin auf einer Sandinsel erwacht, bei (4, 15). Im Westen liegt Wasser. Im Nordosten, bei (6, 14), liegt ein großer Stein (#1). Im Nordosten ragt ein gestufter Felsberg auf, Spitze bei (13, 8)."
+ },
+ {
+  "tag": 1,
+  "text": "Der Stein #1 bei (6, 14) ist eine Stufe hoch und lässt sich nicht einfach besteigen. Ich muss ihn umgehen. Palme bei (7, 12)."
+ },
+ {
+  "tag": 1,
+  "text": "Bei (7, 12) steht eine Palme mit Nüssen in der Krone. Ich stehe darunter bei (7, 13)."
+ },
+ {
+  "tag": 1,
+  "text": "Die Palme bei (7, 12) ist fest verwurzelt. Schütteln bringt nichts. Im Osten, bei (8, 13), gibt es einen Fels, eine Stufe hoch."
+ },
+ {
+  "tag": 1,
+  "text": "Der Fels im Osten ist zu glatt zum Klettern."
+ },
+ {
+  "tag": 1,
+  "text": "Stein #3 bei (10, 15), eine Stufe hoch, ist wie Stein #1 nicht zu besteigen. Palme bei (12, 16) im Südosten."
+ },
+ {
+  "tag": 1,
+  "text": "Palme bei (12, 16) mit Nüssen in der Krone, aber unerreichbar. Im Süden beginnt der Strand, das Meer liegt weiter südlich."
+ },
+ {
+  "tag": 1,
+  "text": "Tag 1, Mittag. Ich bin am Strand südlich der Gras-Ebene. Im Süden liegt das Meer, bei (10, 19) beginnt das Wasser. Palmen bei (7, 12), (12, 16) und (9, 18) tragen Nüsse, aber ich komme nicht an sie heran. Steine: #1 bei (6, 14) und #3 bei (10, 15) sind jeweils eine Stufe hoch und nicht besteigbar. Stein #2 bei (5, 9) habe ich noch nicht untersucht. Der gestufte Felsberg im Nordosten, Spitze bei (13, 8), ist noch unerforscht."
+ },
+ {
+  "tag": 1,
+  "text": "Tag 1, Mittag. Ich stehe am Strand bei (10, 18). Im Süden beginnt das Meer, bei (10, 19). Palmen mit Nüssen stehen bei (7, 12), (9, 18) und (12, 16), ich komme nicht an sie heran. Stein #1 (6, 14) und Stein #3 (10, 15) sind je eine Stufe hoch und nicht besteigbar. Stein #2 (5, 9) ist noch unerforscht. Der Felsberg im Nordosten, Spitze bei (13, 8), ist ebenfalls unerforscht."
+ },
+ {
+  "tag": 1,
+  "text": "Tag 1, Mittag. Ich stand am Strand bei (10, 18). Im Süden beginnt das Meer. Palmen mit Nüssen stehen bei (7, 12), (9, 18) und (12, 16), ich komme nicht an sie heran. Stein #1 (6, 14) und Stein #3 (10, 15) sind je eine Stufe hoch und nicht besteigbar. Stein #2 (5, 9) und der Felsberg im Nordosten sind noch unerforscht."
+ },
+ {
+  "tag": 1,
+  "text": "Tag 1, Abend. Stein #2 bei (5, 9) ist eine Stufe hoch und lässt sich nicht besteigen, wie die Steine #1 und #3. Alle drei Steine sind also Hindernisse. Die Palme bei (7, 12) hat Nüsse, ist aber fest verwurzelt. Der Felsberg im Nordosten (Spitze bei (13, 8)) bleibt unerforscht."
+ },
+ {
+  "tag": 1,
+  "text": "Tag 1, Ende. Ich stehe bei (4, 7) im Norden der Insel. Hier gibt es viel Gras, Sand im Westen und Norden, Wasser im Westen und Süden. Palmen mit Nüssen: (7, 12) und (12, 16) und (9, 18), alle fest verwurzelt, keine Nuss erreicht. Palme bei (3, 5), noch nicht untersucht. Steine #1 (6, 14), #2 (5, 9) und #3 (10, 15) sind je eine Stufe hoch und lassen sich nicht besteigen. Der Felsberg im Osten, Spitze bei (13, 8), ist unerforscht; der Fels bei (8, 13) ist zu glatt zum Klettern."
+ },
+ {
+  "tag": 1,
+  "text": "Tag 1, Sonnenuntergang. Ich stehe bei (4, 6) auf Sand, im Norden der Insel. Im Norden und Westen ist Wasser nahe, im Osten liegt Gras. Palme bei (3, 5), noch nicht untersucht; Palmen mit Nüssen bei (7, 12), (12, 16) und (9, 18) sind fest verwurzelt und unerreichbar. Steine #1 (6, 14), #2 (5, 9) und #3 (10, 15) sind je eine Stufe hoch und lassen sich nicht besteigen. Der glatte Fels bei (8, 13) und der Felsberg im Osten (Spitze bei (13, 8)) sind unerforscht. Morgen: zuerst die Palme bei (3, 5) untersuchen und nach herabgefallenen Nüssen suchen."
+ }
+]
