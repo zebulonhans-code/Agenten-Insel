@@ -18,6 +18,11 @@ class ParserTest(unittest.TestCase):
             "untersuche Stein #1": ("untersuchen", None, 1),
             "schüttle die Palme": ("schuetteln", None, None),
             "tanze im Kreis": (None, None, None),
+            "Ich packe den Stamm der Palme im Norden mit beiden Armen und schüttle kräftig.": ("schuetteln", "Norden", None),
+            "Ich gehe nach Norden zum Stamm der Palme und rüttle daran, damit die Nüsse herunterfallen.": ("schuetteln", "Norden", None),
+            "Ich gehe nach Osten, um den Stein #1 zu untersuchen.": ("gehen", "Osten", 1),
+            "Ich hebe Stein #2 auf und werfe ihn nach Süden.": ("aufheben", "Süden", 2),
+            "Ich blicke aufs Meer im Süden.": ("untersuchen", "Süden", None),
         }
         for text, (verb, richtung, ziel) in faelle.items():
             b = verstehe(text)

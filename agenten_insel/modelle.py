@@ -22,7 +22,9 @@ import json
 
 
 class ModellFehler(RuntimeError):
-    pass
+    def __init__(self, text: str, ueberlastet: bool = False):
+        super().__init__(text)
+        self.ueberlastet = ueberlastet  # Ratenlimit/Überlastung: abwarten lohnt sich
 
 
 class Gespraech:
@@ -77,7 +79,8 @@ class AnthropicGespraech(Gespraech):
                 antwort = self.client.messages.create(**params)
         except self._anthropic.APIError as e:
             self.verlauf.pop()
-            raise ModellFehler(f"Anthropic-Fehler: {e}") from e
+            status = getattr(e, "status_code", None)
+            raise ModellFehler(f"Anthropic-Fehler: {e}", ueberlastet=status in (429, 500, 502, 503, 504, 529)) from e
         # Antwortblöcke (auch Denkblöcke) unverändert weitergeben
         self.verlauf.append({"role": "assistant", "content": antwort.content})
         if antwort.stop_reason == "refusal":
@@ -104,6 +107,8 @@ class OpenAIGespraech(Gespraech):
         kwargs["api_key"] = (os.environ.get(key_env) if key_env else None) or "kein-schluessel"
         if cfg.get("base_url"):
             kwargs["base_url"] = cfg["base_url"]
+        kwargs["max_retries"] = int(cfg.get("wiederholungen", 4))  # 429/503 automatisch wiederholen
+        kwargs["timeout"] = float(cfg.get("timeout", 180))
         try:
             self.client = openai.OpenAI(**kwargs)
         except openai.OpenAIError as e:
@@ -118,7 +123,8 @@ class OpenAIGespraech(Gespraech):
             antwort = self.client.chat.completions.create(model=self.modell, messages=self.verlauf, **self.extra)
         except self._openai.OpenAIError as e:
             self.verlauf.pop()
-            raise ModellFehler(f"API-Fehler ({self.modell}): {e}") from e
+            status = getattr(e, "status_code", None)
+            raise ModellFehler(f"API-Fehler ({self.modell}): {e}", ueberlastet=status in (429, 500, 502, 503, 504)) from e
         inhalt = antwort.choices[0].message.content or ""
         self.verlauf.append({"role": "assistant", "content": inhalt})
         return inhalt
