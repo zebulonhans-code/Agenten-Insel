@@ -32,6 +32,7 @@ VERBEN: dict[str, list[str]] = {
         "untersuch", "betracht", "anseh", "ansieh", "sieh", "seh", "schau", "umschau", "umseh", "guck", "beobacht",
         "pruf", "inspect", "examine", "look", "observe", "check", "studier", "tast", "fuhl", "beruhr", "touch",
         "erkund", "explore", "lausch", "horch", "hor", "listen", "riech", "smell",
+        "blick", "starr", "bewunder", "genies", "watch", "stare", "gaze",
     ],
     "warten": ["wart", "ruh", "ausruh", "schlaf", "sitz", "verweil", "wait", "rest", "sleep", "idle", "nichts", "pause", "medit"],
     "gehen": [
@@ -113,25 +114,35 @@ def verstehe(text: str) -> Befehl:
         if b.ziel_art:
             break
 
-    # Verb: erstes Wort, das mit einem bekannten Wortanfang beginnt.
-    # Ganz kurze Stämme ("go", "ess", "set", ...) müssen exakt oder mit typischer Endung passen.
+    # Verb suchen – nur im Hauptsatz (Nebensätze wie "um ... zu" beschreiben nur die Absicht).
+    hauptsatz = re.split(r",?\s+(?:um|damit|sodass|so dass|weil|denn|in order to|so that|because)\s", b.text, maxsplit=1, flags=re.I)[0]
+    gefunden: list[tuple[str, str, str]] = []  # (verb, wort, stamm)
     kurz_ok = re.compile(r"^(?:e|en|e?st|t|et|ing|s|ed)?$")
-    for w in woerter:
+    for w in _woerter(hauptsatz):
         if w.isdigit() or any(w in f for f in RICHTUNGSWOERTER.values()):
             continue
+        treffer = None
         for verb in _VERB_REIHENFOLGE:
             for stamm in VERBEN[verb]:
                 if w.startswith(stamm):
                     rest = w[len(stamm):]
                     if len(stamm) <= 3 and not kurz_ok.match(rest):
                         continue
-                    b.verb = verb
-                    b.roh_verb = w
+                    treffer = (verb, w, stamm)
                     break
-            if b.verb:
+            if treffer:
                 break
-        if b.verb:
-            break
+        if treffer:
+            gefunden.append(treffer)
+    # Mehrere Verben ("ich gehe hin und rüttle daran", "ich packe den Stamm und schüttle"):
+    # Hinbewegen und bloßes Anfassen sind dann nur Vorbereitung – die eigentliche Handlung zählt.
+    schwach = {"pack", "greif", "ergreif", "halt", "hold", "grab", "trag", "carry"}
+    if len(gefunden) > 1:
+        kern = [g for g in gefunden if g[0] != "gehen" and not (g[0] == "aufheben" and g[2] in schwach)]
+        if kern:
+            gefunden = kern
+    if gefunden:
+        b.verb, b.roh_verb = gefunden[0][0], gefunden[0][1]
 
     if b.verb is None and woerter:
         b.roh_verb = woerter[0]

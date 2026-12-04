@@ -169,10 +169,13 @@ class InselLauf:
             except ModellFehler as e:
                 fehler_in_folge += 1
                 self.log({"typ": "fehler", "tag": tag, "schritt": schritt, "fehler": str(e)})
-                if fehler_in_folge >= 5:
-                    self.log({"typ": "abbruch", "tag": tag, "schritt": schritt, "fehler": "Fünf Modellfehler in Folge – Tag abgebrochen."})
+                # Bei Überlastung/Ratenlimit geduldig warten, bei echten Fehlern schnell aufgeben
+                grenze = 8 if e.ueberlastet else 3
+                if fehler_in_folge >= grenze:
+                    self.log({"typ": "abbruch", "tag": tag, "schritt": schritt,
+                              "fehler": f"{grenze} Modellfehler in Folge – Tag abgebrochen."})
                     break
-                time.sleep(min(60, 5 * 2 ** fehler_in_folge))
+                time.sleep(min(120, 15 * fehler_in_folge) if e.ueberlastet else 5)
                 continue
             antwort = lies_antwort(roh)
             aktion = str(antwort.get("aktion") or "")

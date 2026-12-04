@@ -30,7 +30,7 @@ anbieter = "openai_kompatibel"
 modell = "gemini-3.8-flash"
 base_url = "https://generativelanguage.googleapis.com/v1beta/openai/"
 api_key_env = "GEMINI_API_KEY"
-pause_sekunden = 6            # Gratis-Kontingent erlaubt nur wenige Anfragen pro Minute
+pause_sekunden = 12           # Gratis-Kontingent erlaubt nur wenige Anfragen pro Minute
 
 [[insel]]
 name = "Mistral"

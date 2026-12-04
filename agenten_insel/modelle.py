@@ -22,7 +22,9 @@ import json
 
 
 class ModellFehler(RuntimeError):
-    pass
+    def __init__(self, text: str, ueberlastet: bool = False):
+        super().__init__(text)
+        self.ueberlastet = ueberlastet  # Ratenlimit/Überlastung: abwarten lohnt sich
 
 
 class Gespraech:
@@ -77,7 +79,8 @@ class AnthropicGespraech(Gespraech):
                 antwort = self.client.messages.create(**params)
         except self._anthropic.APIError as e:
             self.verlauf.pop()
-            raise ModellFehler(f"Anthropic-Fehler: {e}") from e
+            status = getattr(e, "status_code", None)
+            raise ModellFehler(f"Anthropic-Fehler: {e}", ueberlastet=status in (429, 500, 502, 503, 504, 529)) from e
         # Antwortblöcke (auch Denkblöcke) unverändert weitergeben
         self.verlauf.append({"role": "assistant", "content": antwort.content})
         if antwort.stop_reason == "refusal":
@@ -104,6 +107,8 @@ class OpenAIGespraech(Gespraech):
         kwargs["api_key"] = (os.environ.get(key_env) if key_env else None) or "kein-schluessel"
         if cfg.get("base_url"):
             kwargs["base_url"] = cfg["base_url"]
+        kwargs["max_retries"] = int(cfg.get("wiederholungen", 4))  # 429/503 automatisch wiederholen
+        kwargs["timeout"] = float(cfg.get("timeout", 180))
         try:
             self.client = openai.OpenAI(**kwargs)
         except openai.OpenAIError as e:
@@ -118,7 +123,8 @@ class OpenAIGespraech(Gespraech):
             antwort = self.client.chat.completions.create(model=self.modell, messages=self.verlauf, **self.extra)
         except self._openai.OpenAIError as e:
             self.verlauf.pop()
-            raise ModellFehler(f"API-Fehler ({self.modell}): {e}") from e
+            status = getattr(e, "status_code", None)
+            raise ModellFehler(f"API-Fehler ({self.modell}): {e}", ueberlastet=status in (429, 500, 502, 503, 504)) from e
         inhalt = antwort.choices[0].message.content or ""
         self.verlauf.append({"role": "assistant", "content": inhalt})
         return inhalt
@@ -139,12 +145,36 @@ class ZufallGespraech(Gespraech):
         super().__init__(system)
         self.rng = random.Random(cfg.get("seed"))
         self.verzoegerung = float(cfg.get("verzoegerung", 0))
+        self.letzte_aktion: str | None = None
+        self.erlebt: list[tuple[str, str]] = []  # (Handlung, Ergebnis)
+
+    def _merke_ergebnis(self, text: str) -> None:
+        if self.letzte_aktion and text.startswith("Ergebnis: "):
+            ergebnis = text[len("Ergebnis: "):].split("\n", 1)[0]
+            self.erlebt.append((self.letzte_aktion, ergebnis))
 
     def sende(self, text: str) -> str:
         if self.verzoegerung:
             time.sleep(self.verzoegerung)
+        self._merke_ergebnis(text)
         if "Notizbuch" in text and "Sonne geht unter" in text:
-            return json.dumps({"notiz": f"Heute bin ich herumgelaufen. Zufallszahl des Tages: {self.rng.randint(1, 99)}."})
+            geklappt = [(a, e) for a, e in self.erlebt
+                        if not any(w in e for w in ("Nichts passiert", "nicht", "Leere", "leer", "kein", "zu weit", "zu hoch"))]
+            zeilen = [f"Heute habe ich {len(self.erlebt)} Dinge ausprobiert."]
+            if geklappt:
+                zeilen.append("Was funktioniert hat:")
+                gesehen = set()
+                for a, e in geklappt:
+                    verb = a.split()[0]
+                    if verb in gesehen:
+                        continue
+                    gesehen.add(verb)
+                    zeilen.append(f"- »{a}«: {e}")
+                    if len(gesehen) >= 4:
+                        break
+            else:
+                zeilen.append("Nichts davon hat richtig funktioniert.")
+            return json.dumps({"notiz": "\n".join(zeilen)}, ensure_ascii=False)
         verb = self.rng.choice(self.VERBEN)
         teile = [verb]
         if verb in ("hebe", "untersuche") and "#" in text and self.rng.random() < 0.7:
@@ -155,10 +185,8 @@ class ZufallGespraech(Gespraech):
             teile.append(self.rng.choice(self.RICHTUNGEN))
         if verb == "hebe":
             teile.append("auf")
-        notiz = None
-        if self.rng.random() < 0.08:
-            notiz = "Ich habe etwas versucht: " + " ".join(teile)
-        return json.dumps({"gedanke": "Mal sehen, was passiert.", "aktion": " ".join(teile), "notiz": notiz}, ensure_ascii=False)
+        self.letzte_aktion = " ".join(teile)
+        return json.dumps({"gedanke": "(würfelt eine Handlung)", "aktion": self.letzte_aktion, "notiz": None}, ensure_ascii=False)
 
 
 class SkriptGespraech(Gespraech):

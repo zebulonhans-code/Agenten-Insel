@@ -1,5 +1,5 @@
 # Demo ohne API-Schlüssel.
-# Drei "Zufalls-Agenten" probieren wild herum, ein Skript führt einen möglichen
+# Drei "Würfel-Puppen" (keine KI) probieren zufällig herum, ein Skript führt einen möglichen
 # Lösungsweg vor (Stein werfen -> Bruchstück den Berg hinauftragen -> Stufe bauen -> Gipfel).
 # Start:  python -m agenten_insel start --config config.demo.toml --name demo
 
@@ -38,13 +38,13 @@ aktionen = [
 ]
 
 [[insel]]
-name = "Zufall A"
+name = "Würfel-Puppe A"
 anbieter = "zufall"
 
 [[insel]]
-name = "Zufall B"
+name = "Würfel-Puppe B"
 anbieter = "zufall"
 
 [[insel]]
-name = "Zufall C"
+name = "Würfel-Puppe C"
 anbieter = "zufall"

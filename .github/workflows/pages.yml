@@ -6,7 +6,6 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
-  workflow_call:
 
 permissions:
   contents: read
@@ -25,8 +24,6 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v6
-        with:
-          ref: main  # nach einer Simulation den frisch gespeicherten Stand nehmen
 
       - name: Seite zusammenstellen
         run: |
@@ -38,6 +35,9 @@ jobs:
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
+
+      - name: Kurz warten, bis das Artefakt bei GitHub registriert ist
+        run: sleep 15
 
       - id: deploy
         uses: actions/deploy-pages@v4
