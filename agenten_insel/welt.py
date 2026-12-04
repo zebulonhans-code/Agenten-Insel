@@ -621,6 +621,18 @@ class Insel:
         a = self.agent
         neu: list[str] = []
         if (a.x, a.y) != self.glocke and abs(self.glocke[0] - a.x) + abs(self.glocke[1] - a.y) > 0:
+            harter_untergrund = any(self.stapel(*self._ziel_feld(r)) and self.stapel(*self._ziel_feld(r))[-1].art == "stein"
+                                    for r in RICHTUNGEN) or any(
+                self.typ[y][x] == "fels" for x, y in (self._ziel_feld(r) for r in RICHTUNGEN) if not self.ist_wasser(x, y))
+            if a.hand is not None and a.hand.art == "kokosnuss":
+                if a.hand.offen:
+                    return Ergebnis(f"{a.hand.name} ist schon offen.", "laeuten")
+                if harter_untergrund:
+                    a.hand.offen = True
+                    self._entdecke("kokosnuss_geknackt", neu)
+                    return Ergebnis(f"Du schlägst {a.hand.name} kräftig gegen den harten Stein. Knack! Die Schale platzt auf, süßlicher Saft tropft heraus.",
+                                    "laeuten", neu)
+                return Ergebnis(f"Du schlägst {a.hand.name} gegen den Boden, aber der ist zu weich. Die Schale hält.", "laeuten")
             if a.hand is not None and a.hand.art == "stein":
                 return Ergebnis("Du schlägst Stein auf Stein. Es klackt.", "laeuten")
             return Ergebnis("Du klatschst in die Hände. Das Geräusch verliert sich im Wind.", "laeuten")

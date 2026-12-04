@@ -68,6 +68,7 @@ class Befehl:
     richtung: str | None = None
     ziel_id: int | None = None
     ziel_art: str | None = None
+    gegen: bool = False  # "schlage X gegen Y"
 
 
 def _norm(s: str) -> str:
@@ -143,6 +144,10 @@ def verstehe(text: str) -> Befehl:
             gefunden = kern
     if gefunden:
         b.verb, b.roh_verb = gefunden[0][0], gefunden[0][1]
+        # "Ich setze/lege mich hin" ist Ausruhen, kein Absetzen
+        if b.verb == "ablegen" and re.search(r"\b(mich|myself|me down)\b", hauptsatz, re.I):
+            b.verb = "warten"
+    b.gegen = bool(re.search(r"\b(gegen|an|auf|against|on)\b", hauptsatz, re.I))
 
     if b.verb is None and woerter:
         b.roh_verb = woerter[0]

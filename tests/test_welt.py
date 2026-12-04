@@ -107,6 +107,18 @@ class WeltTest(unittest.TestCase):
         nuss = [g for st in i.gegenstaende.values() for g in st if g.art == "kokosnuss"]
         self.assertEqual(len(nuss), 1)
 
+    def test_kokosnuss_an_stein_knacken(self):
+        i = self.i
+        i.agent.x, i.agent.y = 5, 14  # Stein #1 liegt östlich
+        i.agent.hand = Gegenstand(97, "kokosnuss")
+        self.assertIn("steinhart", self.tu("Ich öffne die Kokosnuss und trinke").text)
+        self.tu("Ich schlage Kokosnuss #97 gegen Stein #1, um die Schale zu knacken.")
+        self.assertTrue(i.agent.hand.offen)
+        self.assertIn("Köstlich", self.tu("Ich trinke die Milch").text)
+
+    def test_hinsetzen_ist_ausruhen(self):
+        self.assertEqual(verstehe("Ich setze mich in den Schatten der Palme.").verb, "warten")
+
     def test_neuer_tag(self):
         i = self.i
         i.agent.x, i.agent.y = 5, 14
