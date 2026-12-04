@@ -32,11 +32,11 @@ button:hover { border-color: var(--akzent); }
 .live { color: var(--leise); }
 .zeitleiste { flex: 1 1 320px; display: flex; align-items: center; gap: 10px; }
 .zeitleiste input { flex: 1; accent-color: var(--akzent); }
-#zeit { min-width: 150px; font-variant-numeric: tabular-nums; color: var(--akzent); }
+#zeit { min-width: 130px; font-variant-numeric: tabular-nums; color: var(--akzent); }
 
 #inseln {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(520px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(520px, 100%), 1fr));
   gap: 16px; padding: 16px;
 }
 .insel {
@@ -79,3 +79,15 @@ dialog::backdrop { background: rgba(0, 0, 0, .6); }
 .tag-titel { color: var(--akzent); font-weight: 600; margin: 14px 0 4px; }
 .verlauf-eintrag { border-left: 2px solid var(--rand); padding: 4px 10px; margin: 6px 0; }
 .verlauf-eintrag .nr { color: var(--leise); font-size: 11px; }
+
+@media (max-width: 640px) {
+  header { position: static; padding: 8px 10px; gap: 8px 12px; }
+  #inseln { padding: 8px; gap: 10px; }
+  .insel { padding: 8px; }
+  .kopf { flex-wrap: wrap; }
+  .werte { margin-left: 0; text-align: left; width: 100%; }
+  .zeile { grid-template-columns: 64px 1fr; }
+  .steuerung button { padding: 6px 12px; }
+  #uebersicht { padding: 0 8px 20px; overflow-x: auto; }
+  th, td { padding: 5px 6px; font-size: 12px; }
+}

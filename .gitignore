@@ -5,3 +5,4 @@ __pycache__/
 # Eigene Läufe nicht einchecken – nur die Demo
 runs/*
 !runs/demo/
+!runs/index.json

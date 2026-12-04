@@ -47,8 +47,8 @@ class AnthropicGespraech(Gespraech):
             raise ModellFehler("Bitte 'pip install anthropic' ausführen.") from e
         self._anthropic = anthropic
         kwargs = {}
-        if cfg.get("api_key_env"):
-            kwargs["api_key"] = os.environ.get(cfg["api_key_env"])
+        if cfg.get("api_key_env") and os.environ.get(cfg["api_key_env"]):
+            kwargs["api_key"] = os.environ[cfg["api_key_env"]]
         try:
             self.client = anthropic.Anthropic(**kwargs)
         except anthropic.AnthropicError as e:

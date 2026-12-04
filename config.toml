@@ -14,6 +14,7 @@ parallel = true               # alle Inseln gleichzeitig simulieren
 name = "Claude"
 anbieter = "anthropic"        # nutzt ANTHROPIC_API_KEY oder `ant auth login`
 modell = "claude-opus-5-5"
+api_key_env = "ANTHROPIC_API_KEY"
 effort = "medium"             # low | medium | high | xhigh | max
 
 [[insel]]
@@ -28,6 +29,7 @@ anbieter = "openai_kompatibel"
 modell = "gemini-3.8-flash"
 base_url = "https://generativelanguage.googleapis.com/v1beta/openai/"
 api_key_env = "GEMINI_API_KEY"
+pause_sekunden = 6            # Gratis-Kontingent erlaubt nur wenige Anfragen pro Minute
 
 [[insel]]
 name = "Mistral"

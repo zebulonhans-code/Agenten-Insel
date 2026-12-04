@@ -14,7 +14,25 @@ Was sie herausfinden können (aber nicht gesagt bekommen):
 
 ![Viewer](docs/viewer.png)
 
-## Schnellstart
+## Nur mit dem Handy (ohne Computer)
+
+Die Simulation läuft dann bei GitHub, der Viewer ist eine normale Webseite.
+
+1. **Schlüssel holen**, z. B. kostenlos für Gemini: <https://aistudio.google.com/apikey> → »API-Schlüssel erstellen« → kopieren.
+2. **Schlüssel bei GitHub hinterlegen:**
+   <https://github.com/zebulonhans-code/Agenten-Insel/settings/secrets/actions/new> →
+   Name `GEMINI_API_KEY`, bei *Secret* den Schlüssel einfügen → *Add secret*.
+   (Weitere Modelle genauso: `ANTHROPIC_API_KEY`, `OPENAI_API_KEY`, `MISTRAL_API_KEY`.)
+3. **Webseite einschalten (einmalig):** <https://github.com/zebulonhans-code/Agenten-Insel/settings/pages> →
+   bei *Source* »GitHub Actions« wählen.
+4. **Simulation starten:** <https://github.com/zebulonhans-code/Agenten-Insel/actions/workflows/simulation.yml> →
+   *Run workflow* → Anzahl Tage eintragen → grüner Knopf *Run workflow*.
+   Gleicher Lauf-Name = dort weiterspielen.
+5. **Zuschauen:** <https://zebulonhans-code.github.io/Agenten-Insel/> (nach dem Lauf aktualisiert).
+
+Inseln ohne hinterlegten Schlüssel werden einfach übersprungen.
+
+## Schnellstart am Computer
 
 ```bash
 pip install -r requirements.txt

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import os
 import re
 import threading
 import time
@@ -157,7 +158,10 @@ class InselLauf:
         nachricht = TAGESBEGINN.format(tag=tag, notizbuch=self.notizbuch.als_text(),
                                        wahrnehmung=wahrnehmung(self.insel, tag, 0, momente))
         fehler_in_folge = 0
+        pause = float(self.cfg.get("pause_sekunden", 0))
         for schritt in range(1, momente + 1):
+            if pause:
+                time.sleep(pause)  # schont enge Ratenlimits (z. B. Gratis-Kontingente)
             t0 = time.time()
             try:
                 roh = gespraech.sende(nachricht)
@@ -165,10 +169,10 @@ class InselLauf:
             except ModellFehler as e:
                 fehler_in_folge += 1
                 self.log({"typ": "fehler", "tag": tag, "schritt": schritt, "fehler": str(e)})
-                if fehler_in_folge >= 3:
-                    self.log({"typ": "abbruch", "tag": tag, "schritt": schritt, "fehler": "Drei Modellfehler in Folge – Tag abgebrochen."})
+                if fehler_in_folge >= 5:
+                    self.log({"typ": "abbruch", "tag": tag, "schritt": schritt, "fehler": "Fünf Modellfehler in Folge – Tag abgebrochen."})
                     break
-                time.sleep(min(30, 2 ** fehler_in_folge))
+                time.sleep(min(60, 5 * 2 ** fehler_in_folge))
                 continue
             antwort = lies_antwort(roh)
             aktion = str(antwort.get("aktion") or "")
@@ -220,12 +224,22 @@ def _slug(s: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-") or "insel"
 
 
-def starte(config: dict, ordner: Path, tage: int | None = None, ab_tag: int = 1) -> Path:
+def starte(config: dict, ordner: Path, tage: int | None = None, ab_tag: int = 1,
+           nur_mit_schluessel: bool = False) -> Path:
     sim = config.get("simulation", {})
     tage = tage or int(sim.get("tage", 5))
     inseln_cfg = config.get("insel", [])
+    if nur_mit_schluessel:
+        behalten = []
+        for c in inseln_cfg:
+            env = c.get("api_key_env")
+            if env and not os.environ.get(env):
+                print(f"  {c.get('name')}: übersprungen, weil {env} nicht gesetzt ist.", flush=True)
+            else:
+                behalten.append(c)
+        inseln_cfg = behalten
     if not inseln_cfg:
-        raise SystemExit("Keine [[insel]]-Einträge in der Konfiguration.")
+        raise SystemExit("Keine Insel kann laufen: Es ist kein einziger API-Schlüssel gesetzt.")
     for i, c in enumerate(inseln_cfg):
         c.setdefault("id", _slug(c.get("name", f"insel-{i + 1}")))
     ordner.mkdir(parents=True, exist_ok=True)
@@ -243,6 +257,7 @@ def starte(config: dict, ordner: Path, tage: int | None = None, ab_tag: int = 1)
         "gelaende": laeufe[0].insel.gelaende(),
     }
     (ordner / "meta.json").write_text(json.dumps(meta, ensure_ascii=False), encoding="utf-8")
+    schreibe_index(ordner.parent)
 
     parallel = sim.get("parallel", True)
     for tag in range(ab_tag, ab_tag + tage):
@@ -290,3 +305,9 @@ def _stelle_wieder_her(lauf: InselLauf) -> None:
     ins._naechste_id = max_id + 1
     ins.entdeckt = set(letzter.get("entdeckt", []))
     ins.max_hoehe = letzter.get("max_hoehe", 0)
+
+
+def schreibe_index(runs: Path) -> None:
+    """runs/index.json: Liste aller Läufe – für Webserver ohne Verzeichnisliste (z. B. GitHub Pages)."""
+    laeufe = sorted(p.name for p in runs.iterdir() if (p / "meta.json").exists())
+    (runs / "index.json").write_text(json.dumps(laeufe, ensure_ascii=False), encoding="utf-8")

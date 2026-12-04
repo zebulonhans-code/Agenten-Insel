@@ -41,7 +41,8 @@ async function ladeText(url) {
 async function start() {
   // Die Läufe stehen als Ordner unter runs/ – der eingebaute Python-Server liefert dafür eine Verzeichnisliste.
   let laeufe = [];
-  try {
+  try { laeufe = await ladeJSON("../runs/index.json"); } catch (e) { /* kein Index */ }
+  if (!laeufe.length) try {
     const html = await ladeText("../runs/");
     laeufe = [...html.matchAll(/href="([^"?/][^"]*)\/"/g)].map((m) => decodeURIComponent(m[1])).sort();
   } catch (e) { /* noch keine Läufe */ }
