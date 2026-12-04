@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agenten-Insel – Viewer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Agenten-Insel</h1>
+  <label>Lauf <select id="lauf"></select></label>
+  <div class="steuerung">
+    <button id="zurueck" title="Einen Moment zurück">⏮</button>
+    <button id="abspielen" title="Abspielen / Pause">▶</button>
+    <button id="vor" title="Einen Moment weiter">⏭</button>
+    <label>Tempo <select id="tempo">
+      <option value="1000">langsam</option>
+      <option value="400" selected>normal</option>
+      <option value="120">schnell</option>
+      <option value="30">sehr schnell</option>
+    </select></label>
+    <label class="live"><input type="checkbox" id="live"> live mitlaufen</label>
+  </div>
+  <div class="zeitleiste">
+    <span id="zeit">–</span>
+    <input type="range" id="regler" min="0" max="0" value="0">
+  </div>
+</header>
+
+<main id="inseln"></main>
+
+<section id="uebersicht">
+  <h2>Entdeckungen</h2>
+  <p class="hinweis">Wann hat welcher Agent was zum ersten Mal herausgefunden? (Tag · Moment)</p>
+  <table id="entdeckungen"></table>
+</section>
+
+<dialog id="dialog">
+  <form method="dialog"><button class="schliessen">✕</button></form>
+  <h2 id="dialog-titel"></h2>
+  <div id="dialog-inhalt"></div>
+</dialog>
+
+<template id="insel-vorlage">
+  <article class="insel">
+    <div class="kopf">
+      <span class="farbe"></span>
+      <div>
+        <h2 class="name"></h2>
+        <div class="modell"></div>
+      </div>
+      <div class="werte"></div>
+    </div>
+    <canvas width="620" height="430"></canvas>
+    <div class="moment">
+      <div class="zeile"><b>Gedanke</b> <span class="gedanke"></span></div>
+      <div class="zeile"><b>Handlung</b> <span class="aktion"></span></div>
+      <div class="zeile"><b>Ergebnis</b> <span class="ergebnis"></span></div>
+      <div class="zeile notizzeile"><b>Notiz</b> <span class="notiz"></span></div>
+    </div>
+    <div class="chips"></div>
+    <div class="knoepfe">
+      <button class="btn-notizbuch">📓 Notizbuch</button>
+      <button class="btn-verlauf">📜 Tagesverlauf</button>
+    </div>
+  </article>
+</template>
+
+<script src="app.js"></script>
+</body>
+</html>

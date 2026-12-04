@@ -1,0 +1,57 @@
+# Agenten-Insel – Konfiguration
+# Jede [[insel]] bekommt einen eigenen Agenten mit eigenem Modell.
+# API-Schlüssel kommen aus Umgebungsvariablen (api_key_env), nie aus dieser Datei.
+
+[simulation]
+tage = 5                      # wie viele Tage simuliert werden
+momente_pro_tag = 40          # Handlungen pro Tag
+seed = 7                      # gleiche Zahl = gleiche Insel für alle (fairer Vergleich)
+welt_zuruecksetzen = false    # true: auch die Welt (Steine, ...) wird jeden Morgen neu aufgebaut
+notizbuch_max_zeichen = 12000 # ältere Seiten "verblassen", wenn das Notizbuch zu voll wird
+parallel = true               # alle Inseln gleichzeitig simulieren
+
+[[insel]]
+name = "Claude"
+anbieter = "anthropic"        # nutzt ANTHROPIC_API_KEY oder `ant auth login`
+modell = "claude-opus-5-5"
+effort = "medium"             # low | medium | high | xhigh | max
+
+[[insel]]
+name = "GPT"
+anbieter = "openai"
+modell = "gpt-6.2-sol"
+api_key_env = "OPENAI_API_KEY"
+
+[[insel]]
+name = "Gemini"
+anbieter = "openai_kompatibel"
+modell = "gemini-3.8-flash"
+base_url = "https://generativelanguage.googleapis.com/v1beta/openai/"
+api_key_env = "GEMINI_API_KEY"
+
+[[insel]]
+name = "Mistral"
+anbieter = "openai_kompatibel"
+modell = "mistral-large-latest"
+base_url = "https://api.mistral.ai/v1"
+api_key_env = "MISTRAL_API_KEY"
+
+# Weitere Beispiele (einfach eine Insel oben ersetzen):
+#
+# Lokal mit Ollama:
+# [[insel]]
+# name = "Llama lokal"
+# anbieter = "openai_kompatibel"
+# modell = "llama3.3"
+# base_url = "http://localhost:11434/v1"
+#
+# Über OpenRouter (hunderte Modelle mit einem Schlüssel):
+# [[insel]]
+# name = "DeepSeek"
+# anbieter = "openai_kompatibel"
+# modell = "deepseek/deepseek-chat"
+# base_url = "https://openrouter.ai/api/v1"
+# api_key_env = "OPENROUTER_API_KEY"
+#
+# Zusätzliche Parameter für OpenAI-kompatible Modelle:
+# extra = { temperature = 0.8 }

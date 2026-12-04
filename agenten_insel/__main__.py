@@ -1,0 +1,75 @@
+"""Kommandozeile:
+
+    python -m agenten_insel start  [--config config.toml] [--name lauf1] [--tage 5]
+    python -m agenten_insel weiter --lauf runs/lauf1 [--config config.toml] [--tage 3]
+    python -m agenten_insel viewer [--port 8000]
+"""
+
+from __future__ import annotations
+
+import argparse
+import functools
+import http.server
+import json
+import time
+import tomllib
+import webbrowser
+from pathlib import Path
+
+from .simulation import starte
+
+WURZEL = Path(__file__).resolve().parent.parent
+
+
+def lade_config(pfad: str) -> dict:
+    with open(pfad, "rb") as f:
+        return tomllib.load(f)
+
+
+def main() -> None:
+    p = argparse.ArgumentParser(prog="agenten_insel", description="Vier Sprachmodelle, vier Inseln, ein Notizbuch.")
+    sub = p.add_subparsers(dest="befehl", required=True)
+
+    s = sub.add_parser("start", help="Neuen Lauf starten")
+    s.add_argument("--config", default="config.toml")
+    s.add_argument("--name", default=None, help="Name des Laufs (Ordner unter runs/)")
+    s.add_argument("--tage", type=int, default=None)
+
+    w = sub.add_parser("weiter", help="Bestehenden Lauf um weitere Tage fortsetzen")
+    w.add_argument("--lauf", required=True, help="z. B. runs/lauf1")
+    w.add_argument("--config", default="config.toml")
+    w.add_argument("--tage", type=int, default=1)
+
+    v = sub.add_parser("viewer", help="Viewer im Browser öffnen")
+    v.add_argument("--port", type=int, default=8000)
+    v.add_argument("--kein-browser", action="store_true")
+
+    a = p.parse_args()
+    if a.befehl == "start":
+        cfg = lade_config(a.config)
+        name = a.name or time.strftime("lauf-%Y%m%d-%H%M%S")
+        ordner = WURZEL / "runs" / name
+        if ordner.exists() and any(ordner.iterdir()):
+            raise SystemExit(f"{ordner} existiert schon. Anderen --name wählen oder 'weiter' benutzen.")
+        starte(cfg, ordner, a.tage)
+        print(f"Fertig. Ansehen mit: python -m agenten_insel viewer  (Lauf: {name})")
+    elif a.befehl == "weiter":
+        cfg = lade_config(a.config)
+        ordner = Path(a.lauf).resolve()
+        meta = json.loads((ordner / "meta.json").read_text(encoding="utf-8"))
+        starte(cfg, ordner, a.tage, ab_tag=int(meta["tage"]) + 1)
+    elif a.befehl == "viewer":
+        handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=str(WURZEL))
+        server = http.server.ThreadingHTTPServer(("127.0.0.1", a.port), handler)
+        url = f"http://127.0.0.1:{a.port}/viewer/"
+        print(f"Viewer läuft auf {url}  (Strg+C zum Beenden)")
+        if not a.kein_browser:
+            webbrowser.open(url)
+        try:
+            server.serve_forever()
+        except KeyboardInterrupt:
+            pass
+
+
+if __name__ == "__main__":
+    main()

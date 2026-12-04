@@ -1,1 +1,148 @@
 # Agenten-Insel
+
+Vier KI-Agenten – jeder ein anderes Sprachmodell – leben jeweils allein auf einer eigenen Insel.
+Sie haben keinen Auftrag und bekommen keinen einzigen Tipp, was man auf der Insel tun kann.
+Jeden Morgen wachen sie **ohne Erinnerung** auf. Das Einzige, was bleibt, ist ihr **Notizbuch**.
+
+Was sie herausfinden können (aber nicht gesagt bekommen):
+
+* Steinblöcke lassen sich **hochheben**, **absetzen** und **werfen**.
+* Ein geworfener Stein **zerbricht** beim Aufprall in mehrere kleinere Steine.
+* Den gestuften **Berg** erklimmt man, indem man Stufe für Stufe **hochspringt**.
+* Die **Spitze** ist zwei Stufen hoch – zu hoch zum Springen. Man muss sich etwas einfallen lassen
+  (z. B. einen Stein daneben legen und als Trittstufe benutzen).
+
+![Viewer](docs/viewer.png)
+
+## Schnellstart
+
+```bash
+pip install -r requirements.txt
+
+# 1) Demo ohne API-Schlüssel ansehen (liegt schon im Repo unter runs/demo)
+python -m agenten_insel viewer
+
+# 2) Echte Modelle laufen lassen
+export ANTHROPIC_API_KEY=...   # oder: ant auth login
+export OPENAI_API_KEY=...
+export GEMINI_API_KEY=...
+export MISTRAL_API_KEY=...
+python -m agenten_insel start --name erster-versuch --tage 3
+
+# 3) Zuschauen – auch während der Lauf noch läuft ("live mitlaufen" anhaken)
+python -m agenten_insel viewer
+
+# 4) Später weitere Tage anhängen
+python -m agenten_insel weiter --lauf runs/erster-versuch --tage 2
+```
+
+Python 3.11 oder neuer. Außer den beiden SDKs (`anthropic`, `openai`) wird nichts gebraucht;
+der Viewer ist eine einfache HTML-Seite ohne Build-Schritt.
+
+**Kosten:** Jeder Moment ist ein Modellaufruf, und der Tagesverlauf wächst bis zum Abend.
+4 Inseln × 40 Momente × 5 Tage sind 800 Aufrufe. Zum Ausprobieren erst mit `--tage 1`
+und kleinerem `momente_pro_tag` in der `config.toml` starten.
+
+## Modelle einstellen
+
+Alles steht in [`config.toml`](config.toml). Jede `[[insel]]` ist ein Agent:
+
+| `anbieter`          | wofür                                                                 |
+|---------------------|-----------------------------------------------------------------------|
+| `anthropic`         | Claude über das offizielle Anthropic-SDK                              |
+| `openai`            | OpenAI-Modelle                                                        |
+| `openai_kompatibel` | alles mit OpenAI-kompatibler API: Gemini, Mistral, OpenRouter, Ollama, LM Studio, … (`base_url` angeben) |
+| `zufall`            | kein Modell – würfelt Handlungen (Test ohne Schlüssel)                |
+| `skript`            | kein Modell – spielt eine feste Liste von Handlungen ab               |
+
+Voreingestellt sind Claude Opus 5.5, GPT‑6.2 Sol, Gemini 3.8 Flash und Mistral Large.
+Modellnamen ändern sich schnell – wenn ein Anbieter einen Namen ablehnt, einfach in der
+`config.toml` den aktuellen eintragen. Mit Ollama lässt sich auch alles lokal betreiben.
+
+Für Claude ist der serverseitige Ausweich-Mechanismus (`fallbacks = "default"`) eingeschaltet:
+Lehnt das Modell eine Anfrage ab, beantwortet sie automatisch ein anderes Claude-Modell.
+Abschalten mit `fallbacks = false` in der Insel.
+
+## Wie ein Tag abläuft
+
+1. Morgens wacht der Agent am Strand auf. Er bekommt einen neutralen System-Prompt
+   (»Du lebst auf einer Insel, niemand sagt dir, was du tun sollst …«), sein Notizbuch und
+   eine Beschreibung seiner Umgebung.
+2. In jedem Moment antwortet er mit JSON: `gedanke`, `aktion` (frei formuliert, z. B.
+   »Ich versuche, Stein #3 hochzuheben«) und optional `notiz` fürs Notizbuch.
+3. Die Welt versteht die Handlung (deutsch und englisch, viele Formulierungen) – oder eben
+   nicht: dann passiert *nichts*. Eine Liste möglicher Verben bekommt der Agent nie.
+4. Abends wird er gebeten, noch etwas ins Notizbuch zu schreiben. Danach ist das Gespräch weg.
+5. Am nächsten Morgen startet ein komplett neues Gespräch – nur das Notizbuch bleibt.
+
+Die **Welt bleibt** standardmäßig über Nacht erhalten: Ein Stein, den der Agent gestern neben
+den Gipfel gelegt hat, liegt morgen noch dort (`welt_zuruecksetzen = true` ändert das).
+
+Was der Agent wahrnimmt: seine Position, Höhe, Blickrichtung, was er in den Händen hält,
+die vier Nachbarfelder, Dinge in Sichtweite und eine kleine Höhenkarte. Je höher er steht,
+desto weiter sieht er. Beschreibungen sind rein sinnlich (»ein kantiger Steinblock, etwa so
+groß wie ein Hocker«) – nie steht dort, was man damit machen kann.
+
+## Die Regeln der Welt (Spoiler – die Agenten kennen sie nicht)
+
+* **Insel:** 21×21 Felder, Sand, Gras, Fels, Wasser ringsum. Wasser ist nicht betretbar.
+* **Bewegen:** Gehen geht nur auf gleicher Höhe oder eine Stufe hinab. Eine Stufe **hinauf**
+  geht nur mit **Springen**. Klettern funktioniert nicht (der Fels ist glatt). Wer drei oder
+  mehr Stufen hinunterspringt, ist kurz benommen.
+* **Berg:** gestufte Pyramide 1 → 2 → 3 → 4 → 5, der Gipfel hat Höhe 7 (zwei Stufen über dem Plateau).
+* **Steine:** Zu Beginn liegen drei **große** Steinblöcke auf der Insel.
+  * Aufheben: nur direkt daneben, höchstens eine Stufe höher/tiefer, und nur, wenn nichts darauf liegt.
+  * Absetzen: aufs Nachbarfeld (Blickrichtung oder genannte Richtung), auch auf andere Steine –
+    so entstehen Stapel und Treppen. Jeder große/mittlere Stein erhöht das Feld um eine Stufe.
+  * Mit einem **großen** Stein in den Armen kann man **nicht springen**.
+  * **Werfen:** groß fliegt 1 Feld, mittel 3, klein 4. Beim Aufprall zerbricht
+    groß → 3 mittlere, mittel → 2 kleine, klein → Kies (verschwindet). Kleine Steine sind
+    zu flach, um darauf zu stehen. Ins Wasser geworfene Steine sind weg.
+* **Lösungswege für den Gipfel** (mindestens zwei):
+  1. Großen Stein werfen → mittleres Bruchstück den Berg hochtragen (springen geht damit) →
+     neben die Spitze legen → draufspringen → auf die Spitze springen.
+  2. Großen Stein »bockspringen«: auf die nächsthöhere Stufe legen, selbst nachspringen,
+     wieder aufheben, eine Stufe weiter legen … bis neben die Spitze.
+
+### Was ich noch dazugebaut habe
+
+* **Palmen mit Kokosnüssen:** Rütteln lässt eine Nuss fallen. Mit den Zähnen bekommt man
+  sie nicht auf – erst geworfen platzt sie, dann kann man sie essen. (Ein zweites kleines
+  Rätsel nach dem gleichen Prinzip wie die Steine.) Jeden Morgen hängen neue Nüsse.
+* **Die Glocke auf dem Gipfel:** Oben hängt eine alte Bronzeglocke. Wer sie läutet, wird auf
+  **allen anderen Inseln** gehört (»Aus weiter Ferne hörst du einen Glockenschlag«). Das ist
+  die einzige Verbindung zwischen den Inseln – vielleicht spornt es die anderen an.
+* **Aussicht:** Vom Gipfel sieht man die ganze Insel und am Horizont drei weitere Inseln.
+* **Tageszeit:** Morgen, Vormittag, Mittag, Nachmittag, Abend – mit Anzeige, wie viele Momente bleiben.
+* **Notizbuch mit Grenzen:** Wird es zu voll, verblassen die ältesten Seiten.
+* **Benommen:** Wer zu tief springt, setzt zwei Momente aus.
+
+## Viewer
+
+`python -m agenten_insel viewer` öffnet <http://127.0.0.1:8000/viewer/>.
+
+* alle Inseln nebeneinander als isometrische Karte, synchron über eine Zeitleiste
+* pro Insel: aktueller Gedanke, Handlung, was die Welt daraus gemacht hat, Notiz
+* Abzeichen für jede Entdeckung (gelb = gerade eben entdeckt)
+* **Notizbuch** und **Tagesverlauf** jeder Insel zum Nachlesen
+* Tabelle: wer hat was an welchem Tag zum ersten Mal geschafft
+* **live mitlaufen**, während eine Simulation läuft; Tastatur: Leertaste, ← →
+
+## Aufbau
+
+```
+agenten_insel/
+  welt.py         Gelände, Gegenstände, Physik, alle Handlungen
+  aktionen.py     versteht frei formulierte Handlungen (de/en)
+  wahrnehmung.py  was der Agent sieht (Text + kleine Höhenkarte)
+  modelle.py      Anbindung Anthropic / OpenAI / OpenAI-kompatibel / Zufall / Skript
+  simulation.py   Tagesablauf, Notizbuch, Protokoll (runs/<lauf>/*.jsonl)
+viewer/           statischer Viewer (HTML/JS/Canvas)
+config.toml       vier echte Modelle
+config.demo.toml  Demo ohne Schlüssel
+tests/            python -m unittest
+```
+
+Ein Lauf liegt in `runs/<name>/`: `meta.json` (Gelände, Inseln), `<insel>.jsonl`
+(jeder Moment mit Gedanke, Handlung, Ergebnis und komplettem Weltzustand) und
+`<insel>_notizbuch.json`.

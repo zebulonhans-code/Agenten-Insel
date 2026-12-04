@@ -1,0 +1,81 @@
+:root {
+  --bg: #0f1a24;
+  --karte: #172634;
+  --rand: #29404f;
+  --text: #e4edf2;
+  --leise: #8ea5b5;
+  --akzent: #f2c14e;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+header {
+  position: sticky; top: 0; z-index: 5;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px;
+  padding: 10px 18px;
+  background: rgba(15, 26, 36, .96);
+  border-bottom: 1px solid var(--rand);
+}
+h1 { font-size: 18px; margin: 0; letter-spacing: .5px; }
+h2 { font-size: 15px; margin: 0; }
+select, button {
+  background: var(--karte); color: var(--text);
+  border: 1px solid var(--rand); border-radius: 6px; padding: 4px 8px; font: inherit;
+}
+button { cursor: pointer; }
+button:hover { border-color: var(--akzent); }
+.steuerung { display: flex; align-items: center; gap: 6px; }
+.live { color: var(--leise); }
+.zeitleiste { flex: 1 1 320px; display: flex; align-items: center; gap: 10px; }
+.zeitleiste input { flex: 1; accent-color: var(--akzent); }
+#zeit { min-width: 150px; font-variant-numeric: tabular-nums; color: var(--akzent); }
+
+#inseln {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(520px, 1fr));
+  gap: 16px; padding: 16px;
+}
+.insel {
+  background: var(--karte); border: 1px solid var(--rand); border-radius: 12px;
+  padding: 12px; display: flex; flex-direction: column; gap: 8px;
+}
+.kopf { display: flex; align-items: center; gap: 10px; }
+.farbe { width: 14px; height: 14px; border-radius: 50%; flex: none; }
+.modell { color: var(--leise); font-size: 12px; font-family: ui-monospace, monospace; }
+.werte { margin-left: auto; text-align: right; font-size: 12px; color: var(--leise); }
+.werte b { color: var(--text); }
+canvas { width: 100%; height: auto; border-radius: 8px; background: #123049; }
+.moment { font-size: 13px; min-height: 92px; }
+.zeile { display: grid; grid-template-columns: 74px 1fr; gap: 6px; padding: 2px 0; }
+.zeile b { color: var(--leise); font-weight: 500; }
+.gedanke { font-style: italic; color: #c7d6e0; }
+.aktion { color: var(--akzent); }
+.notizzeile .notiz { color: #b9e3b0; white-space: pre-wrap; }
+.chips { display: flex; flex-wrap: wrap; gap: 4px; }
+.chip { font-size: 11px; padding: 2px 7px; border-radius: 10px; background: #22394a; color: var(--leise); }
+.chip.an { background: #2f5a3a; color: #dff5d8; }
+.chip.neu { background: var(--akzent); color: #222; }
+.knoepfe { display: flex; gap: 8px; }
+
+#uebersicht { padding: 0 16px 30px; }
+.hinweis { color: var(--leise); margin: 4px 0 10px; }
+table { border-collapse: collapse; width: 100%; background: var(--karte); border-radius: 8px; overflow: hidden; }
+th, td { padding: 6px 10px; border-bottom: 1px solid var(--rand); text-align: left; font-size: 13px; }
+th { color: var(--leise); font-weight: 500; }
+td.leer { color: #4c6474; }
+
+dialog {
+  width: min(760px, 92vw); max-height: 85vh;
+  background: var(--karte); color: var(--text);
+  border: 1px solid var(--rand); border-radius: 12px; padding: 18px 22px;
+}
+dialog::backdrop { background: rgba(0, 0, 0, .6); }
+.schliessen { float: right; }
+#dialog-inhalt { margin-top: 12px; white-space: pre-wrap; font-size: 13px; }
+.tag-titel { color: var(--akzent); font-weight: 600; margin: 14px 0 4px; }
+.verlauf-eintrag { border-left: 2px solid var(--rand); padding: 4px 10px; margin: 6px 0; }
+.verlauf-eintrag .nr { color: var(--leise); font-size: 11px; }
