@@ -16,7 +16,7 @@ import tomllib
 import webbrowser
 from pathlib import Path
 
-from .simulation import schreibe_index, starte
+from .simulation import raeume_abgebrochene_tage_auf, schreibe_index, starte
 
 WURZEL = Path(__file__).resolve().parent.parent
 
@@ -63,7 +63,9 @@ def main() -> None:
         meta = json.loads((ordner / "meta.json").read_text(encoding="utf-8"))
         # Die Länge eines Tages bleibt so, wie der Lauf begonnen hat
         cfg.setdefault("simulation", {})["momente_pro_tag"] = meta["momente_pro_tag"]
-        starte(cfg, ordner, a.tage, ab_tag=int(meta["tage"]) + 1, nur_mit_schluessel=a.nur_mit_schluessel)
+        # Halbe Tage eines abgebrochenen Laufs verwerfen und dort weitermachen, wo der letzte Tag endete
+        letzter_tag = raeume_abgebrochene_tage_auf(ordner)
+        starte(cfg, ordner, a.tage, ab_tag=letzter_tag + 1, nur_mit_schluessel=a.nur_mit_schluessel)
     elif a.befehl == "index":
         schreibe_index(WURZEL / "runs")
     elif a.befehl == "viewer":

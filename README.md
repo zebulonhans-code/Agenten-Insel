@@ -18,11 +18,11 @@ Was sie herausfinden können (aber nicht gesagt bekommen):
 
 Die Simulation läuft dann bei GitHub, der Viewer ist eine normale Webseite.
 
-1. **Schlüssel holen**, z. B. kostenlos für Gemini: <https://aistudio.google.com/apikey> → »API-Schlüssel erstellen« → kopieren.
+1. **Schlüssel holen**, z. B. für DeepSeek: <https://platform.deepseek.com/api_keys> → »Create new API key« → kopieren (vorher unter *Top up* etwas Guthaben aufladen).
 2. **Schlüssel bei GitHub hinterlegen:**
    <https://github.com/zebulonhans-code/Agenten-Insel/settings/secrets/actions/new> →
-   Name `GEMINI_API_KEY`, bei *Secret* den Schlüssel einfügen → *Add secret*.
-   (Weitere Modelle genauso: `ANTHROPIC_API_KEY`, `OPENAI_API_KEY`, `MISTRAL_API_KEY`.)
+   Name `DEEPSEEK_API_KEY`, bei *Secret* den Schlüssel einfügen → *Add secret*.
+   (Weitere Modelle genauso: `ANTHROPIC_API_KEY`, `OPENAI_API_KEY`, `MISTRAL_API_KEY`, `GEMINI_API_KEY`.)
 3. **Webseite einschalten (einmalig):** <https://github.com/zebulonhans-code/Agenten-Insel/settings/pages> →
    bei *Source* »GitHub Actions« wählen.
 4. **Simulation starten:** <https://github.com/zebulonhans-code/Agenten-Insel/actions/workflows/simulation.yml> →
@@ -43,7 +43,7 @@ python -m agenten_insel viewer
 # 2) Echte Modelle laufen lassen
 export ANTHROPIC_API_KEY=...   # oder: ant auth login
 export OPENAI_API_KEY=...
-export GEMINI_API_KEY=...
+export DEEPSEEK_API_KEY=...
 export MISTRAL_API_KEY=...
 python -m agenten_insel start --name erster-versuch --tage 3
 
@@ -69,11 +69,11 @@ Alles steht in [`config.toml`](config.toml). Jede `[[insel]]` ist ein Agent:
 |---------------------|-----------------------------------------------------------------------|
 | `anthropic`         | Claude über das offizielle Anthropic-SDK                              |
 | `openai`            | OpenAI-Modelle                                                        |
-| `openai_kompatibel` | alles mit OpenAI-kompatibler API: Gemini, Mistral, OpenRouter, Ollama, LM Studio, … (`base_url` angeben) |
+| `openai_kompatibel` | alles mit OpenAI-kompatibler API: DeepSeek, Gemini, Mistral, OpenRouter, Ollama, LM Studio, … (`base_url` angeben) |
 | `zufall`            | kein Modell – würfelt Handlungen (Test ohne Schlüssel)                |
 | `skript`            | kein Modell – spielt eine feste Liste von Handlungen ab               |
 
-Voreingestellt sind Claude Opus 5.5, GPT‑6.2 Sol, Gemini 3.8 Flash und Mistral Large.
+Voreingestellt sind Claude Haiku 5.5, GPT‑6.2 Sol, DeepSeek Flash und Mistral Large.
 Modellnamen ändern sich schnell – wenn ein Anbieter einen Namen ablehnt, einfach in der
 `config.toml` den aktuellen eintragen. Mit Ollama lässt sich auch alles lokal betreiben.
 

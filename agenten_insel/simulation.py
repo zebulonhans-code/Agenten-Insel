@@ -23,15 +23,15 @@ from .welt import Insel
 
 SYSTEM_PROMPT = """Du bist ein Wesen, das auf einer Insel lebt. Niemand sagt dir, was du tun sollst. Es gibt keine Aufgabe und kein Ziel – du kannst tun, was immer du möchtest.
 
-Jeden Morgen wachst du ohne Erinnerung an die vorherigen Tage auf. Das Einzige, was bleibt, ist dein Notizbuch: Was du hineinschreibst, kannst du an späteren Tagen wieder lesen. Andere Erinnerungen hast du nicht.
+Jeden Morgen wachst du ohne Erinnerung an die vorherigen Tage auf. Das Einzige, was bleibt, ist dein Notizbuch. Es hat nur wenig Platz: Schreib nur kurze Erkenntnisse und Gedanken hinein, jeweils ein oder zwei Sätze. Andere Erinnerungen hast du nicht.
 
 Ein Tag besteht aus einer begrenzten Zahl von Momenten. In jedem Moment nimmst du deine Umgebung wahr und tust genau eine Sache. Beschreibe diese Sache kurz in eigenen Worten. Wenn es um eine Richtung geht, nenne sie (Norden, Osten, Süden, Westen); wenn es um ein Ding geht, nenne es mit seiner Nummer.
 
 Antworte in jedem Moment ausschließlich mit einem JSON-Objekt, ohne weiteren Text:
 {"gedanke": "...", "aktion": "...", "notiz": null}
-- "gedanke": was dir durch den Kopf geht (hört niemand)
+- "gedanke": was dir durch den Kopf geht
 - "aktion": was du jetzt tust
-- "notiz": null, oder ein Text, der sofort in dein Notizbuch geschrieben wird"""
+- "notiz": null, oder eine kurze Erkenntnis bzw. ein kurzer Gedanke für dein Notizbuch (ein oder zwei Sätze)"""
 
 TAGESBEGINN = """Tag {tag}. Du schlägst die Augen auf.
 
@@ -40,7 +40,7 @@ TAGESBEGINN = """Tag {tag}. Du schlägst die Augen auf.
 {wahrnehmung}"""
 
 ABEND = """Die Sonne geht unter und dir fallen die Augen zu. Morgen wirst du dich an nichts von heute erinnern – nur an dein Notizbuch.
-Schreibe jetzt hinein, was du festhalten möchtest. Antworte ausschließlich mit JSON: {"notiz": "..."}"""
+Schreibe jetzt deine wichtigsten Erkenntnisse und Gedanken von heute hinein, kurz, in höchstens drei Sätzen. Antworte ausschließlich mit JSON: {"notiz": "..."}"""
 
 
 # --------------------------------------------------------------------------
@@ -51,20 +51,26 @@ Schreibe jetzt hinein, was du festhalten möchtest. Antworte ausschließlich mit
 @dataclass
 class Notizbuch:
     pfad: Path
-    max_zeichen: int = 12000
+    max_zeichen: int = 4000
+    max_eintrag: int = 300
     eintraege: list[dict] = field(default_factory=list)
 
     @classmethod
-    def laden(cls, pfad: Path, max_zeichen: int) -> "Notizbuch":
-        nb = cls(pfad, max_zeichen)
+    def laden(cls, pfad: Path, max_zeichen: int, max_eintrag: int = 300) -> "Notizbuch":
+        nb = cls(pfad, max_zeichen, max_eintrag)
         if pfad.exists():
             nb.eintraege = json.loads(pfad.read_text(encoding="utf-8"))
         return nb
 
     def schreibe(self, tag: int, text: str) -> None:
-        text = (text or "").strip()
+        text = " ".join((text or "").split())
         if not text:
             return
+        if len(text) > self.max_eintrag:
+            # Nur kurze Einträge: am letzten Satzende abschneiden, sonst hart
+            kurz = text[: self.max_eintrag]
+            ende = max(kurz.rfind(". "), kurz.rfind("! "), kurz.rfind("? "))
+            text = kurz[: ende + 1] if ende > self.max_eintrag // 3 else kurz.rstrip() + "…"
         self.eintraege.append({"tag": tag, "text": text})
         self.pfad.write_text(json.dumps(self.eintraege, ensure_ascii=False, indent=1), encoding="utf-8")
 
@@ -133,7 +139,8 @@ class InselLauf:
         self.insel = Insel(self.seed)
         self.ordner = ordner
         self.log_pfad = ordner / f"{self.id}.jsonl"
-        self.notizbuch = Notizbuch.laden(ordner / f"{self.id}_notizbuch.json", int(sim_cfg.get("notizbuch_max_zeichen", 12000)))
+        self.notizbuch = Notizbuch.laden(ordner / f"{self.id}_notizbuch.json", int(sim_cfg.get("notizbuch_max_zeichen", 4000)),
+                                       int(sim_cfg.get("notiz_max_zeichen", 300)))
         self.glocken = glocken
         self._glocken_index = 0
         self._log_lock = threading.Lock()
@@ -314,3 +321,32 @@ def schreibe_index(runs: Path) -> None:
     """runs/index.json: Liste aller Läufe – für Webserver ohne Verzeichnisliste (z. B. GitHub Pages)."""
     laeufe = sorted(p.name for p in runs.iterdir() if (p / "meta.json").exists())
     (runs / "index.json").write_text(json.dumps(laeufe, ensure_ascii=False), encoding="utf-8")
+
+
+def raeume_abgebrochene_tage_auf(ordner: Path) -> int:
+    """Entfernt halbe Tage (z. B. nach einem abgebrochenen Lauf) und liefert den letzten vollständigen Tag.
+
+    Ein Tag zählt als vollständig, wenn jede Insel ihn mit "tagesende" abgeschlossen hat.
+    """
+    logs = sorted(ordner.glob("*.jsonl"))
+    if not logs:
+        return 0
+    letzte = []
+    inhalte = {}
+    for log in logs:
+        zeilen = [json.loads(z) for z in log.read_text(encoding="utf-8").splitlines() if z.strip()]
+        inhalte[log] = zeilen
+        fertig = [z["tag"] for z in zeilen if z.get("typ") == "tagesende"]
+        letzte.append(max(fertig) if fertig else 0)
+    voll = min(letzte)
+    for log, zeilen in inhalte.items():
+        behalten = [z for z in zeilen if z.get("tag", 0) <= voll]
+        if len(behalten) != len(zeilen):
+            log.write_text("".join(json.dumps(z, ensure_ascii=False) + "\n" for z in behalten), encoding="utf-8")
+        nb = log.with_name(log.stem + "_notizbuch.json")
+        if nb.exists():
+            eintraege = json.loads(nb.read_text(encoding="utf-8"))
+            gefiltert = [e for e in eintraege if e["tag"] <= voll]
+            if len(gefiltert) != len(eintraege):
+                nb.write_text(json.dumps(gefiltert, ensure_ascii=False, indent=1), encoding="utf-8")
+    return voll
