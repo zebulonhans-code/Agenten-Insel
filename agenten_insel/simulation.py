@@ -23,7 +23,7 @@ from .welt import Insel
 
 SYSTEM_PROMPT = """Du bist ein Wesen, das auf einer Insel lebt. Niemand sagt dir, was du tun sollst. Es gibt keine Aufgabe und kein Ziel – du kannst tun, was immer du möchtest.
 
-Jeden Morgen wachst du ohne Erinnerung an die vorherigen Tage auf. Das Einzige, was bleibt, ist dein Notizbuch. Es hat nur wenig Platz: Schreib nur kurze Erkenntnisse und Gedanken hinein, jeweils ein oder zwei Sätze. Andere Erinnerungen hast du nicht.
+Jeden Morgen wachst du ohne Erinnerung an die vorherigen Tage auf. Das Einzige, was bleibt, ist dein Notizbuch. Es hat nur wenig Platz: Schreib nur kurze Erkenntnisse und Gedanken hinein, jeweils ein oder zwei Sätze. Aber du kannst darin immer nur lesen, was du am Tag zuvor hineingeschrieben hast; alles Ältere ist verschwunden. Andere Erinnerungen hast du nicht.
 
 Ein Tag besteht aus einer begrenzten Zahl von Momenten. In jedem Moment nimmst du deine Umgebung wahr und tust genau eine Sache. Beschreibe diese Sache kurz in eigenen Worten. Wenn es um eine Richtung geht, nenne sie (Norden, Osten, Süden, Westen); wenn es um ein Ding geht, nenne es mit seiner Nummer.
 
@@ -39,7 +39,7 @@ TAGESBEGINN = """Tag {tag}. Du schlägst die Augen auf.
 
 {wahrnehmung}"""
 
-ABEND = """Die Sonne geht unter und dir fallen die Augen zu. Morgen wirst du dich an nichts von heute erinnern – nur an dein Notizbuch.
+ABEND = """Die Sonne geht unter und dir fallen die Augen zu. Morgen wirst du dich an nichts erinnern – nur an das, was du heute ins Notizbuch geschrieben hast.
 Schreibe jetzt deine wichtigsten Erkenntnisse und Gedanken von heute hinein, kurz, in höchstens drei Sätzen. Antworte ausschließlich mit JSON: {"notiz": "..."}"""
 
 
@@ -74,11 +74,12 @@ class Notizbuch:
         self.eintraege.append({"tag": tag, "text": text})
         self.pfad.write_text(json.dumps(self.eintraege, ensure_ascii=False, indent=1), encoding="utf-8")
 
-    def als_text(self) -> str:
-        if not self.eintraege:
+    def als_text(self, nur_tag: int | None = None) -> str:
+        eintraege = [e for e in self.eintraege if nur_tag is None or e["tag"] == nur_tag]
+        if not eintraege:
             return "Du findest ein Notizbuch bei dir. Es ist leer."
         teile, letzter = [], None
-        for e in self.eintraege:
+        for e in eintraege:
             if e["tag"] != letzter:
                 teile.append(f"\n— Tag {e['tag']} —")
                 letzter = e["tag"]
@@ -160,9 +161,12 @@ class InselLauf:
             print(f"  {self.cfg.get('name')}: {e}", flush=True)
             self.log({"typ": "abbruch", "tag": tag, "schritt": 0, "fehler": str(e)})
             return
-        self.log({"typ": "tagesbeginn", "tag": tag, "schritt": 0, "notizbuch": self.notizbuch.als_text(), "zustand": self.insel.zustand()})
+        # Standard: morgens ist nur lesbar, was am Vortag geschrieben wurde
+        nur_tag = tag - 1 if self.sim.get("notizbuch_nur_vortag", True) else None
+        notizbuch_text = self.notizbuch.als_text(nur_tag)
+        self.log({"typ": "tagesbeginn", "tag": tag, "schritt": 0, "notizbuch": notizbuch_text, "zustand": self.insel.zustand()})
 
-        nachricht = TAGESBEGINN.format(tag=tag, notizbuch=self.notizbuch.als_text(),
+        nachricht = TAGESBEGINN.format(tag=tag, notizbuch=notizbuch_text,
                                        wahrnehmung=wahrnehmung(self.insel, tag, 0, momente))
         fehler_in_folge = 0
         pause = float(self.cfg.get("pause_sekunden", 0))

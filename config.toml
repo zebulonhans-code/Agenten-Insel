@@ -9,6 +9,7 @@ seed = 7                      # gleiche Zahl = gleiche Insel für alle (fairer V
 welt_zuruecksetzen = false    # true: auch die Welt (Steine, ...) wird jeden Morgen neu aufgebaut
 notizbuch_max_zeichen = 4000  # ältere Seiten "verblassen", wenn das Notizbuch zu voll wird
 notiz_max_zeichen = 300       # ein Eintrag ist höchstens so lang (nur kurze Erkenntnisse)
+notizbuch_nur_vortag = true   # morgens nur die Einträge vom Vortag lesbar (false: alle früheren)
 parallel = true               # alle Inseln gleichzeitig simulieren
 
 [[insel]]
