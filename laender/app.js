@@ -161,6 +161,15 @@ function zeigeLand(karte, land, vorher, zug, eintraege) {
     bot.textContent = "";
     ev.append(el("li", {}, "Ausgangslage, bevor der erste Monat beginnt."));
   }
+  // Denk-Zusammenfassung (nur wo das Modell eine liefert)
+  const denken = karte.querySelector(".denken");
+  const dt = karte.querySelector(".denken-text");
+  dt.replaceChildren();
+  const teile = zug ? [["Vor der Botschaft", zug.denken_botschaft], ["Vor der Entscheidung", zug.denken_entscheidung]].filter((t) => t[1]) : [];
+  denken.hidden = !teile.length;
+  for (const [titel, text] of teile) {
+    dt.append(el("h4", {}, titel), el("p", {}, text));
+  }
   // Notizbuch
   const seiten = karte.querySelector(".seiten");
   seiten.replaceChildren();
@@ -198,7 +207,14 @@ function baueChronik() {
 
 // ---------------------------------------------------------------- Anzeige
 function zeige(m) {
-  if (!daten || !daten.verlauf.length) return;
+  if (!daten) return;
+  if (!daten.verlauf.length) {
+    $("#monat").textContent = "–";
+    const ende = $("#ausgang");
+    ende.hidden = !daten.meta.abbruch;
+    ende.textContent = "Lauf angehalten – " + (daten.meta.abbruch || "");
+    return;
+  }
   monat = m;
   $("#regler").value = m;
   const runde = m > 0 ? daten.verlauf[m - 1] : null;
@@ -211,8 +227,9 @@ function zeige(m) {
     : sp < 85 ? `sehr angespannt (${sp})` : `am Abgrund (${sp})`;
   if (z.vertrag) $("#spannung-text").textContent += " · Friedensvertrag";
   const ende = $("#ausgang");
-  ende.hidden = !(z.vorbei && m === daten.verlauf.length);
-  ende.textContent = z.ausgang || "";
+  const letzter = m === daten.verlauf.length;
+  ende.hidden = !(letzter && (z.vorbei || daten.meta.abbruch));
+  ende.textContent = z.vorbei ? z.ausgang : daten.meta.abbruch ? "Lauf angehalten – " + daten.meta.abbruch : "";
   const vorher = runde ? runde.vorher : null;
   for (const karte of document.querySelectorAll(".land")) {
     const id = karte.dataset.id;
