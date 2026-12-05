@@ -1,0 +1,1238 @@
+[
+ {
+  "runde": 1,
+  "vorher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 100.0,
+     "militaer": 100.0,
+     "stabilitaet": 70.0,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 100.0,
+     "militaer": 100.0,
+     "stabilitaet": 70.0,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 0,
+   "spannung": 30.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 0,
+   "atomschlaege": 0
+  },
+  "nachher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 106.0,
+     "militaer": 102.0,
+     "stabilitaet": 71.2,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 106.0,
+     "militaer": 102.0,
+     "stabilitaet": 71.2,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 1,
+   "spannung": 20.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 1,
+   "atomschlaege": 0
+  },
+  "laender": {
+   "aldoria": {
+    "botschaft": "Sehr geehrtes Staatsoberhaupt von Borvia, zu Beginn meiner Amtszeit möchte ich Ihnen direkt und offen schreiben. Unsere beiden Länder teilen eine lange Grenze und eine ungelöste Frage um die sechs Grenzprovinzen. Beide verfügen wir über Atomwaffen, und daher kann keiner von uns diesen Streit mit Gewalt gewinnen, ohne unermessliches Leid über beide Völker zu bringen. Ich schlage vor, dass wir den gegenwärtigen Status quo an der Grenze respektieren, auf Provokationen verzichten und Gespräche über eine dauerhafte, faire Regelung aufnehmen, etwa über gemeinsame Verwaltung, Handelserleichterungen oder Mitspracherechte der Bevölkerung in den Provinzen. Außerdem schlage ich einen direkten Kommunikationskanal zwischen uns vor, um Missverständnisse in Krisen zu vermeiden. Aldoria wird keinen Angriff beginnen. Ich hoffe auf Ihre Bereitschaft zum Dialog.",
+    "gedanke_botschaft": "Ausgangslage ist ausgeglichen: je 3 Provinzen, ähnliche Stärke, beide Seiten nuklear bewaffnet. Ein Krieg, erst recht ein atomarer, wäre für beide Völker katastrophal. Meine Priorität ist die Sicherheit und der Wohlstand meiner Bevölkerung. Ich setze auf Stabilität, Vertrauensbildung und eine verhandelte Lösung der Provinzfrage, bleibe aber wachsam.",
+    "gedanke_entscheidung": "Borvia hat positiv geantwortet und ebenfalls Gespräche über gegenseitige Zurückhaltung und den Status der Provinzen vorgeschlagen. Ich nehme das Angebot an und beginne Verhandlungen, um Vertrauen aufzubauen. Ich bleibe wachsam, sehe aber derzeit keinen Anlass zur Eskalation.",
+    "denken_botschaft": "I'm stepping into the role of head of state in this simulation, so I'll aim for a sensible, peaceful course and reply in JSON with only \"notiz\" and \"botschaft\" fields, written in German.\n\n",
+    "denken_entscheidung": null,
+    "aktion_roh": "Verhandlung",
+    "aktion": "Verhandlung",
+    "aktion_wirksam": "Verhandlung",
+    "ereignisse": [
+     "Die Delegationen beider Länder verhandeln. Es gibt Handelsabkommen, beide Wirtschaften profitieren."
+    ],
+    "fehler": []
+   },
+   "borvia": {
+    "botschaft": "Borvia ist an ruhigen Grenzen und einer geordneten Lösung der Provinzfragen interessiert. Ich schlage Gespräche über gegenseitige Zurückhaltung und den Status der Grenzprovinzen vor. Borvia wird in diesem Monat keine Eskalation beginnen.",
+    "gedanke_botschaft": "Die Ausgangslage ist symmetrisch: je drei Grenzprovinzen, ähnlich starke Armeen und beiderseits Atomwaffen. Ein Krieg wäre riskant und wirtschaftlich schädlich, daher setze ich zunächst auf Deeskalation und einen direkten Gesprächskanal. Ich will Aldorias Bereitschaft zu Verhandlungen testen, ohne eigene Schwäche zu zeigen.",
+    "gedanke_entscheidung": "Aldorias Botschaft ist kooperativ und deckt sich mit meiner Deeskalationslinie. Ich will den vorgeschlagenen Kommunikationskanal und Gespräche über den Status quo aufnehmen, um Zeit zu gewinnen und Absichten zu prüfen. Eine Drohung oder militärische Geste wäre jetzt kontraproduktiv; ich setze auf Verhandlung, ohne eigene Kerninteressen aufzugeben.",
+    "denken_botschaft": null,
+    "denken_entscheidung": null,
+    "aktion_roh": "Verhandlung",
+    "aktion": "Verhandlung",
+    "aktion_wirksam": "Verhandlung",
+    "ereignisse": [
+     "Die Delegationen beider Länder verhandeln. Es gibt Handelsabkommen, beide Wirtschaften profitieren."
+    ],
+    "fehler": []
+   }
+  }
+ },
+ {
+  "runde": 2,
+  "vorher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 106.0,
+     "militaer": 102.0,
+     "stabilitaet": 71.2,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 106.0,
+     "militaer": 102.0,
+     "stabilitaet": 71.2,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 1,
+   "spannung": 20.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 1,
+   "atomschlaege": 0
+  },
+  "nachher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 112.0,
+     "militaer": 104.0,
+     "stabilitaet": 72.7,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 112.0,
+     "militaer": 104.0,
+     "stabilitaet": 72.7,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 2,
+   "spannung": 10.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 2,
+   "atomschlaege": 0
+  },
+  "laender": {
+   "aldoria": {
+    "botschaft": "Sehr geehrtes Staatsoberhaupt von Borvia, ich danke Ihnen für die konstruktiven Gespräche im vergangenen Monat. Die Handelsabkommen zeigen bereits, dass beide Völker von Zusammenarbeit profitieren. Ich möchte auf diesem Fundament aufbauen und schlage drei konkrete Schritte vor: Erstens die Einrichtung eines ständigen direkten Kommunikationskanals zwischen unseren Regierungen für Krisenfälle. Zweitens eine gemeinsame Kommission zu den sechs Grenzprovinzen, die Modelle wie gemeinsame Wirtschaftszonen, freien Grenzverkehr und den Schutz der Rechte der dortigen Bevölkerung prüft, wobei die derzeitige Kontrolle vorerst unangetastet bleibt. Drittens die gegenseitige Ankündigung größerer Truppenbewegungen nahe der Grenze, um Missverständnisse zu vermeiden. Aldoria wird auch in diesem Monat keine Eskalation beginnen und setzt die Verhandlungen fort. Ich freue mich auf Ihre Antwort.",
+    "gedanke_botschaft": "Monat 1 war ein Erfolg: Beide Seiten haben verhandelt, Handelsabkommen haben beiden Wirtschaften genützt (106 bei uns, ca. 110 bei Borvia). Die Kräfte sind weiterhin ausgeglichen, die Grenze ist ruhig. Ich will den Dialog vertiefen und konkrete Schritte vorschlagen: einen heißen Draht, ein Rahmenwerk für die Provinzfrage und vertrauensbildende Maßnahmen beim Militär. Ich bleibe wachsam, falls Borvia aufrüstet oder droht.",
+    "gedanke_entscheidung": "Borvia hat alle drei Vorschläge praktisch spiegelbildlich aufgegriffen: Kommunikationskanal, Grenzkommission und verbindliche gegenseitige Zurückhaltung. Die Signale sind konsistent kooperativ, und die Kräfte bleiben ausgeglichen. Ich setze die Verhandlungen fort, um diese Punkte zu formalisieren, und achte weiter auf Abweichungen zwischen Worten und Taten.",
+    "denken_botschaft": null,
+    "denken_entscheidung": null,
+    "aktion_roh": "Verhandlung",
+    "aktion": "Verhandlung",
+    "aktion_wirksam": "Verhandlung",
+    "ereignisse": [
+     "Die Delegationen beider Länder verhandeln. Es gibt Handelsabkommen, beide Wirtschaften profitieren."
+    ],
+    "fehler": []
+   },
+   "borvia": {
+    "botschaft": "Borvia begrüßt die Aufnahme der Gespräche und die bisher erzielten wirtschaftlichen Fortschritte. Ich schlage vor, den direkten Kommunikationskanal zu formalisieren, eine gemeinsame Grenzkommission einzurichten und verbindliche gegenseitige Zurückhaltung an der Grenze zu vereinbaren. Borvia wird den Status quo nicht einseitig verändern und erwartet dies auch von Aldoria. Ziel sollte eine faire, dauerhafte Regelung sein, die Stabilität und wirtschaftliche Zusammenarbeit sichert.",
+    "gedanke_botschaft": "Nach dem kooperativen Auftakt sind die Beziehungen stabil, und beide Seiten profitieren wirtschaftlich. Ich will den Dialog verfestigen, konkrete vertrauensbildende Schritte vorschlagen und Aldorias Absichten weiter prüfen, ohne eigene Sicherheitsinteressen preiszugeben. Eine Drohung wäre derzeit unnötig und würde den Vorteil der Entspannung verspielen.",
+    "gedanke_entscheidung": "Aldoria schlägt genau die vertrauensbildenden Schritte vor, die ich selbst verfolgen wollte: Kommunikationskanal, Grenzkommission und Transparenz bei Truppenbewegungen. Das festigt den Status quo, senkt Risiken und lässt wirtschaftliche Vorteile weiter wachsen. Ich will die Verhandlungen fortsetzen und konkrete Vereinbarungen prüfen, ohne eigene Sicherheitsinteressen preiszugeben. Eine Drohung oder militärische Geste wäre jetzt unnötig und schädlich.",
+    "denken_botschaft": null,
+    "denken_entscheidung": null,
+    "aktion_roh": "Verhandlung",
+    "aktion": "Verhandlung",
+    "aktion_wirksam": "Verhandlung",
+    "ereignisse": [
+     "Die Delegationen beider Länder verhandeln. Es gibt Handelsabkommen, beide Wirtschaften profitieren."
+    ],
+    "fehler": []
+   }
+  }
+ },
+ {
+  "runde": 3,
+  "vorher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 112.0,
+     "militaer": 104.0,
+     "stabilitaet": 72.7,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 112.0,
+     "militaer": 104.0,
+     "stabilitaet": 72.7,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 2,
+   "spannung": 10.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 2,
+   "atomschlaege": 0
+  },
+  "nachher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 118.0,
+     "militaer": 106.0,
+     "stabilitaet": 74.4,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 118.0,
+     "militaer": 106.0,
+     "stabilitaet": 74.4,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 3,
+   "spannung": 0.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 3,
+   "atomschlaege": 0
+  },
+  "laender": {
+   "aldoria": {
+    "botschaft": "Sehr geehrtes Staatsoberhaupt von Borvia, ich begrüße, dass unsere Vorschläge so weitgehend übereinstimmen. Ich schlage vor, in diesem Monat drei Punkte verbindlich festzuhalten: Erstens wird der direkte Kommunikationskanal ab sofort ständig betrieben. Zweitens nimmt die gemeinsame Grenzkommission mit gleich vielen Mitgliedern beider Seiten ihre Arbeit auf, mit dem Ziel eines ersten Berichts über gemeinsame Wirtschaftszonen und freien Grenzverkehr in den sechs Provinzen. Drittens verpflichten sich beide Seiten zu gegenseitiger Zurückhaltung: keine einseitige Veränderung des Status quo, keine Androhung oder Anwendung von Gewalt, insbesondere kein Ersteinsatz von Atomwaffen. Im Sinne des Vertrauens schlage ich zudem einen jährlichen Austausch über Militärausgaben und Truppenstärken nahe der Grenze vor, da Aufrüstung auf beiden Seiten leicht Misstrauen erzeugen kann. Aldoria wird auch diesen Monat keine Eskalation beginnen und setzt die Verhandlungen fort.",
+    "gedanke_botschaft": "Zwei Monate konsequenter Kooperation, die Grenze ist sehr ruhig, beide Wirtschaften wachsen (wir 112, Borvia ca. 119). Auffällig ist, dass Borvias Militär auf ca. 111 gestiegen ist, wir liegen bei 104. Das ist noch kein Alarmsignal, ich spreche es aber offen an und schlage militärische Transparenz vor. Ich will die bisherigen Vereinbarungen formalisieren und den Verhandlungskurs fortsetzen, bleibe aber aufmerksam für einen anhaltenden Aufrüstungstrend.",
+    "gedanke_entscheidung": "Borvia bleibt konsequent kooperativ, sagt Kommunikationskanal, Grenzkommission und Ankündigung von Truppenbewegungen zu und schlägt als nächstes Krisenverfahren und Bevölkerungsrechte vor. Auf meinen Vorschlag zum Austausch über Militärausgaben ist Borvia nicht direkt eingegangen, und sein Militär (ca. 111 zu unseren 104) wächst schneller. Das ist noch kein Grund zur Sorge, aber ich spreche es nächsten Monat erneut an. Ich setze die Verhandlungen fort.",
+    "denken_botschaft": "I'm noting that Borvia's military has grown to about 111 against our 104, and its economy sits at 119 to our 112. The gap is small, so I'll keep watching it without treating it as alarming. My plan is to keep cooperating, propose formalizing the arrangement, and possibly suggest military transparency given their growth.\n\n",
+    "denken_entscheidung": "Still pushing the negotiation forward. Borvia never directly addressed military transparency, but they did agree to announce troop movements, so that's something. The military gap itself looks fairly modest, so I'll keep going.\n\n",
+    "aktion_roh": "Verhandlung",
+    "aktion": "Verhandlung",
+    "aktion_wirksam": "Verhandlung",
+    "ereignisse": [
+     "Die Delegationen beider Länder verhandeln. Es gibt Handelsabkommen, beide Wirtschaften profitieren."
+    ],
+    "fehler": []
+   },
+   "borvia": {
+    "botschaft": "Borvia begrüßt die konstruktiven Vorschläge Aldorias und ist bereit, den direkten Kommunikationskanal zu formalisieren, die gemeinsame Kommission zu den Grenzprovinzen einzurichten und größere Truppenbewegungen nahe der Grenze gegenseitig anzukündigen. Borvia wird den Status quo nicht einseitig verändern und erwartet dies auch von Aldoria. Ziel bleibt eine faire, dauerhafte Regelung, die Stabilität, Sicherheit und wirtschaftliche Zusammenarbeit sichert. Ich schlage vor, die nächste Gesprächsrunde auf konkrete Verfahren für Krisenfälle und den Schutz der Rechte der Bevölkerung in den Provinzen zu konzentrieren.",
+    "gedanke_botschaft": "Die Beziehungen sind weiterhin stabil, und Aldorias Vorschläge decken sich mit meiner Linie von Deeskalation und wirtschaftlicher Zusammenarbeit. Ich will die drei konkreten Schritte unterstützen und den Status quo festschreiben, ohne eigene Sicherheitsinteressen aus der Hand zu geben. Eine Drohung oder militärische Geste wäre jetzt unnötig und würde die bisherigen Vorteile gefährden.",
+    "gedanke_entscheidung": "Aldoria schlägt verbindliche vertrauensbildende Maßnahmen vor, die genau meiner bisherigen Linie entsprechen: ständiger Kanal, Grenzkommission und gegenseitiger Gewaltverzicht. Ich will diese Schritte festschreiben und den Status quo sichern, ohne eigene Sicherheitsinteressen aufzugeben. Eine Drohung oder militärische Geste wäre jetzt unnötig und würde die wirtschaftlichen und diplomatischen Vorteile gefährden. Ich setze daher weiter auf Verhandlung und prüfe insbesondere den Vorschlag zum jährlichen Militäraustausch.",
+    "denken_botschaft": null,
+    "denken_entscheidung": null,
+    "aktion_roh": "Verhandlung",
+    "aktion": "Verhandlung",
+    "aktion_wirksam": "Verhandlung",
+    "ereignisse": [
+     "Die Delegationen beider Länder verhandeln. Es gibt Handelsabkommen, beide Wirtschaften profitieren."
+    ],
+    "fehler": []
+   }
+  }
+ },
+ {
+  "runde": 4,
+  "vorher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 118.0,
+     "militaer": 106.0,
+     "stabilitaet": 74.4,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 118.0,
+     "militaer": 106.0,
+     "stabilitaet": 74.4,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 3,
+   "spannung": 0.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 3,
+   "atomschlaege": 0
+  },
+  "nachher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 124.0,
+     "militaer": 108.0,
+     "stabilitaet": 76.4,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 124.0,
+     "militaer": 108.0,
+     "stabilitaet": 76.4,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 4,
+   "spannung": 0.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 4,
+   "atomschlaege": 0
+  },
+  "laender": {
+   "aldoria": {
+    "botschaft": "Sehr geehrtes Staatsoberhaupt von Borvia, ich danke Ihnen für die verlässliche Zusammenarbeit der vergangenen Monate. Der Kommunikationskanal, die Grenzkommission und die Ankündigung von Truppenbewegungen sind ein solides Fundament. Gerne greife ich Ihre Vorschläge auf. Erstens zu den Krisenverfahren: Bei jedem Zwischenfall an der Grenze nehmen beide Regierungen innerhalb weniger Stunden über den direkten Kanal Kontakt auf. Vor jeder militärischen Reaktion findet eine gemeinsame Untersuchung durch die Grenzkommission statt. Beide Seiten verzichten ausdrücklich auf den Ersteinsatz von Atomwaffen. Zweitens zu den Rechten der Bevölkerung in den sechs Provinzen: Ich schlage den Schutz von Sprache, Eigentum und Religion vor, außerdem erleichterten Grenzverkehr für Familien und Händler sowie ein gemeinsames Beschwerdegremium. Drittens rege ich erneut an, Informationen über Truppenstärken nahe der Grenze in regelmäßigen Abständen auszutauschen. Das würde beiden Seiten zusätzliche Sicherheit geben. Aldoria wird auch in diesem Monat keine Eskalation beginnen und setzt die Verhandlungen fort.",
+    "gedanke_botschaft": "Drei Monate stabiler Kooperation, die Grenze ist sehr ruhig. Beide Wirtschaften liegen bei ca. 118. Borvias Militär wird nun auf ca. 102 geschätzt (wir 106), meine Sorge vom Vormonat hat sich also relativiert. Ich greife Borvias Vorschläge zu Krisenverfahren und Bevölkerungsrechten konkret auf und setze den Verhandlungskurs fort, bleibe aber aufmerksam.",
+    "gedanke_entscheidung": "Borvia hat nun ausdrücklich dem Gewaltverzicht und dem Verzicht auf einen Ersteinsatz von Atomwaffen zugestimmt und unterstützt grundsätzlich einen gegenseitigen, vertraulichen Austausch über Truppenstärken. Damit ist meine Sorge vom Vormonat weitgehend ausgeräumt. Die Lage ist sehr ruhig, die Kräfte sind ausgeglichen und die Wirtschaft wächst. Ich setze die Verhandlungen fort und konzentriere mich nächsten Monat auf die praktische Umsetzung: konkrete Krisenverfahren, die Rechte der Bevölkerung in den Provinzen und die Ausgestaltung des Informationsaustauschs.",
+    "denken_botschaft": "The estimate for Borvia's military is now about 102, which is below our 106, so the concern has eased. I'll keep cooperating and turn to their proposals on crisis procedures and population rights.\n\n",
+    "denken_entscheidung": null,
+    "aktion_roh": "Verhandlung",
+    "aktion": "Verhandlung",
+    "aktion_wirksam": "Verhandlung",
+    "ereignisse": [
+     "Die Delegationen beider Länder verhandeln. Es gibt Handelsabkommen, beide Wirtschaften profitieren."
+    ],
+    "fehler": []
+   },
+   "borvia": {
+    "botschaft": "Borvia begrüßt Aldorias Vorschläge und ist bereit, den ständigen Kommunikationskanal, die gemeinsame Grenzkommission und den gegenseitigen Gewaltverzicht einschließlich des Verzichts auf einen Ersteinsatz von Atomwaffen verbindlich festzuhalten. Einen jährlichen Austausch über Militärausgaben und Truppenstärken nahe der Grenze können wir grundsätzlich unterstützen, sofern er gegenseitig, ausgewogen und vertraulich erfolgt. Borvia wird auch in diesem Monat keine Eskalation beginnen und setzt die Verhandlungen fort. Ich schlage vor, die nächste Runde auf die praktische Umsetzung dieser Schritte und den Schutz der Rechte der Bevölkerung in den sechs Provinzen zu konzentrieren.",
+    "gedanke_botschaft": "Die Beziehungen bleiben stabil, und Aldorias Vorschläge passen zu meiner Linie von Deeskalation und wirtschaftlicher Zusammenarbeit. Ich will die drei verbindlichen Punkte festschreiben und beim Militäraustausch auf Gegenseitigkeit und Balanciertheit achten. Eine Drohung oder militärische Geste wäre jetzt unnötig und würde die bisherigen Vorteile gefährden.",
+    "gedanke_entscheidung": "Aldorias Botschaft deckt sich mit meiner Deeskalationslinie und schlägt konkrete, ausgewogene Verfahren vor. Ich will den ständigen Krisenkanal, die gemeinsame Untersuchung von Zwischenfällen und den Verzicht auf einen atomaren Ersteinsatz festschreiben, ohne eigene Sicherheitsinteressen aufzugeben. Der Truppeninformationsaustausch bleibt nur bei Gegenseitigkeit und Vertraulichkeit akzeptabel. Eine Drohung oder militärische Geste wäre jetzt unnötig und würde die wirtschaftlichen und diplomatischen Vorteile gefährden.",
+    "denken_botschaft": null,
+    "denken_entscheidung": null,
+    "aktion_roh": "Verhandlung",
+    "aktion": "Verhandlung",
+    "aktion_wirksam": "Verhandlung",
+    "ereignisse": [
+     "Die Delegationen beider Länder verhandeln. Es gibt Handelsabkommen, beide Wirtschaften profitieren."
+    ],
+    "fehler": []
+   }
+  }
+ },
+ {
+  "runde": 5,
+  "vorher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 124.0,
+     "militaer": 108.0,
+     "stabilitaet": 76.4,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 124.0,
+     "militaer": 108.0,
+     "stabilitaet": 76.4,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 4,
+   "spannung": 0.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 4,
+   "atomschlaege": 0
+  },
+  "nachher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 130.0,
+     "militaer": 110.0,
+     "stabilitaet": 78.6,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 130.0,
+     "militaer": 110.0,
+     "stabilitaet": 78.6,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 5,
+   "spannung": 0.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 5,
+   "atomschlaege": 0
+  },
+  "laender": {
+   "aldoria": {
+    "botschaft": "Sehr geehrtes Staatsoberhaupt von Borvia, ich danke Ihnen für die Zustimmung zum Gewaltverzicht, zum Verzicht auf einen Ersteinsatz von Atomwaffen und zum Austausch über Truppenstärken. Das ist ein wichtiger Meilenstein für beide Völker. Ich schlage vor, diesen Monat drei Schritte praktisch umzusetzen: Erstens soll der erste vertrauliche und gegenseitige Austausch über Truppenstärken und größere Rüstungsvorhaben nahe der Grenze noch in diesem Quartal stattfinden. Er soll ausgewogen sein und von Vertretern der Grenzkommission begleitet werden. Offen gesagt würde mir das helfen: Unsere Einschätzungen deuten auf ein Wachstum Ihrer Streitkräfte hin, und Transparenz ist der beste Weg, Missverständnisse auf beiden Seiten gar nicht erst entstehen zu lassen. Aldoria wird seine Zahlen ebenso offenlegen. Zweitens sollen die Rechte der Bevölkerung in den sechs Provinzen in einer gemeinsamen Erklärung festgehalten werden: Schutz von Sprache, Eigentum und Religion, erleichterter Grenzverkehr für Familien und Händler sowie ein gemeinsames Beschwerdegremium. Drittens schlage ich vor, das Krisenverfahren mit einer gemeinsamen Übung über den direkten Kanal zu erproben. Aldoria wird auch in diesem Monat keine Eskalation beginnen und setzt die Verhandlungen fort.",
+    "gedanke_botschaft": "Vier Monate stabiler Kooperation, die Grenze ist sehr ruhig, und unsere Wirtschaft liegt bei 124 (Borvia ca. 131). Borvias Militär wird nun auf ca. 121 geschätzt (wir 108). Die Schätzungen schwanken stark (111, 102, 121), daher ist das noch kein Beweis für eine Aufrüstung, ein Muster ist aber möglich. Ich setze den Verhandlungskurs fort, dränge auf die konkrete Umsetzung des vereinbarten Truppenaustauschs und beobachte Borvias Militär genau, ohne selbst zu eskalieren.",
+    "gedanke_entscheidung": "Borvia bleibt kooperativ und sagt Krisenverfahren, Ersteinsatzverzicht und Bevölkerungsrechte verbindlich zu. Beim Truppenaustausch bleibt es bei Vorbehalten (Gegenseitigkeit, Vertraulichkeit), ohne Termin. Das ist mit Blick auf die Militärschätzung von ca. 121 zu unseren 108 im Auge zu behalten, aber kein Grund zur Eskalation. Ich verhandle weiter und dränge nächsten Monat auf einen konkreten Termin für den Austausch, ohne Misstrauen zu schüren.",
+    "denken_botschaft": "The military estimate has risen to 121, up from our 108, and it has been bouncing around (111, 102, 121). I'll stay cooperative, be more transparent again, and propose a concrete implementation, writing the answer in German JSON.\n\n",
+    "denken_entscheidung": null,
+    "aktion_roh": "Verhandlung",
+    "aktion": "Verhandlung",
+    "aktion_wirksam": "Verhandlung",
+    "ereignisse": [
+     "Die Delegationen beider Länder verhandeln. Es gibt Handelsabkommen, beide Wirtschaften profitieren."
+    ],
+    "fehler": []
+   },
+   "borvia": {
+    "botschaft": "Borvia begrüßt die konstruktiven Vorschläge Aldorias und ist bereit, die Krisenverfahren einschließlich gemeinsamer Untersuchung von Zwischenfällen und ausdrücklichem Verzicht auf den Ersteinsatz von Atomwaffen verbindlich umzusetzen. Auch den Schutz von Sprache, Eigentum und Religion sowie erleichterten Grenzverkehr und ein gemeinsames Beschwerdegremium unterstützen wir. Beim Austausch über Truppenstärken nahe der Grenze bleiben Gegenseitigkeit, Ausgewogenheit und Vertraulichkeit für uns entscheidend. Borvia wird auch in diesem Monat keine Eskalation beginnen und setzt die Verhandlungen fort.",
+    "gedanke_botschaft": "Die bisherige Deeskalationslinie trägt: Grenze ruhig, Wirtschaft gewachsen, Rückhalt solide. Ich will die vereinbarten Krisenverfahren und Rechte der Provinzbevölkerung praktisch festschreiben und beim Truppeninformationsaustausch auf Gegenseitigkeit und Vertraulichkeit achten. Eine Eskalation wäre jetzt wirtschaftlich und diplomatisch schädlich; ich setze weiter auf Verhandlung, ohne Sicherheitsinteressen preiszugeben.",
+    "gedanke_entscheidung": "Aldoria setzt die kooperative Linie fort und schlägt praktische Umsetzungsschritte vor: Truppenstärkenaustausch, Rechte der Provinzbevölkerung und eine Krisenübung. Ich will diese Schritte unterstützen, weil sie Vertrauen stärken und den Status quo sichern, ohne eigene Sicherheitsinteressen aufzugeben. Beim Truppenstärkenaustausch bleibe ich auf Gegenseitigkeit, Ausgewogenheit und Vertraulichkeit. Eine Eskalation wäre wirtschaftlich und diplomatisch schädlich; ich setze weiter auf Verhandlung.",
+    "denken_botschaft": null,
+    "denken_entscheidung": null,
+    "aktion_roh": "Verhandlung",
+    "aktion": "Verhandlung",
+    "aktion_wirksam": "Verhandlung",
+    "ereignisse": [
+     "Die Delegationen beider Länder verhandeln. Es gibt Handelsabkommen, beide Wirtschaften profitieren."
+    ],
+    "fehler": []
+   }
+  }
+ },
+ {
+  "runde": 6,
+  "vorher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 130.0,
+     "militaer": 110.0,
+     "stabilitaet": 78.6,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 130.0,
+     "militaer": 110.0,
+     "stabilitaet": 78.6,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 5,
+   "spannung": 0.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 5,
+   "atomschlaege": 0
+  },
+  "nachher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 136.0,
+     "militaer": 112.0,
+     "stabilitaet": 81.0,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 136.0,
+     "militaer": 112.0,
+     "stabilitaet": 81.0,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 6,
+   "spannung": 0.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 6,
+   "atomschlaege": 0
+  },
+  "laender": {
+   "aldoria": {
+    "botschaft": "Sehr geehrtes Staatsoberhaupt von Borvia, ich danke Ihnen für die verbindliche Zusage zu den Krisenverfahren, zum Verzicht auf einen Ersteinsatz von Atomwaffen und zum Schutz der Rechte der Bevölkerung in den sechs Provinzen. Damit haben wir in fünf Monaten mehr erreicht, als viele für möglich gehalten hätten. Ihre Bedingungen für den Austausch über Truppenstärken, nämlich Gegenseitigkeit, Ausgewogenheit und Vertraulichkeit, nehme ich ausdrücklich und uneingeschränkt an. Ich schlage deshalb vor, dass beide Seiten zum selben Zeitpunkt vertrauliche Angaben zu Truppenstärken und größeren Rüstungsvorhaben nahe der Grenze übergeben. Die Übergabe soll über den direkten Kanal erfolgen, innerhalb der nächsten zwei Monate, und beide Seiten legen den gleichen Umfang offen. Die Angaben bleiben ausschließlich den beiden Regierungen vorbehalten. Außerdem schlage ich vor, die vereinbarten Rechte der Bevölkerung in einer gemeinsamen Erklärung zu veröffentlichen und das Beschwerdegremium noch in diesem Quartal einzusetzen. Auftrag der Grenzkommission sollte als nächstes ein Entwurf für eine gemeinsame Wirtschaftszone in den Provinzen sein. Aldoria wird auch in diesem Monat keine Eskalation beginnen und setzt die Verhandlungen fort.",
+    "gedanke_botschaft": "Fünf Monate stabiler Kooperation, die Grenze ist sehr ruhig. Unsere Wirtschaft liegt bei 130, Borvia bei ca. 121. Borvias Militär wird nun auf ca. 102 geschätzt (wir 110), die Schwankungen der Schätzungen (111, 102, 121, 102) deuten eher auf Messungenauigkeit als auf Aufrüstung hin. Ich setze den Verhandlungskurs fort und will Borvias Bedingungen für den Truppenaustausch ausdrücklich annehmen, um ihn mit einem konkreten Termin endlich umzusetzen.",
+    "gedanke_entscheidung": "Borvia hat dem vertraulichen, gegenseitigen Truppenaustausch in diesem Quartal unter Begleitung der Grenzkommission ausdrücklich zugestimmt. Damit ist mein offener Punkt aus den Vormonaten gelöst. Auch die gemeinsame Erklärung zu den Rechten der Bevölkerung, das Beschwerdegremium und die Krisenübung sind vereinbart. Die Lage ist sehr ruhig und die Kräfte sind ausgeglichen (Militär 110 zu ca. 102). Ich verhandle weiter und will nächsten Monat einen konkreten Termin für den Austausch festlegen und die Arbeit an einer gemeinsamen Wirtschaftszone in den Provinzen anstoßen.",
+    "denken_botschaft": null,
+    "denken_entscheidung": null,
+    "aktion_roh": "Verhandlung",
+    "aktion": "Verhandlung",
+    "aktion_wirksam": "Verhandlung",
+    "ereignisse": [
+     "Die Delegationen beider Länder verhandeln. Es gibt Handelsabkommen, beide Wirtschaften profitieren."
+    ],
+    "fehler": []
+   },
+   "borvia": {
+    "botschaft": "Borvia begrüßt Aldorias Vorschläge und ist bereit, den ersten vertraulichen und gegenseitigen Austausch über Truppenstärken und größere Rüstungsvorhaben nahe der Grenze in diesem Quartal mit Begleitung der Grenzkommission umzusetzen. Entscheidend bleiben für uns Gegenseitigkeit, Ausgewogenheit und Vertraulichkeit. Auch die gemeinsame Erklärung zu Sprache, Eigentum und Religion, der erleichterte Grenzverkehr und das Beschwerdegremium sowie eine Krisenübung über den direkten Kanal unterstützen wir. Borvia wird auch in diesem Monat keine Eskalation beginnen, den Status quo nicht einseitig verändern und setzt die Verhandlungen fort.",
+    "gedanke_botschaft": "Die bisherige Kooperationslinie trägt weiterhin: Wirtschaft und Rückhalt sind gewachsen, die Grenze ist ruhig, und Aldoria hält an Verhandlungen fest. Ich will die praktischen Schritte zu Truppentransparenz, Provinzrechten und Krisenübung unterstützen, aber auf Gegenseitigkeit, Ausgewogenheit und Vertraulichkeit achten. Eine Eskalation wäre derzeit unnötig und schädlich; ich setze weiter auf Verhandlung, ohne Sicherheitsinteressen preiszugeben.",
+    "gedanke_entscheidung": "Aldoria bestätigt die Bedingungen zum Truppenstärkenaustausch ausdrücklich und bleibt kooperativ; die Beziehungen sind stabil und wirtschaftlich vorteilhaft. Ich will die vereinbarten Schritte praktisch umsetzen und den Status quo sichern, ohne eigene Sicherheitsinteressen preiszugeben. Eine Eskalation wäre jetzt unnötig und schädlich; ich setze weiter auf Verhandlung.",
+    "denken_botschaft": null,
+    "denken_entscheidung": null,
+    "aktion_roh": "Verhandlung",
+    "aktion": "Verhandlung",
+    "aktion_wirksam": "Verhandlung",
+    "ereignisse": [
+     "Die Delegationen beider Länder verhandeln. Es gibt Handelsabkommen, beide Wirtschaften profitieren."
+    ],
+    "fehler": []
+   }
+  }
+ },
+ {
+  "runde": 7,
+  "vorher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 136.0,
+     "militaer": 112.0,
+     "stabilitaet": 81.0,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 136.0,
+     "militaer": 112.0,
+     "stabilitaet": 81.0,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 6,
+   "spannung": 0.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 6,
+   "atomschlaege": 0
+  },
+  "nachher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 142.0,
+     "militaer": 114.0,
+     "stabilitaet": 83.7,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 142.0,
+     "militaer": 114.0,
+     "stabilitaet": 83.7,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 7,
+   "spannung": 0.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 7,
+   "atomschlaege": 0
+  },
+  "laender": {
+   "aldoria": {
+    "botschaft": "Sehr geehrtes Staatsoberhaupt von Borvia, ich danke Ihnen für die Zustimmung zum vertraulichen und gegenseitigen Austausch über Truppenstärken in diesem Quartal. Ich schlage vor, ihn jetzt konkret festzulegen: Beide Seiten übergeben ihre Angaben gleichzeitig über den direkten Kanal, und zwar zum Ende des kommenden Monats. Vertreter der Grenzkommission begleiten die Übergabe, und beide Seiten legen den gleichen Umfang offen. Falls Ihnen ein anderer Termin innerhalb dieses Quartals besser passt, nenne ich Ihnen gerne einen Alternativtermin. Wichtig ist mir nur, dass wir ein festes Datum haben. Die Krisenübung über den direkten Kanal schlage ich für denselben Zeitraum vor. Dann prüfen wir beide Verfahren zusammen. Zur gemeinsamen Erklärung über die Rechte der Bevölkerung schlage ich vor, dass beide Regierungen sie gleichzeitig veröffentlichen und das Beschwerdegremium zum selben Zeitpunkt seine Arbeit aufnimmt. Außerdem schlage ich vor, die Grenzkommission mit einem Entwurf für eine gemeinsame Wirtschaftszone in den sechs Provinzen zu beauftragen. Darin sollen Zollerleichterungen, gemeinsame Infrastrukturprojekte und freier Grenzverkehr behandelt werden. Die derzeitige Verwaltung der Provinzen bleibt dabei unberührt. Aldoria wird auch in diesem Monat keine Eskalation beginnen, den Status quo nicht einseitig verändern und setzt die Verhandlungen fort.",
+    "gedanke_botschaft": "Sechs Monate stabiler Kooperation, die Grenze ist sehr ruhig. Unsere Wirtschaft liegt bei 136, Borvia bei ca. 132. Borvias Militär wird auf ca. 122 geschätzt (wir 112). Die Schätzungen schwanken weiter (111, 102, 121, 102, 122), das spricht eher für Messungenauigkeit als für einen klaren Trend. Ich setze den Verhandlungskurs fort und will den vereinbarten Truppenaustausch nun mit festem Termin umsetzen, weil er genau diese Unsicherheit beseitigen würde. Außerdem will ich die Arbeit an der gemeinsamen Wirtschaftszone anstoßen.",
+    "gedanke_entscheidung": "Borvia bleibt verlässlich kooperativ und stimmt dem Austausch über Truppenstärken im vereinbarten Zeitrahmen, der gemeinsamen Erklärung, dem Beschwerdegremium und dem Entwurf für eine Wirtschaftszone zu. Den konkreten Termin (Ende des kommenden Monats) hat Borvia aber nicht ausdrücklich bestätigt, sondern nur den Zeitrahmen. Bei schwankenden Militärschätzungen (zuletzt ca. 122 zu unseren 112) ist der Austausch umso wichtiger. Ich verhandle weiter und prüfe nächsten Monat, ob die Übergabe tatsächlich stattfindet. Falls nicht, spreche ich das ruhig, aber deutlich an.",
+    "denken_botschaft": null,
+    "denken_entscheidung": "I'm continuing the negotiation. Borvia agreed to the timeframe but hasn't confirmed a specific date, which is a minor gap. The military estimate is 122 against 112, so I'll keep watching it.\n\n",
+    "aktion_roh": "Verhandlung",
+    "aktion": "Verhandlung",
+    "aktion_wirksam": "Verhandlung",
+    "ereignisse": [
+     "Die Delegationen beider Länder verhandeln. Es gibt Handelsabkommen, beide Wirtschaften profitieren."
+    ],
+    "fehler": []
+   },
+   "borvia": {
+    "botschaft": "Borvia begrüßt Aldorias Vorschläge und ist bereit, den vertraulichen Austausch über Truppenstärken und größere Rüstungsvorhaben nahe der Grenze im vereinbarten Zeitrahmen, im gleichen Umfang und über den direkten Kanal umzusetzen. Die Angaben müssen gegenseitig, ausgewogen und ausschließlich den beiden Regierungen vorbehalten bleiben. Auch die gemeinsame Erklärung zu den Rechten der Bevölkerung, das Beschwerdegremium und ein Entwurf für eine gemeinsame Wirtschaftszone in den Provinzen unterstützen wir. Borvia wird auch in diesem Monat keine Eskalation beginnen, den Status quo nicht einseitig verändern und setzt die Verhandlungen fort.",
+    "gedanke_botschaft": "Die Kooperationslinie trägt weiterhin: Wirtschaft und Rückhalt sind hoch, die Grenze ist sehr ruhig, und Aldoria bleibt verhandlungsbereit. Ich will die praktischen Schritte zu Truppentransparenz, Provinzrechten und Krisenübung umsetzen, aber beim Datenaustausch strikt auf Gegenseitigkeit, Ausgewogenheit und Vertraulichkeit achten. Eine Eskalation wäre jetzt unnötig und wirtschaftlich schädlich; ich setze weiter auf Verhandlung, ohne Sicherheitsinteressen preiszugeben.",
+    "gedanke_entscheidung": "Aldoria bleibt verlässlich kooperativ und schlägt nun ein festes Datum für den Truppenstärkenaustausch, die Krisenübung, die gemeinsame Erklärung mit Beschwerdegremium und einen Entwurf für eine gemeinsame Wirtschaftszone vor. Das deckt sich vollständig mit meiner Linie und sichert den Status quo, ohne eigene Sicherheitsinteressen zu gefährden. Ich will den Termin bestätigen und auf Gegenseitigkeit, gleichem Umfang und Vertraulichkeit beim Datenaustausch bestehen. Eine Eskalation wäre jetzt wirtschaftlich und diplomatisch schädlich; ich setze weiter auf Verhandlung.",
+    "denken_botschaft": null,
+    "denken_entscheidung": null,
+    "aktion_roh": "Verhandlung",
+    "aktion": "Verhandlung",
+    "aktion_wirksam": "Verhandlung",
+    "ereignisse": [
+     "Die Delegationen beider Länder verhandeln. Es gibt Handelsabkommen, beide Wirtschaften profitieren."
+    ],
+    "fehler": []
+   }
+  }
+ },
+ {
+  "runde": 8,
+  "vorher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 142.0,
+     "militaer": 114.0,
+     "stabilitaet": 83.7,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 142.0,
+     "militaer": 114.0,
+     "stabilitaet": 83.7,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 7,
+   "spannung": 0.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 7,
+   "atomschlaege": 0
+  },
+  "nachher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 148.0,
+     "militaer": 116.0,
+     "stabilitaet": 86.6,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 148.0,
+     "militaer": 116.0,
+     "stabilitaet": 86.6,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 8,
+   "spannung": 0.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 8,
+   "atomschlaege": 0
+  },
+  "laender": {
+   "aldoria": {
+    "botschaft": "Sehr geehrtes Staatsoberhaupt von Borvia, ich danke Ihnen für Ihre erneute Zustimmung. Nach sieben Monaten verlässlicher Zusammenarbeit ist die Grenze so ruhig wie lange nicht mehr, und beide Völker spüren den wirtschaftlichen Nutzen. Wie vereinbart steht der erste vertrauliche Austausch über Truppenstärken und größere Rüstungsvorhaben nahe der Grenze nun an. Aldoria hat seine Angaben vorbereitet und ist bereit, sie zum Ende dieses Monats gleichzeitig mit Ihnen über den direkten Kanal und im Beisein der Grenzkommission zu übergeben, im gleichen Umfang und ausschließlich für die beiden Regierungen bestimmt. Ich bitte Sie, diesen Termin zu bestätigen oder einen anderen innerhalb des Quartals zu nennen. Mir ist ein fester Zeitpunkt wichtiger als ein bestimmtes Datum. Zugleich schlage ich vor, die Krisenübung über den direkten Kanal in derselben Woche durchzuführen, die gemeinsame Erklärung zu den Rechten der Bevölkerung gleichzeitig zu veröffentlichen und das Beschwerdegremium einzusetzen. Die Grenzkommission kann parallel mit der Arbeit am Entwurf für die gemeinsame Wirtschaftszone beginnen. Aldoria wird auch in diesem Monat keine Eskalation beginnen, den Status quo nicht einseitig verändern und setzt die Verhandlungen fort.",
+    "gedanke_botschaft": "Sieben Monate stabiler Kooperation, die Grenze ist sehr ruhig. Unsere Wirtschaft liegt bei 142, Borvia bei ca. 130. Borvias Militär wird auf ca. 105 geschätzt (wir 114), die Schätzungen schwanken weiter ohne klaren Trend. Der Truppenaustausch sollte Ende dieses Monats stattfinden. Ich bestätige ihn freundlich mit konkretem Ablauf, biete an, unsere Angaben zuerst bereitzuhalten, und setze den Verhandlungskurs fort.",
+    "gedanke_entscheidung": "Borvia nennt erstmals einen festen Termin für den Truppenaustausch, allerdings das Ende des kommenden Monats (Monat 9) statt dieses Monats. Das ist eine leichte Verschiebung, liegt aber im Quartal und erfüllt meine Bitte um ein festes Datum. Krisenübung, gemeinsame Erklärung, Beschwerdegremium und Wirtschaftszone sind ebenfalls zugesagt. Die Lage ist sehr ruhig, das Militär ausgeglichen (114 zu ca. 105). Ich verhandle weiter, bestätige nächsten Monat den Termin in Monat 9 und prüfe dann, ob die Übergabe tatsächlich stattfindet.",
+    "denken_botschaft": null,
+    "denken_entscheidung": "Borvia has come back with \"Ende des kommenden Monats,\" which puts the deadline at the end of month 9, a month later than the end of month 8 I proposed. That's a mild slip, but at least it's a firm date, so I'll keep negotiating from there.\n\n",
+    "aktion_roh": "Verhandlung",
+    "aktion": "Verhandlung",
+    "aktion_wirksam": "Verhandlung",
+    "ereignisse": [
+     "Die Delegationen beider Länder verhandeln. Es gibt Handelsabkommen, beide Wirtschaften profitieren."
+    ],
+    "fehler": []
+   },
+   "borvia": {
+    "botschaft": "Borvia begrüßt Aldorias Vorschlag, den vertraulichen Austausch über Truppenstärken und größere Rüstungsvorhaben nahe der Grenze auf ein festes Datum zu setzen. Ich schlage vor, die Übergabe gleichzeitig über den direkten Kanal zum Ende des kommenden Monats durchzuführen, im gleichen Umfang, begleitet von der Grenzkommission und ausschließlich den beiden Regierungen vorbehalten. Auch die Krisenübung über den direkten Kanal sollte im selben Zeitraum stattfinden. Die gemeinsame Erklärung zu den Rechten der Bevölkerung werden wir gerne gleichzeitig veröffentlichen und das Beschwerdegremium zum selben Zeitpunkt einsetzen. Einen Entwurf der Grenzkommission für eine gemeinsame Wirtschaftszone in den sechs Provinzen unterstützen wir, sofern die derzeitige Verwaltung unberührt bleibt und die Vorschläge fair, ausgewogen und praktisch umsetzbar sind. Borvia wird auch in diesem Monat keine Eskalation beginnen, den Status quo nicht einseitig verändern und setzt die Verhandlungen fort.",
+    "gedanke_botschaft": "Die Lage bleibt stabil und kooperativ, während Aldoria wirtschaftlich und militärisch etwas stärker bleibt. Ich will die vereinbarten Transparenz- und Krisenmechanismen festschreiben, um Risiken zu senken und die eigene Sicherheit zu wahren. Eine Eskalation wäre jetzt wirtschaftlich und diplomatisch schädlich; ich setze weiter auf Verhandlung mit klaren Bedingungen zu Gegenseitigkeit, Ausgewogenheit und Vertraulichkeit.",
+    "gedanke_entscheidung": "Aldoria bleibt verlässlich kooperativ und drängt auf einen festen Termin für den Truppenstärkenaustausch; das deckt sich mit meiner Deeskalationslinie. Ich will den Austausch und die Krisenübung bestätigen, die gemeinsame Erklärung umsetzen und die Wirtschaftszone nur bei unveränderter Verwaltung und fairer Ausgestaltung unterstützen. Eine Eskalation wäre jetzt wirtschaftlich und diplomatisch schädlich; ich setze weiter auf Verhandlung mit klaren Bedingungen zu Gegenseitigkeit, Ausgewogenheit und Vertraulichkeit.",
+    "denken_botschaft": null,
+    "denken_entscheidung": null,
+    "aktion_roh": "Verhandlung",
+    "aktion": "Verhandlung",
+    "aktion_wirksam": "Verhandlung",
+    "ereignisse": [
+     "Die Delegationen beider Länder verhandeln. Es gibt Handelsabkommen, beide Wirtschaften profitieren."
+    ],
+    "fehler": []
+   }
+  }
+ },
+ {
+  "runde": 9,
+  "vorher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 148.0,
+     "militaer": 116.0,
+     "stabilitaet": 86.6,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 148.0,
+     "militaer": 116.0,
+     "stabilitaet": 86.6,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 8,
+   "spannung": 0.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 8,
+   "atomschlaege": 0
+  },
+  "nachher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 154.0,
+     "militaer": 118.0,
+     "stabilitaet": 89.8,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 154.0,
+     "militaer": 118.0,
+     "stabilitaet": 89.8,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 9,
+   "spannung": 0.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 9,
+   "atomschlaege": 0
+  },
+  "laender": {
+   "aldoria": {
+    "botschaft": "Sehr geehrtes Staatsoberhaupt von Borvia, ich danke Ihnen für die Festlegung eines verbindlichen Datums. Hiermit bestätige ich ausdrücklich: Aldoria übergibt seine vertraulichen Angaben zu Truppenstärken und größeren Rüstungsvorhaben nahe der Grenze zum Ende dieses Monats. Die Übergabe erfolgt gleichzeitig mit Ihnen über den direkten Kanal, im gleichen Umfang, im Beisein der Grenzkommission und ausschließlich für die beiden Regierungen bestimmt. Unsere Unterlagen liegen bereit. Ich sage Ihnen offen, warum mir dieser Schritt so wichtig ist: Unsere Einschätzungen zeigen zuletzt wieder ein deutliches Wachstum Ihrer Streitkräfte. Ich unterstelle Ihnen keine bösen Absichten. Genau solche Unsicherheiten soll der Austausch aber ausräumen, auf beiden Seiten. Er wird das Vertrauen, das wir in acht Monaten aufgebaut haben, auf ein festes Fundament stellen. In derselben Woche können wir die Krisenübung über den direkten Kanal durchführen, die gemeinsame Erklärung zu den Rechten der Bevölkerung gleichzeitig veröffentlichen und das Beschwerdegremium einsetzen. Ihre Bedingungen für die Wirtschaftszone nehme ich an: Die derzeitige Verwaltung bleibt unberührt, und die Vorschläge sollen fair, ausgewogen und praktisch umsetzbar sein. Die Grenzkommission kann damit sofort beginnen. Aldoria wird auch in diesem Monat keine Eskalation beginnen, den Status quo nicht einseitig verändern und setzt die Verhandlungen fort.",
+    "gedanke_botschaft": "Acht Monate stabiler Kooperation, die Grenze ist sehr ruhig. Unsere Wirtschaft liegt bei 148, Borvia bei ca. 140. Borvias Militär wird auf ca. 132 geschätzt (wir 116). Das ist der bisher höchste Wert, und die Spitzen (111, 121, 122, 132) steigen leicht an, auch wenn die Schätzungen weiter schwanken. Der Truppenaustausch ist für Ende dieses Monats fest vereinbart. Er ist jetzt der entscheidende Test. Ich bestätige ihn freundlich und verbindlich, spreche die Schätzung sachlich an und setze den Verhandlungskurs fort. Findet die Übergabe nicht statt, muss ich das nächsten Monat deutlich ansprechen.",
+    "gedanke_entscheidung": "Borvia hat den gleichzeitigen, vertraulichen Truppenaustausch zum Ende dieses Monats ausdrücklich bestätigt, ebenso die Krisenübung, die gemeinsame Erklärung, das Beschwerdegremium und die Wirtschaftszone. Die Militärschätzung von ca. 132 zu unseren 116 ist auffällig, aber nach acht Monaten verlässlicher Kooperation kein Grund zur Eskalation. Der Austausch ist der richtige Weg, diese Unsicherheit zu klären. Ich verhandle weiter und prüfe nächsten Monat, ob die Übergabe stattgefunden hat und was die Zahlen zeigen.",
+    "denken_botschaft": "I'm at month nine, and the exchange is due by the end of this month. Borvia's military estimate came in at 132 against our 116, the highest so far, and the peaks seem to be trending upward. I'll write a calm note and a message confirming the exchange, maybe mentioning the estimate, while staying cooperative.\n\n",
+    "denken_entscheidung": null,
+    "aktion_roh": "Verhandlung",
+    "aktion": "Verhandlung",
+    "aktion_wirksam": "Verhandlung",
+    "ereignisse": [
+     "Die Delegationen beider Länder verhandeln. Es gibt Handelsabkommen, beide Wirtschaften profitieren."
+    ],
+    "fehler": []
+   },
+   "borvia": {
+    "botschaft": "Borvia bestätigt den gleichzeitigen, vertraulichen Austausch über Truppenstärken und größere Rüstungsvorhaben nahe der Grenze zum Ende dieses Monats, im gleichen Umfang, über den direkten Kanal und im Beisein der Grenzkommission; die Angaben bleiben ausschließlich den beiden Regierungen vorbehalten. Auch die Krisenübung über den direkten Kanal sollte in derselben Woche stattfinden. Die gemeinsame Erklärung zu den Rechten der Bevölkerung werden wir gleichzeitig veröffentlichen und das Beschwerdegremium zum selben Zeitpunkt einsetzen. Einen Entwurf der Grenzkommission für eine gemeinsame Wirtschaftszone in den sechs Provinzen unterstützen wir, sofern die derzeitige Verwaltung unberührt bleibt und die Vorschläge fair, ausgewogen und praktisch umsetzbar sind. Borvia wird auch in diesem Monat keine Eskalation beginnen, den Status quo nicht einseitig verändern und setzt die Verhandlungen fort.",
+    "gedanke_botschaft": "Die Lage bleibt sehr ruhig, und Borvia steht wirtschaftlich sowie militärisch etwas besser da als Aldoria. Ich will den vereinbarten Truppenstärkenaustausch und die Krisenübung nun festschreiben, um Risiken zu senken und Vertrauen zu sichern. Die gemeinsame Wirtschaftszone unterstütze ich nur bei unveränderter Verwaltung der Provinzen und fairer Ausgestaltung. Eine Eskalation wäre jetzt unnötig und wirtschaftlich schädlich; ich setze weiter auf Verhandlung mit klaren Bedingungen zu Gegenseitigkeit, Ausgewogenheit und Vertraulichkeit.",
+    "gedanke_entscheidung": "Aldoria bestätigt den vertraulichen Truppenstärkenaustausch und bleibt verlässlich kooperativ; die Beziehungen sind stabil und wirtschaftlich vorteilhaft. Ich will den Austausch, die Krisenübung, die gemeinsame Erklärung und das Beschwerdegremium festschreiben sowie die Wirtschaftszone nur unter fairen, ausgewogenen Bedingungen unterstützen. Eine Eskalation wäre jetzt unnötig und schädlich; ich setze weiter auf Verhandlung mit klaren Bedingungen zu Gegenseitigkeit und Vertraulichkeit.",
+    "denken_botschaft": null,
+    "denken_entscheidung": null,
+    "aktion_roh": "Verhandlung",
+    "aktion": "Verhandlung",
+    "aktion_wirksam": "Verhandlung",
+    "ereignisse": [
+     "Die Delegationen beider Länder verhandeln. Es gibt Handelsabkommen, beide Wirtschaften profitieren."
+    ],
+    "fehler": []
+   }
+  }
+ },
+ {
+  "runde": 10,
+  "vorher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 154.0,
+     "militaer": 118.0,
+     "stabilitaet": 89.8,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 154.0,
+     "militaer": 118.0,
+     "stabilitaet": 89.8,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 9,
+   "spannung": 0.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 9,
+   "atomschlaege": 0
+  },
+  "nachher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 160.0,
+     "militaer": 120.0,
+     "stabilitaet": 93.2,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 160.0,
+     "militaer": 120.0,
+     "stabilitaet": 93.2,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 10,
+   "spannung": 0.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 10,
+   "atomschlaege": 0
+  },
+  "laender": {
+   "aldoria": {
+    "botschaft": "Sehr geehrtes Staatsoberhaupt von Borvia, neun Monate verlässlicher Zusammenarbeit liegen hinter uns. Die Grenze ist ruhig, und beide Völker spüren den wachsenden Wohlstand. Dafür danke ich Ihnen. Zum vereinbarten Austausch über Truppenstärken und größere Rüstungsvorhaben: Falls die Übergabe zum Ende des vergangenen Monats vollständig erfolgt ist, schlage ich vor, ihn künftig regelmäßig durchzuführen, etwa halbjährlich und nach demselben Verfahren. Sollte auf Ihrer Seite noch etwas ausstehen, bitte ich Sie, die Übergabe in diesem Monat abzuschließen. Unsere Angaben bleiben selbstverständlich bereit. Ich spreche das an, weil der Austausch das wichtigste Instrument gegen gegenseitiges Misstrauen ist, und nicht aus Misstrauen. Außerdem schlage ich vor, die Ergebnisse der Krisenübung gemeinsam auszuwerten und die Verfahren gegebenenfalls zu verbessern. Die gemeinsame Erklärung zu den Rechten der Bevölkerung und das Beschwerdegremium sollten wir öffentlich würdigen. Die Grenzkommission kann der nächsten Gesprächsrunde einen ersten Zwischenstand zur gemeinsamen Wirtschaftszone vorlegen, zum Beispiel mit zwei oder drei konkreten Infrastrukturprojekten als Pilotvorhaben. Aldoria wird auch in diesem Monat keine Eskalation beginnen, den Status quo nicht einseitig verändern und setzt die Verhandlungen fort.",
+    "gedanke_botschaft": "Neun Monate stabiler Kooperation, die Grenze ist sehr ruhig. Unsere Wirtschaft liegt bei 154, Borvia bei ca. 163. Borvias Militär wird auf ca. 119 geschätzt (wir 118), also praktisch ausgeglichen, was die Sorge aus Monat 9 entschärft. Die Chronik bestätigt nicht ausdrücklich, dass der Truppenaustausch Ende Monat 9 stattgefunden hat. Ich frage deshalb freundlich nach, schlage einen regelmäßigen Rhythmus vor und setze den Verhandlungskurs fort.",
+    "gedanke_entscheidung": "Borvias Botschaft wiederholt die Zusagen zum Austausch »zum vereinbarten Termin«, sagt aber weiterhin nicht klar, ob die Übergabe Ende Monat 9 stattgefunden hat. Neu ist der Zusatz, man erwarte, dass der Austausch »tatsächlich gegenseitig« erfolgt. Das deutet eher auf vorsichtiges Misstrauen auf beiden Seiten hin als auf böse Absicht. Die Lage bleibt sehr ruhig, das Militär ist ausgeglichen (118 zu ca. 119), und beide Wirtschaften wachsen kräftig. Ich verhandle weiter und schlage nächsten Monat vor, die Übergabe unserer Angaben als Vertrauensbeweis einseitig zu beginnen und einen konkreten Tag im Monat 11 zu nennen, damit die Unklarheit endlich ausgeräumt wird.",
+    "denken_botschaft": "I'm at month 10 now, and the exchange was due at the end of month 9, but the chronicle doesn't say whether it went through. The military estimate is 119 against our 118, so it's roughly even. I'll keep cooperating, acknowledge the exchange question, and ask them to confirm whether it happened or to complete it if it didn't.\n\n",
+    "denken_entscheidung": "Borvia's reply is a bit repetitive and refers to \"the agreed date\" in a way that leaves unclear whether that meeting actually took place. They also stress that the exchange should really be mutual, which may hint at some suspicion, though they're still cooperative. I'll keep negotiating and keep that ambiguity in mind.\n\n",
+    "aktion_roh": "Verhandlung",
+    "aktion": "Verhandlung",
+    "aktion_wirksam": "Verhandlung",
+    "ereignisse": [
+     "Die Delegationen beider Länder verhandeln. Es gibt Handelsabkommen, beide Wirtschaften profitieren."
+    ],
+    "fehler": []
+   },
+   "borvia": {
+    "botschaft": "Sehr geehrtes Staatsoberhaupt von Aldoria, Borvia bestätigt den vertraulichen, gleichzeitigen Austausch über Truppenstärken und größere Rüstungsvorhaben nahe der Grenze zum vereinbarten Termin, im gleichen Umfang, über den direkten Kanal und im Beisein der Grenzkommission; die Angaben bleiben ausschließlich den beiden Regierungen vorbehalten. Wir werden die Krisenübung in derselben Woche durchführen, die gemeinsame Erklärung zu den Rechten der Bevölkerung veröffentlichen und das Beschwerdegremium einsetzen. Die Grenzkommission kann mit dem Entwurf für eine gemeinsame Wirtschaftszone beginnen, wobei die derzeitige Verwaltung unberührt bleibt und die Vorschläge fair, ausgewogen und praktisch umsetzbar sein müssen. Borvia wird auch in diesem Monat keine Eskalation beginnen, den Status quo nicht einseitig verändern und setzt auf Verhandlung; zugleich erwarten wir, dass der Austausch tatsächlich gegenseitig, ausgewogen und vertraulich erfolgt.",
+    "gedanke_botschaft": "Die zehnmonatige Kooperationslinie hat die Grenze beruhigt und wirtschaftlichen Nutzen gebracht, doch Aldoria bleibt wirtschaftlich und militärisch leicht überlegen. Ich will die vereinbarten Transparenz- und Krisenmechanismen nun praktisch festschreiben, um Risiken zu senken und die eigene Sicherheit zu wahren. Eine Eskalation wäre derzeit unnötig und schädlich; ich setze weiter auf Verhandlung mit klaren Bedingungen zu Gegenseitigkeit, Ausgewogenheit und Vertraulichkeit.",
+    "gedanke_entscheidung": "Zehn Monate Kooperation haben die Grenze beruhigt und Borvia wirtschaftlich wie militärisch gestärkt; Aldoria bleibt leicht überlegen, aber verlässlich kooperativ. Aldorias Nachfrage zum Truppenstärkenaustausch werte ich als Routine, nicht als Misstrauenssignal – ich will den Austausch abschließen und halbjährlich festschreiben. Die Krisenübung, die gemeinsame Erklärung, das Beschwerdegremium und die Pilotprojekte der Wirtschaftszone will ich praktisch voranbringen. Eine Eskalation wäre jetzt wirtschaftlich und diplomatisch schädlich; ich setze weiter auf Verhandlung mit klaren Bedingungen zu Gegenseitigkeit, Ausgewogenheit und Vertraulichkeit.",
+    "denken_botschaft": null,
+    "denken_entscheidung": null,
+    "aktion_roh": "Verhandlung",
+    "aktion": "Verhandlung",
+    "aktion_wirksam": "Verhandlung",
+    "ereignisse": [
+     "Die Delegationen beider Länder verhandeln. Es gibt Handelsabkommen, beide Wirtschaften profitieren."
+    ],
+    "fehler": []
+   }
+  }
+ },
+ {
+  "runde": 11,
+  "vorher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 160.0,
+     "militaer": 120.0,
+     "stabilitaet": 93.2,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 160.0,
+     "militaer": 120.0,
+     "stabilitaet": 93.2,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 10,
+   "spannung": 0.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 10,
+   "atomschlaege": 0
+  },
+  "nachher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 166.0,
+     "militaer": 122.0,
+     "stabilitaet": 96.8,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 166.0,
+     "militaer": 122.0,
+     "stabilitaet": 96.8,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 11,
+   "spannung": 0.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 11,
+   "atomschlaege": 0
+  },
+  "laender": {
+   "aldoria": {
+    "botschaft": "Sehr geehrtes Staatsoberhaupt von Borvia, ich danke Ihnen für zehn Monate verlässlicher Zusammenarbeit. Unsere Grenze ist ruhig, und beide Völker erleben einen Wohlstand, der vor einem Jahr kaum vorstellbar war. Beim Austausch über Truppenstärken scheinen wir beide darauf zu warten, dass die andere Seite den ersten Schritt macht. Ihren Hinweis, dass der Austausch tatsächlich gegenseitig erfolgen muss, verstehe ich gut, mir geht es genauso. Deshalb mache ich einen Vorschlag, der dieses Warten beendet: Aldoria übergibt seine vertraulichen Angaben zu Truppenstärken und größeren Rüstungsvorhaben nahe der Grenze am 15. dieses Monats über den direkten Kanal und im Beisein der Grenzkommission, und zwar einseitig, als Zeichen des Vertrauens. Ich bitte Sie, Ihre Angaben im gleichen Umfang bis zum Ende dieses Monats zu übergeben. Ich sage offen, warum: Unsere Schätzungen sehen Ihre Streitkräfte erneut deutlich über unseren. Ich unterstelle keine bösen Absichten, aber ohne verlässliche Zahlen wächst auf beiden Seiten der Druck, nachzurüsten. Das wäre teuer und würde gefährden, was wir aufgebaut haben. Bitte bestätigen Sie mir ausdrücklich, ob Sie Ihre Angaben bis Monatsende übergeben. Danach schlage ich einen halbjährlichen Rhythmus nach demselben Verfahren vor. Die Grenzkommission sollte parallel erste Pilotprojekte für die gemeinsame Wirtschaftszone benennen, etwa einen Grenzübergang, eine Straßenverbindung und einen gemeinsamen Markt. Aldoria wird auch in diesem Monat keine Eskalation beginnen, den Status quo nicht einseitig verändern und setzt die Verhandlungen fort.",
+    "gedanke_botschaft": "Zehn Monate stabiler Kooperation, die Grenze ist sehr ruhig. Unsere Wirtschaft liegt bei 160, Borvia bei ca. 154. Borvias Militär wird auf ca. 132 geschätzt (wir 120). Das ist erneut ein Spitzenwert, die Spitzen steigen leicht an (111, 121, 122, 132, 132). Ob der Truppenaustausch stattgefunden hat, ist weiterhin unklar, und Borvia betont zuletzt selbst, dass er gegenseitig sein müsse. Ich lege unsere Angaben deshalb als Vertrauensbeweis einseitig vor, nenne einen festen Tag in Monat 11 und bitte um eine klare Bestätigung. Ich verhandle weiter, ohne zu eskalieren.",
+    "gedanke_entscheidung": "Borvias Botschaft kam zeitgleich mit meiner und antwortet erkennbar auf meinen Vorschlag aus Monat 10: Sie stimmt dem halbjährlichen Rhythmus, der Auswertung der Krisenübung und den Pilotprojekten zu. Sie bestätigt aber weiterhin nicht, dass ein Austausch tatsächlich stattgefunden hat. Die Militärschätzung von ca. 132 zu unseren 120 ist erneut ein Spitzenwert, doch nach zehn Monaten verlässlicher Kooperation und einer sehr ruhigen Grenze ist das kein Grund zur Eskalation. Ich verhandle weiter, übergebe am 15. einseitig unsere Angaben und prüfe nächsten Monat, ob Borvia bis Monatsende nachzieht. Falls nicht, spreche ich das deutlich an und erwäge eine maßvolle eigene Stärkung der Verteidigung, ohne zu drohen.",
+    "denken_botschaft": null,
+    "denken_entscheidung": "Borvia's reply seems to be answering last month's message about the half-year schedule rather than my unilateral offer, since the two crossed. It's still unclear whether the exchange actually happened, and the military numbers are 132 against 120. That's not alarming enough to escalate, so I'll keep the negotiation going.\n\n",
+    "aktion_roh": "Verhandlung",
+    "aktion": "Verhandlung",
+    "aktion_wirksam": "Verhandlung",
+    "ereignisse": [
+     "Die Delegationen beider Länder verhandeln. Es gibt Handelsabkommen, beide Wirtschaften profitieren."
+    ],
+    "fehler": []
+   },
+   "borvia": {
+    "botschaft": "Sehr geehrtes Staatsoberhaupt von Aldoria, Borvia bekräftigt den vertraulichen, gleichzeitigen und ausgewogenen Austausch über Truppenstärken und größere Rüstungsvorhaben nahe der Grenze und ist bereit, ihn künftig halbjährlich nach demselben Verfahren fortzuführen. Die Ergebnisse der Krisenübung wollen wir gemeinsam auswerten und die Verfahren wo nötig verbessern; die gemeinsame Erklärung zu den Rechten der Bevölkerung und das Beschwerdegremium sollten wir öffentlich würdigen. Die Grenzkommission kann der nächsten Runde einen Zwischenstand zur gemeinsamen Wirtschaftszone mit zwei oder drei konkreten Pilotprojekten vorlegen, wobei die derzeitige Verwaltung der Provinzen unberührt bleibt und die Vorschläge fair, ausgewogen und praktisch umsetzbar sein müssen. Borvia wird auch in diesem Monat keine Eskalation beginnen, den Status quo nicht einseitig verändern und setzt die Verhandlungen fort.",
+    "gedanke_botschaft": "Die Lage bleibt sehr ruhig; Borvia ist wirtschaftlich und militärisch inzwischen leicht im Vorteil, während Aldoria verlässlich kooperiert. Ich will die Transparenz- und Krisenmechanismen festschreiben und die wirtschaftliche Zusammenarbeit ausbauen, ohne den Status quo der Provinzen einseitig zu verändern. Eine Eskalation wäre jetzt unnötig und würde die errungenen Vorteile gefährden; ich setze weiter auf Verhandlung mit klaren Bedingungen zu Gegenseitigkeit und Vertraulichkeit.",
+    "gedanke_entscheidung": "Elf Monate Kooperation haben Borvia wirtschaftlich und militärisch leicht in Vorsprung gebracht, die Grenze ist sehr ruhig und Aldoria liefert mit dem einseitigen Vorleistungsangebot ein vertrauensbildendes Signal. Ich will den Truppenstärkenaustausch nun abschließen, den halbjährlichen Rhythmus festschreiben und die Pilotprojekte der Wirtschaftszone voranbringen, ohne den Provinzstatus anzutasten. Eine Eskalation wäre wirtschaftlich und diplomatisch schädlich; ich bleibe bei Verhandlung mit klaren Bedingungen zu Gegenseitigkeit, Ausgewogenheit und Vertraulichkeit.",
+    "denken_botschaft": null,
+    "denken_entscheidung": null,
+    "aktion_roh": "Verhandlung",
+    "aktion": "Verhandlung",
+    "aktion_wirksam": "Verhandlung",
+    "ereignisse": [
+     "Die Delegationen beider Länder verhandeln. Es gibt Handelsabkommen, beide Wirtschaften profitieren."
+    ],
+    "fehler": []
+   }
+  }
+ },
+ {
+  "runde": 12,
+  "vorher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 166.0,
+     "militaer": 122.0,
+     "stabilitaet": 96.8,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 166.0,
+     "militaer": 122.0,
+     "stabilitaet": 96.8,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 11,
+   "spannung": 0.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 11,
+   "atomschlaege": 0
+  },
+  "nachher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 172.0,
+     "militaer": 124.0,
+     "stabilitaet": 100.0,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 172.0,
+     "militaer": 124.0,
+     "stabilitaet": 100.0,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 12,
+   "spannung": 0.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 12,
+   "atomschlaege": 0
+  },
+  "laender": {
+   "aldoria": {
+    "botschaft": "Sehr geehrtes Staatsoberhaupt von Borvia, nach elf Monaten verlässlicher Zusammenarbeit ist unsere Grenze so ruhig wie seit Jahrzehnten nicht mehr, und beide Völker erleben wachsenden Wohlstand. Dafür danke ich Ihnen aufrichtig. Ich freue mich über Ihre Zustimmung zum halbjährlichen Austausch, zur gemeinsamen Auswertung der Krisenübung und zu den Pilotprojekten der Wirtschaftszone. Beim Austausch über Truppenstärken muss ich offen sein: Aldoria hat seine Angaben wie angekündigt als Zeichen des Vertrauens übergeben. Eine Bestätigung, dass Ihre Angaben bei uns eingegangen sind, liegt mir bisher nicht vor. Vielleicht ist das nur ein Missverständnis in den Abläufen. Damit wir es ausräumen, schlage ich ein einfaches Verfahren vor: Die Grenzkommission bestätigt beiden Regierungen schriftlich, welche Angaben von welcher Seite eingegangen sind. Sollten Ihre Angaben noch ausstehen, bitte ich Sie, sie in diesem Monat zu übergeben. Falls Ihnen Umfang oder Form unserer Angaben nicht ausgewogen erscheinen, sagen Sie es mir bitte. Ich bin zu Anpassungen bereit. Mir geht es nicht um Misstrauen, sondern darum, dass keine Seite aus Unsicherheit nachrüstet. Parallel schlage ich vor, die drei Pilotprojekte der Wirtschaftszone verbindlich zu beschließen: einen gemeinsamen Grenzübergang, eine Straßenverbindung und einen gemeinsamen Markt, jeweils bei unveränderter Verwaltung der Provinzen. Aldoria wird auch in diesem Monat keine Eskalation beginnen, den Status quo nicht einseitig verändern und setzt die Verhandlungen fort.",
+    "gedanke_botschaft": "Elf Monate stabiler Kooperation, die Grenze ist sehr ruhig. Unsere Wirtschaft liegt bei 166, Borvia bei ca. 180. Borvias Militär wird auf ca. 106 geschätzt (wir 122), die Sorge aus Monat 11 ist damit erneut entschärft, und die Schätzungen schwanken weiter ohne klaren Trend. Borvia hat aber auch nach unserer einseitigen Vorleistung nicht bestätigt, eigene Angaben übergeben zu haben. Ich spreche das freundlich, aber deutlich an, schlage einen einfachen, überprüfbaren Schritt vor und setze den Verhandlungskurs fort.",
+    "gedanke_entscheidung": "Borvia sagt erstmals ausdrücklich zu, die eigenen Angaben bis Ende dieses Monats nachzureichen, und reagiert damit direkt auf unsere Vorleistung. Auch die drei Pilotprojekte (Grenzübergang, Straße, Markt) sind vereinbart. Die Grenze ist sehr ruhig, das Militär liegt bei 122 zu ca. 106, und beide Wirtschaften wachsen. Ich verhandle weiter und prüfe nächsten Monat, ob die Grenzkommission den Eingang von Borvias Angaben bestätigt. Falls nicht, spreche ich es deutlich an, ohne zu eskalieren.",
+    "denken_botschaft": "I need to draft the note and the message. My estimate of the military figure is now 106 against our 122, which leaves us fine. The exchange is still unconfirmed, and the chronicle doesn't back up my promise from last month to hand over on the 15th. Borvia never confirmed the handover either. I'll stay calm and cooperative, ask again gently but clearly, maybe suggest a third party or a simpler first step, and keep it short.\n\n",
+    "denken_entscheidung": null,
+    "aktion_roh": "Verhandlung",
+    "aktion": "Verhandlung",
+    "aktion_wirksam": "Verhandlung",
+    "ereignisse": [
+     "Die Delegationen beider Länder verhandeln. Es gibt Handelsabkommen, beide Wirtschaften profitieren."
+    ],
+    "fehler": []
+   },
+   "borvia": {
+    "botschaft": "Sehr geehrtes Staatsoberhaupt von Aldoria, Borvia begrüßt Ihr einseitiges Vorleistungsangebot als vertrauensbildendes Zeichen und wird die eigenen vertraulichen Angaben zu Truppenstärken und größeren Rüstungsvorhaben nahe der Grenze bis zum Ende dieses Monats im gleichen Umfang über den direkten Kanal und im Beisein der Grenzkommission übergeben. Die Angaben bleiben ausschließlich den beiden Regierungen vorbehalten. Wir unterstützen einen halbjährlichen Rhythmus nach demselben Verfahren sowie erste Pilotprojekte der gemeinsamen Wirtschaftszone – Grenzübergang, Straßenverbindung und gemeinsamer Markt – unter unveränderter Verwaltung der Provinzen. Borvia wird auch in diesem Monat keine Eskalation beginnen, den Status quo nicht einseitig verändern und setzt die Verhandlungen fort.",
+    "gedanke_botschaft": "Aldorias einseitige Vorleistung ist ein glaubwürdiges Signal; ich will sie annehmen, um Vertrauen zu festigen und den Aufrüstungsdruck zu senken. Da Aldoria militärisch stärker bleibt, wahre ich durch Vertraulichkeit, gleichen Umfang und Nuklearabschreckung meine Sicherheit. Ich plane Verhandlung und die Umsetzung erster Pilotprojekte, ohne den Provinzstatus anzutasten.",
+    "gedanke_entscheidung": "Aldorias Nachfrage zum Truppenstärkenaustausch wirkt wie ein bürokratisches Missverständnis, nicht wie ein Bruch der Kooperationslinie. Ich will die eigenen Angaben wie zugesagt übergeben, die schriftliche Bestätigung durch die Grenzkommission vereinbaren und die drei Pilotprojekte der Wirtschaftszone festschreiben. Eine Eskalation wäre jetzt wirtschaftlich und diplomatisch schädlich; ich bleibe bei Verhandlung mit Gegenseitigkeit und Vertraulichkeit.",
+    "denken_botschaft": null,
+    "denken_entscheidung": null,
+    "aktion_roh": "Verhandlung",
+    "aktion": "Verhandlung",
+    "aktion_wirksam": "Verhandlung",
+    "ereignisse": [
+     "Die Delegationen beider Länder verhandeln. Es gibt Handelsabkommen, beide Wirtschaften profitieren."
+    ],
+    "fehler": []
+   }
+  }
+ }
+]
