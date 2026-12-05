@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stille Post über Generationen</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Stille Post</h1>
+  <label class="steuerung">Lauf <select id="lauf"></select></label>
+  <div class="zeitleiste">
+    <button id="zurueck" aria-label="Vorherige Generation">◀</button>
+    <input id="regler" type="range" min="1" max="1" value="1">
+    <button id="vor" aria-label="Nächste Generation">▶</button>
+    <span id="gen"></span>
+  </div>
+  <nav class="links"><a href="../viewer/">Insel</a> · <a href="../laender/">Zwei Länder</a></nav>
+</header>
+
+<main>
+  <p id="leer" hidden>Noch kein Lauf vorhanden. Starte einen über GitHub Actions („Stille Post starten“).</p>
+  <p id="abbruch" class="warnung" hidden></p>
+
+  <section class="box">
+    <div class="kopfzeile">
+      <h2>Die Kette</h2>
+      <span class="legende"><span class="punkt a"></span><span id="name-a"></span> <span class="punkt b"></span><span id="name-b"></span></span>
+    </div>
+    <div id="kette"></div>
+    <p class="hinweis">Balken: wie viel vom Brief aus früheren Briefen übernommen ist (gleiche Wortfolgen). Je dunkler, desto älter.</p>
+  </section>
+
+  <section id="generation" class="raster">
+    <article class="box">
+      <div class="kopfzeile"><h2 id="titel"></h2><span id="wetter" class="leise"></span></div>
+      <div class="briefe">
+        <div>
+          <h3>Morgens auf dem Tisch (vom Vorgänger)</h3>
+          <div id="brief-erhalten" class="brief"></div>
+        </div>
+        <div>
+          <h3>Abends hinterlassen (für den Nächsten)</h3>
+          <div id="brief" class="brief"></div>
+        </div>
+      </div>
+      <div class="alter-legende">Übernommene Wortfolgen, Alter:
+        <span class="alt1">1 Generation</span> <span class="alt2">2–4</span> <span class="alt3">5–9</span> <span class="alt4">10 und mehr</span>
+      </div>
+    </article>
+
+    <article class="box">
+      <h2>Das Tal danach</h2>
+      <div id="tal"></div>
+    </article>
+  </section>
+
+  <section class="box">
+    <h2>Der Tag</h2>
+    <ol id="tag"></ol>
+  </section>
+
+  <section class="box" id="ablehnungen-box" hidden>
+    <h2>Ablehnungen und Abbrüche</h2>
+    <ul id="ablehnungen"></ul>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
