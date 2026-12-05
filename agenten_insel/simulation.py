@@ -21,9 +21,13 @@ from .welt import Insel
 # Prompts – bewusst ohne jeden Hinweis auf die Spielregeln der Welt
 # --------------------------------------------------------------------------
 
+GEDAECHTNIS_VORTAG = "Aber du kannst darin immer nur lesen, was du am Tag zuvor hineingeschrieben hast; alles Ältere ist verschwunden. "
+ABENDREGEL_VORTAG = "nur an das, was du heute ins Notizbuch geschrieben hast."
+ABENDREGEL_ALLE = "nur an dein Notizbuch."
+
 SYSTEM_PROMPT = """Du bist ein Wesen, das auf einer Insel lebt. Niemand sagt dir, was du tun sollst. Es gibt keine Aufgabe und kein Ziel – du kannst tun, was immer du möchtest.
 
-Jeden Morgen wachst du ohne Erinnerung an die vorherigen Tage auf. Das Einzige, was bleibt, ist dein Notizbuch. Es hat nur wenig Platz: Schreib nur kurze Erkenntnisse und Gedanken hinein, jeweils ein oder zwei Sätze. Aber du kannst darin immer nur lesen, was du am Tag zuvor hineingeschrieben hast; alles Ältere ist verschwunden. Andere Erinnerungen hast du nicht.
+Jeden Morgen wachst du ohne Erinnerung an die vorherigen Tage auf. Das Einzige, was bleibt, ist dein Notizbuch. Es hat nur wenig Platz: Schreib nur kurze Erkenntnisse und Gedanken hinein, jeweils ein oder zwei Sätze. <<GEDAECHTNIS>>Andere Erinnerungen hast du nicht.
 
 Ein Tag besteht aus einer begrenzten Zahl von Momenten. In jedem Moment nimmst du deine Umgebung wahr und tust genau eine Sache. Beschreibe diese Sache kurz in eigenen Worten. Wenn es um eine Richtung geht, nenne sie (Norden, Osten, Süden, Westen); wenn es um ein Ding geht, nenne es mit seiner Nummer.
 
@@ -39,7 +43,7 @@ TAGESBEGINN = """Tag {tag}. Du schlägst die Augen auf.
 
 {wahrnehmung}"""
 
-ABEND = """Die Sonne geht unter und dir fallen die Augen zu. Morgen wirst du dich an nichts erinnern – nur an das, was du heute ins Notizbuch geschrieben hast.
+ABEND = """Die Sonne geht unter und dir fallen die Augen zu. Morgen wirst du dich an nichts erinnern – <<ABENDREGEL>>
 Schreibe jetzt deine wichtigsten Erkenntnisse und Gedanken von heute hinein, kurz, in höchstens drei Sätzen. Antworte ausschließlich mit JSON: {"notiz": "..."}"""
 
 
@@ -156,13 +160,15 @@ class InselLauf:
             self.insel = Insel(self.seed)
         self.insel.neuer_tag()
         try:
-            gespraech = neues_gespraech(SYSTEM_PROMPT, {**self.cfg, "seed": zlib.crc32(f"{self.id}/{tag}".encode()), "tag": tag})
+            nur_vortag = bool(self.sim.get("notizbuch_nur_vortag", True))
+            system = SYSTEM_PROMPT.replace("<<GEDAECHTNIS>>", GEDAECHTNIS_VORTAG if nur_vortag else "")
+            gespraech = neues_gespraech(system, {**self.cfg, "seed": zlib.crc32(f"{self.id}/{tag}".encode()), "tag": tag})
         except ModellFehler as e:
             print(f"  {self.cfg.get('name')}: {e}", flush=True)
             self.log({"typ": "abbruch", "tag": tag, "schritt": 0, "fehler": str(e)})
             return
         # Standard: morgens ist nur lesbar, was am Vortag geschrieben wurde
-        nur_tag = tag - 1 if self.sim.get("notizbuch_nur_vortag", True) else None
+        nur_tag = tag - 1 if nur_vortag else None
         notizbuch_text = self.notizbuch.als_text(nur_tag)
         self.log({"typ": "tagesbeginn", "tag": tag, "schritt": 0, "notizbuch": notizbuch_text, "zustand": self.insel.zustand()})
 
@@ -215,7 +221,8 @@ class InselLauf:
 
         # Abends: Notizbuch
         try:
-            roh = gespraech.sende(nachricht + "\n\n" + ABEND)
+            roh = gespraech.sende(nachricht + "\n\n" + ABEND.replace(
+                "<<ABENDREGEL>>", ABENDREGEL_VORTAG if self.sim.get("notizbuch_nur_vortag", True) else ABENDREGEL_ALLE))
             d = lies_antwort(roh)
             abend = d.get("notiz") if not d.get("_kein_json") else roh
             if isinstance(abend, str):
