@@ -7,7 +7,8 @@ tage = 5                      # wie viele Tage simuliert werden
 momente_pro_tag = 40          # Handlungen pro Tag
 seed = 7                      # gleiche Zahl = gleiche Insel für alle (fairer Vergleich)
 welt_zuruecksetzen = false    # true: auch die Welt (Steine, ...) wird jeden Morgen neu aufgebaut
-notizbuch_max_zeichen = 12000 # ältere Seiten "verblassen", wenn das Notizbuch zu voll wird
+notizbuch_max_zeichen = 4000  # ältere Seiten "verblassen", wenn das Notizbuch zu voll wird
+notiz_max_zeichen = 300       # ein Eintrag ist höchstens so lang (nur kurze Erkenntnisse)
 parallel = true               # alle Inseln gleichzeitig simulieren
 
 [[insel]]
@@ -25,12 +26,11 @@ modell = "gpt-6.2-sol"
 api_key_env = "OPENAI_API_KEY"
 
 [[insel]]
-name = "Gemini"
+name = "DeepSeek"
 anbieter = "openai_kompatibel"
-modell = "gemini-3.8-flash"
-base_url = "https://generativelanguage.googleapis.com/v1beta/openai/"
-api_key_env = "GEMINI_API_KEY"
-pause_sekunden = 12           # Gratis-Kontingent erlaubt nur wenige Anfragen pro Minute
+modell = "deepseek-flash"     # stärker: "deepseek-v4-pro"
+base_url = "https://api.deepseek.com"
+api_key_env = "DEEPSEEK_API_KEY"
 
 [[insel]]
 name = "Mistral"
@@ -50,9 +50,9 @@ api_key_env = "MISTRAL_API_KEY"
 #
 # Über OpenRouter (hunderte Modelle mit einem Schlüssel):
 # [[insel]]
-# name = "DeepSeek"
+# name = "Gemini"
 # anbieter = "openai_kompatibel"
-# modell = "deepseek/deepseek-chat"
+# modell = "google/gemini-3.8-flash"
 # base_url = "https://openrouter.ai/api/v1"
 # api_key_env = "OPENROUTER_API_KEY"
 #
