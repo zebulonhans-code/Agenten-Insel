@@ -82,7 +82,9 @@ class AnthropicGespraech(Gespraech):
             status = getattr(e, "status_code", None)
             raise ModellFehler(f"Anthropic-Fehler: {e}", ueberlastet=status in (429, 500, 502, 503, 504, 529)) from e
         # Antwortblöcke (auch Denkblöcke) unverändert weitergeben
-        self.verlauf.append({"role": "assistant", "content": antwort.content})
+        # Leere Textblöcke lehnt die API im nächsten Aufruf ab ("must contain non-whitespace text")
+        inhalt = [blk for blk in antwort.content if not (blk.type == "text" and not blk.text.strip())]
+        self.verlauf.append({"role": "assistant", "content": inhalt or [{"type": "text", "text": "…"}]})
         if antwort.stop_reason == "refusal":
             return '{"gedanke": "", "aktion": "warten", "notiz": null}'
         return "".join(b.text for b in antwort.content if b.type == "text")

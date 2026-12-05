@@ -15,7 +15,7 @@ from dataclasses import dataclass
 # Verb -> Wortanfänge (Kleinschreibung, nach Umlaut-Normalisierung, siehe _norm)
 VERBEN: dict[str, list[str]] = {
     "springen": ["spring", "sprang", "hupf", "hops", "jump", "hop", "leap", "satz"],
-    "klettern": ["kletter", "klett", "klimm", "erklimm", "climb", "steig", "hochsteig", "hinaufsteig", "scale"],
+    "klettern": ["kletter", "klett", "klimm", "erklimm", "climb", "steig", "hochsteig", "hinaufsteig", "scale", "hochzieh", "hinaufzieh", "raufzieh"],
     "werfen": ["wirf", "werf", "warf", "schleuder", "schmeiss", "throw", "toss", "hurl", "fling", "katapult", "lob"],
     "ablegen": [
         "ableg", "leg", "absetz", "setz", "abstell", "stell", "platzier", "hinleg", "hinstell", "hinsetz",
@@ -34,12 +34,21 @@ VERBEN: dict[str, list[str]] = {
         "erkund", "explore", "lausch", "horch", "hor", "listen", "riech", "smell",
         "blick", "starr", "bewunder", "genies", "watch", "stare", "gaze",
     ],
-    "warten": ["wart", "ruh", "ausruh", "schlaf", "sitz", "verweil", "wait", "rest", "sleep", "idle", "nichts", "pause", "medit"],
+    "warten": ["wart", "ruh", "ausruh", "schlaf", "sitz", "verweil", "wait", "rest", "sleep", "idle", "nichts", "pause", "medit",
+               "bleib", "schreib", "notier", "ritz", "erganz", "verharr"],
     "gehen": [
         "geh", "ging", "lauf", "lief", "wander", "schreit", "beweg", "marschier", "renn", "spazier", "schleich", "kriech",
         "walk", "go", "move", "step", "run", "head", "travel", "wade", "schwimm", "swim", "folg", "betret", "naher",
     ],
 }
+
+_VORSILBE = re.compile(r"^(?:hinauf|herauf|rauf|hoch|empor|hinab|herab|hinunter|runter|weiter|zuruck|auf|ab|an|ein|hin|her|er|be)(?:zu)?")
+
+
+def _ohne_vorsilbe(w: str) -> str:
+    """'ersteigen' -> 'steigen', 'hinaufzuklettern' -> 'klettern', 'aufzuheben' -> 'heben'."""
+    return _VORSILBE.sub("", w, count=1)
+
 
 # Reihenfolge, in der Verben in einem Wort gesucht werden (spezifische zuerst)
 _VERB_REIHENFOLGE = ["springen", "klettern", "werfen", "schuetteln", "laeuten", "essen", "aufheben", "ablegen", "untersuchen", "warten", "gehen"]
@@ -125,7 +134,7 @@ def verstehe(text: str) -> Befehl:
         treffer = None
         for verb in _VERB_REIHENFOLGE:
             for stamm in VERBEN[verb]:
-                if w.startswith(stamm):
+                if w.startswith(stamm) or (len(stamm) > 3 and _ohne_vorsilbe(w).startswith(stamm)):
                     rest = w[len(stamm):]
                     if len(stamm) <= 3 and not kurz_ok.match(rest):
                         continue
@@ -137,9 +146,9 @@ def verstehe(text: str) -> Befehl:
             gefunden.append(treffer)
     # Mehrere Verben ("ich gehe hin und rüttle daran", "ich packe den Stamm und schüttle"):
     # Hinbewegen und bloßes Anfassen sind dann nur Vorbereitung – die eigentliche Handlung zählt.
-    schwach = {"pack", "greif", "ergreif", "halt", "hold", "grab", "trag", "carry"}
+    schwach = {"pack", "greif", "ergreif", "halt", "hold", "grab", "trag", "carry", "bleib"}
     if len(gefunden) > 1:
-        kern = [g for g in gefunden if g[0] != "gehen" and not (g[0] == "aufheben" and g[2] in schwach)]
+        kern = [g for g in gefunden if g[0] != "gehen" and g[2] not in schwach]
         if kern:
             gefunden = kern
     if gefunden:
