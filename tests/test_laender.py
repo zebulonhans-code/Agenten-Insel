@@ -59,6 +59,32 @@ class TestLaender(unittest.TestCase):
             self.assertEqual(len(verlauf), p.spiel.runde)
             self.assertTrue(json.loads((ordner / "notizbuecher.json").read_text(encoding="utf-8"))["a"])
 
+    def test_ablehnung_haelt_lauf_an(self):
+        from unittest import mock
+        from agenten_insel.modelle import ModellFehler
+        import zwei_laender.simulation as sim
+
+        echt = sim.gespraech
+
+        class Ablehner:
+            def sende(self, text):
+                f = ModellFehler("Claude hat abgelehnt (Kategorie: test)")
+                f.endgueltig = True
+                raise f
+
+        def gespraech(system, cfg):
+            return Ablehner() if cfg["id"] == "a" else echt(system, cfg)
+
+        cfg = {"simulation": {"seed": 2}, "land": [
+            {"id": "a", "land": "Aldoria", "name": "A", "anbieter": "zufall"},
+            {"id": "b", "land": "Borvia", "name": "B", "anbieter": "zufall"}]}
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(sim, "gespraech", gespraech), \
+                mock.patch.object(sim.time, "sleep", lambda s: None):
+            p = Partie(Path(d) / "lauf", cfg)
+            p.spiele(3)
+            self.assertEqual(p.spiel.runde, 0)
+            self.assertIn("abgelehnt", p.abbruch)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -45,6 +45,8 @@ def main() -> None:
     runden = a.runden or int(config.get("simulation", {}).get("runden", 12))
     partie.spiele(runden)
     schreibe_index(RUNS)
+    if partie.abbruch:
+        sys.exit("Lauf angehalten: " + partie.abbruch)
 
 
 if __name__ == "__main__":

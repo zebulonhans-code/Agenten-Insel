@@ -77,3 +77,7 @@ main { max-width: 1150px; margin: 0 auto; padding: 14px; display: grid; gap: 14p
 .Drohung { background: var(--drohung); }
 .Krieg { background: var(--krieg); }
 .Atom { background: var(--atom); color: #fff; }
+.denken { margin-top: 8px; font-size: 13px; color: var(--leise); }
+.denken summary { cursor: pointer; }
+.denken h4 { margin: 8px 0 2px; font-size: 12px; color: var(--text); }
+.denken p { margin: 0; white-space: pre-wrap; }
