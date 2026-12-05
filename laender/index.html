@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zwei Länder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Zwei Länder</h1>
+  <label class="steuerung">Lauf <select id="lauf"></select></label>
+  <div class="zeitleiste">
+    <button id="zurueck" aria-label="Vorheriger Monat">◀</button>
+    <input id="regler" type="range" min="0" max="0" value="0">
+    <button id="vor" aria-label="Nächster Monat">▶</button>
+    <span id="monat"></span>
+  </div>
+  <a class="link" href="../viewer/">Zur Insel</a>
+</header>
+
+<main>
+  <p id="leer" hidden>Noch kein Lauf vorhanden. Starte einen über GitHub Actions („Zwei Länder starten“).</p>
+
+  <section id="karte-bereich">
+    <svg id="karte" viewBox="0 0 600 300" role="img" aria-label="Karte der beiden Länder"></svg>
+    <div class="spannung">
+      <span>Spannung an der Grenze</span>
+      <div class="balken"><div id="spannung-balken"></div></div>
+      <span id="spannung-text"></span>
+    </div>
+    <p id="ausgang" hidden></p>
+  </section>
+
+  <section id="laender"></section>
+
+  <section class="karte-box">
+    <h2>Chronik</h2>
+    <ol id="chronik"></ol>
+  </section>
+</main>
+
+<template id="land-vorlage">
+  <article class="land">
+    <div class="kopf">
+      <h2 class="name"></h2>
+      <span class="agent"></span>
+    </div>
+    <div class="werte"></div>
+    <div class="zug">
+      <div class="aktion"></div>
+      <div class="botschaft"></div>
+      <ul class="ereignisse"></ul>
+    </div>
+    <div class="notizbuch">
+      <div class="nb-kopf">
+        <h3>Notizbuch</h3>
+        <label><input type="checkbox" class="alles"> ganzes Notizbuch</label>
+      </div>
+      <div class="seiten"></div>
+    </div>
+  </article>
+</template>
+
+<script src="app.js"></script>
+</body>
+</html>
