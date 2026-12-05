@@ -130,3 +130,11 @@ class WeltTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_parser_vorsilben_und_notizen():
+    from agenten_insel.aktionen import verstehe
+    assert verstehe("Ich versuche, die Felsstufe nach Norden zu ersteigen.").verb == "klettern"
+    assert verstehe("Ich ziehe mich hoch und versuche hinaufzuklettern.").verb == "klettern"
+    assert verstehe("Ich schreibe eine Notiz ins Notizbuch.").verb == "warten"
+    assert verstehe("Ich bleibe hier und schüttle die Palme").verb == "schuetteln"
