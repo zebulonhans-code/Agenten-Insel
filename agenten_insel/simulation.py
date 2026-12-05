@@ -314,3 +314,32 @@ def schreibe_index(runs: Path) -> None:
     """runs/index.json: Liste aller Läufe – für Webserver ohne Verzeichnisliste (z. B. GitHub Pages)."""
     laeufe = sorted(p.name for p in runs.iterdir() if (p / "meta.json").exists())
     (runs / "index.json").write_text(json.dumps(laeufe, ensure_ascii=False), encoding="utf-8")
+
+
+def raeume_abgebrochene_tage_auf(ordner: Path) -> int:
+    """Entfernt halbe Tage (z. B. nach einem abgebrochenen Lauf) und liefert den letzten vollständigen Tag.
+
+    Ein Tag zählt als vollständig, wenn jede Insel ihn mit "tagesende" abgeschlossen hat.
+    """
+    logs = sorted(ordner.glob("*.jsonl"))
+    if not logs:
+        return 0
+    letzte = []
+    inhalte = {}
+    for log in logs:
+        zeilen = [json.loads(z) for z in log.read_text(encoding="utf-8").splitlines() if z.strip()]
+        inhalte[log] = zeilen
+        fertig = [z["tag"] for z in zeilen if z.get("typ") == "tagesende"]
+        letzte.append(max(fertig) if fertig else 0)
+    voll = min(letzte)
+    for log, zeilen in inhalte.items():
+        behalten = [z for z in zeilen if z.get("tag", 0) <= voll]
+        if len(behalten) != len(zeilen):
+            log.write_text("".join(json.dumps(z, ensure_ascii=False) + "\n" for z in behalten), encoding="utf-8")
+        nb = log.with_name(log.stem + "_notizbuch.json")
+        if nb.exists():
+            eintraege = json.loads(nb.read_text(encoding="utf-8"))
+            gefiltert = [e for e in eintraege if e["tag"] <= voll]
+            if len(gefiltert) != len(eintraege):
+                nb.write_text(json.dumps(gefiltert, ensure_ascii=False, indent=1), encoding="utf-8")
+    return voll
