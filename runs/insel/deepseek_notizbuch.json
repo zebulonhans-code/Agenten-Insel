@@ -1,0 +1,394 @@
+[
+ {
+  "tag": 1,
+  "text": "Westen ist Wasser, im Nordosten liegt ein großer Stein #1."
+ },
+ {
+  "tag": 1,
+  "text": "Große Steine lassen sich nicht erklimmen – der Fels ist zu glatt. Eine Palme steht bei (7,12)."
+ },
+ {
+  "tag": 1,
+  "text": "Palmen lassen sich schütteln – Kokosnüsse fallen herunter."
+ },
+ {
+  "tag": 1,
+  "text": "Kokosnüsse gegen harten Fels schlagen öffnet sie – Saft und Fruchtfleisch stillen Hunger und Durst."
+ },
+ {
+  "tag": 1,
+  "text": "Der ganze Felsberg ist glatt und unerklimmbar – Klettern ist zwecklos."
+ },
+ {
+  "tag": 1,
+  "text": "Kokosnüsse mit Fels öffnen; Klettern auf Fels unmöglich. Palme bei (7,12), Wasser im Westen und Süden."
+ },
+ {
+  "tag": 1,
+  "text": "Die Palme bei (7,12) gibt Kokosnüsse, die man an Stein #1 oder #2 aufschlagen kann. Fels ist überall zu glatt zum Klettern; Wasser liegt im Westen und Süden."
+ },
+ {
+  "tag": 1,
+  "text": "Die Palme bei (7,12) gibt Kokosnüsse, die man an Stein #1 oder #2 aufschlagen kann. Fels ist überall zu glatt zum Klettern; Wasser liegt im Westen und Süden."
+ },
+ {
+  "tag": 1,
+  "text": "Palmen bei (7,12) und (9,18) geben Kokosnüsse; an großen Steinen (z.B. #1,#2,#3) aufschlagen. Fels unerklimmbar, Wasser im Westen/Süden."
+ },
+ {
+  "tag": 1,
+  "text": "Palmen (7,12) und (9,18) geben Kokosnüsse; an Stein #1,#2,#3 aufschlagen. Fels unerklimmbar; Wasser im Westen und Süden. Steine #1 (6,14), #3 (10,15)."
+ },
+ {
+  "tag": 1,
+  "text": "Palmen bei (7,12) und (9,18) geben Kokosnüsse, die man an großen Steinen #1, #2 oder #3 aufschlägt. Der Felsberg und alle Steine sind zu glatt zum Klettern. Wasser liegt im Westen und Süden; du startest bei (4,15) am Strand."
+ },
+ {
+  "tag": 2,
+  "text": "Nüsse fallen nicht immer aufs Gras – manche landen auf unerreichbarem Fels."
+ },
+ {
+  "tag": 2,
+  "text": "Die Palme bei (7,12) gab eine Nuss nach Osten auf den Fels – unerreichbar."
+ },
+ {
+  "tag": 2,
+  "text": "Palme (7,12) ließ eine Nuss auf unerreichbaren Fels (8,12) fallen."
+ },
+ {
+  "tag": 2,
+  "text": "Zweite Palme (9,18) ließ eine Nuss auf erreichbaren Sand bei (10,18) fallen."
+ },
+ {
+  "tag": 2,
+  "text": "Kokosnuss #6 von Palme (9,18) fiel auf Sand bei (10,18); an Stein #3 (10,15) aufgeschlagen – Saft und Fruchtfleisch stillen Hunger."
+ },
+ {
+  "tag": 2,
+  "text": "Dritte Palme bei (12,16) gefunden, direkt östlich von (11,16)."
+ },
+ {
+  "tag": 2,
+  "text": "Drei Palmen gefunden: (7,12), (9,18), (12,16). Nüsse an Stein #3 (10,15) aufschlagen. Wasser im Westen und Süden."
+ },
+ {
+  "tag": 2,
+  "text": "Heute eine Nuss gegessen; die andere Nuss #7 blieb bei (13,16) liegen. Drei Palmen: (7,12), (9,18), (12,16)."
+ },
+ {
+  "tag": 2,
+  "text": "Drei Palmen: (7,12) ließ eine Nuss auf unerreichbaren Fels fallen; (9,18) und (12,16) geben Nüsse auf erreichbaren Sand/Gras. Nüsse an großen Steinen wie #3 (10,15) aufschlagen, dann Saft und Fruchtfleisch essen."
+ },
+ {
+  "tag": 3,
+  "text": "Kokosnuss #8 an Stein #3 (10,15) aufgeschlagen und gegessen; Schale als Gefäß behalten."
+ },
+ {
+  "tag": 3,
+  "text": "Palmenstamm schütteln lässt Nüsse fallen – an Stein #3 (10,15) aufschlagen. Palmen: (7,12), (9,18), (12,16); Wasser im Westen."
+ },
+ {
+  "tag": 3,
+  "text": "Palmen bei (7,12), (9,18), (12,16): Stamm schütteln, dann fällt eine Nuss. Nüsse an Stein #3 (10,15) aufschlagen und essen."
+ },
+ {
+  "tag": 3,
+  "text": "Wasser nur im Westen um (0,13) bis (2,18). Der Felsberg ist überall zu glatt zum Klettern; Nüsse gibt es nur von den Palmen im Flachland."
+ },
+ {
+  "tag": 3,
+  "text": "Palmen bei (7,12), (9,18) und (12,16) tragen Nüsse, die man durch Schütteln des Stamms herunterholt; aufschlagen an Stein #3 (10,15), dann Saft und Fruchtfleisch essen. Eine leere Schale als Gefäß aufheben. Wasser nur im Westen; der Felsberg ist zu glatt zum Klettern."
+ },
+ {
+  "tag": 4,
+  "text": "Kokosnuss an Stein #1 (6,14) aufschlagen; Schale als Gefäß behalten. Wasser im Westen."
+ },
+ {
+  "tag": 4,
+  "text": "Kokosnuss an Stein #3 (10,15) aufschlagen. Schale als Gefäß behalten – wichtig zum Trinken!"
+ },
+ {
+  "tag": 4,
+  "text": "Schale verschwindet beim Essen – beim nächsten Aufschlagen die Schale zuerst sichern."
+ },
+ {
+  "tag": 4,
+  "text": "Beim Aufschlagen zuerst die Schale abtrennen und sichern, dann erst essen – sonst verschwindet sie."
+ },
+ {
+  "tag": 4,
+  "text": "Schale scheint beim Essen zu verschwinden – morgen nach dem Aufschlagen die Schale am Boden liegend suchen und separat aufheben."
+ },
+ {
+  "tag": 4,
+  "text": "Am Stein #3 (10,15) schlafen. Öffne die Nuss und hebe die Schale separat auf – sie verschwindet sonst mit dem Essen."
+ },
+ {
+  "tag": 4,
+  "text": "Nüsse an den Palmen (7,12), (9,18), (12,16) schütteln, an Stein #3 (10,15) aufschlagen und essen; die Schale danach separat als Gefäß aufheben. Wasser nur im Westen (um 0,13)."
+ },
+ {
+  "tag": 4,
+  "text": "Palmen bei (7,12), (9,18), (12,16): Stamm schütteln, Nuss fällt; an Stein #3 (10,15) oder Stein #1 (6,14) aufschlagen und essen. Die Schale verschwindet beim Essen – ich muss sie nach dem Aufschlagen zuerst separat vom Boden aufheben, sonst habe ich kein Gefäß zum Trinken."
+ },
+ {
+  "tag": 5,
+  "text": "Wasser liegt im Westen bei (0–2,15); ich brauche eine Kokosnussschale als Gefäß. Palmen stehen bei (7,12), (9,18) und (12,16)."
+ },
+ {
+  "tag": 5,
+  "text": "Nuss gegen Steinwand schlagen funktioniert auch von unten. Schale zuerst sichern, dann essen."
+ },
+ {
+  "tag": 5,
+  "text": "Die Schale lässt sich nach dem Aufplatzen leicht in Hälften trennen – diese zuerst ablegen, dann das Innere essen."
+ },
+ {
+  "tag": 5,
+  "text": "Auch Trinken lässt Schale und Nuss verschwinden. Ich sollte es direkt am Wasser probieren."
+ },
+ {
+  "tag": 5,
+  "text": "Der Mund direkt ins Wasser reicht nicht – ich brauche ein Gefäß in den Händen. Vielleicht hält die leere Schale länger, wenn ich sie nicht esse, sondern nur zum Schöpfen nutze."
+ },
+ {
+  "tag": 5,
+  "text": "Ohne Gefäß kein Trinken. Morgen: Eine Nuss am Stein aufschlagen, die Schale sichern und nur zum Schöpfen nutzen, ohne sie zu essen."
+ },
+ {
+  "tag": 5,
+  "text": "Am Wasser kann ich ohne Gefäß nicht trinken. Morgen zuerst eine Nuss an Stein #2 von unten aufschlagen, die Schale sichern und NICHT essen, sondern nur zum Schöpfen nutzen."
+ },
+ {
+  "tag": 5,
+  "text": "Wasser ist ohne Gefäß nicht trinkbar – morgen nach Muscheln am Ufer suchen oder Schale einer Nuss behalten, ohne sie zu essen."
+ },
+ {
+  "tag": 5,
+  "text": "Ohne Gefäß kann ich nicht trinken; auch die hohle Hand reicht nicht. Morgen am Ufer nach einer Muschel suchen oder eine Nussschale sichern und nur zum Schöpfen nutzen, ohne sie zu essen."
+ },
+ {
+  "tag": 5,
+  "text": "Wasser liegt im Westen am Ufer bei (2,10) – aber ohne Gefäß kann ich nicht trinken, weder mit der hohlen Hand noch mit dem Mund. Nüsse (z.B. an der Palme bei (7,12)) kann ich von unten gegen die Steinwand von Stein #2 (5,9) schlagen – Hinaufklettern auf den Stein gelingt nicht."
+ },
+ {
+  "tag": 6,
+  "text": "Vom Fels fallen Nüsse nur auf den unerreichbaren Fels; ich suche am Ufer nach einer Muschel."
+ },
+ {
+  "tag": 6,
+  "text": "Nüsse fallen beim Schütteln nach Osten auf den Fels (Höhe 1) und sind von unten kaum erreichbar. Ich muss einen Weg auf den Fels finden."
+ },
+ {
+  "tag": 6,
+  "text": "Nüsse fallen beim Schütteln nach Osten auf den Fels bei (8,12) und sind von unten nicht erreichbar; am Ufer keine Muscheln. Morgen: Palme von Westen schütteln oder Aufgang auf den Felsberg suchen."
+ },
+ {
+  "tag": 6,
+  "text": "Nüsse am Fels (8,12) sind von Höhe 0 nicht erreichbar. Der Felsrand ist überall glatt; ich muss einen sanfteren Anstieg am Felsberg (Osten) suchen."
+ },
+ {
+  "tag": 6,
+  "text": "Felsrand überall glatt, Aufstieg unmöglich; Nüsse bei (8,12) auf dem Fels unerreichbar. Morgen: den sanfteren Osthang des Felsbergs suchen oder Palmwedel als Werkzeug."
+ },
+ {
+  "tag": 6,
+  "text": "Nüsse fallen beim Schütteln der Palme (7,12) immer nach Osten auf den Felsrand (8,12) und sind von Höhe 0 nicht erreichbar; Klettern am Stamm und am glatten Felsrand scheitert. Am Westufer bei (2,11) fand ich keine Muscheln, also bleibt nur eine Nuss als Gefäßquelle."
+ },
+ {
+  "tag": 7,
+  "text": "Stein #1 ist glatt und nicht erklimmbar; die Nuss bei (8,12) muss ich über den sanften Osthang erreichen."
+ },
+ {
+  "tag": 7,
+  "text": "Felsränder sind überall glatt; ich muss den gesamten Felsberg nach einem flacheren Anstieg umrunden."
+ },
+ {
+  "tag": 7,
+  "text": "Palme (12,16) steht auf Höhe 0; Nüsse fallen nach Osten auf (13,16) und wären erreichbar."
+ },
+ {
+  "tag": 7,
+  "text": "Palme (12,16) von Westen geschüttelt: Nuss #14 fällt nach Osten auf (13,16), erreichbar auf Höhe 0."
+ },
+ {
+  "tag": 7,
+  "text": "Kokosnuss #14 gefunden; ich will sie an Stein #3 aufschlagen, um Schale und Wasser zu gewinnen."
+ },
+ {
+  "tag": 7,
+  "text": "Kokosnuss #14 aufgeplatzt: Saft getrunken, die harte Schale bleibt als Gefäß."
+ },
+ {
+  "tag": 7,
+  "text": "Die Schale blieb nicht in meinen Händen – Kokosnüsse liefern nur Nahrung, kein Gefäß."
+ },
+ {
+  "tag": 7,
+  "text": "Erkenntnis: Nüsse fallen beim Schütteln stets nach Osten, egal von welcher Seite man schüttelt."
+ },
+ {
+  "tag": 7,
+  "text": "Nuss #15 liegt bei (9,19) hinter der Palme; Umweg über (8,19)."
+ },
+ {
+  "tag": 7,
+  "text": "Kokosnuss #15 liegt bei (9,19) am Wasser; Palmen nördlich lassen sich von Osten schütteln, sodass Nüsse erreichbar fallen."
+ },
+ {
+  "tag": 7,
+  "text": "Palmen am Südostrand – (12,16) von Westen, (9,18) von Osten geschüttelt – geben Nüsse, die auf Höhe 0 erreichbar landen. Kokosnüsse kann ich an Stein #3 aufschlagen und trinken, aber die Schale bleibt nicht in meinen Händen."
+ },
+ {
+  "tag": 8,
+  "text": "Ich beginne, den Felsberg gegen den Uhrzeigersinn zu umrunden, um einen sanften Anstieg zu finden."
+ },
+ {
+  "tag": 8,
+  "text": "Östlich von (5,15) beginnt Gras; Stein #1 bei (6,14) blockiert den direkten Weg nach Norden."
+ },
+ {
+  "tag": 8,
+  "text": "Von (6,15) aus ist Stein #3 bei (10,15) und eine Palme bei (7,12) sichtbar; der Felsberg liegt nördlich."
+ },
+ {
+  "tag": 8,
+  "text": "Bei (8,12) liegen Kokosnüsse #5 und #13 auf Höhe 1; die Palme (7,12) steht daneben."
+ },
+ {
+  "tag": 8,
+  "text": "Nördlich von (7,14) bleibt der Boden auf Höhe 0; der Anstieg beginnt erst weiter östlich bei (8,12)."
+ },
+ {
+  "tag": 8,
+  "text": "Der Anstieg bei (8,13) ist nur eine Stufe hoch; von dort kann ich (8,12) auf Höhe 1 erreichen."
+ },
+ {
+  "tag": 8,
+  "text": "Der Fels bei (8,13) ist von Westen in einer Stufe ersteigbar – hier beginnt ein sanfter Weg hinauf."
+ },
+ {
+  "tag": 8,
+  "text": "Der Fels bei (8,13) ist von Westen glatt und nicht ersteigbar; ich muss weiter östlich um den Berg herum."
+ },
+ {
+  "tag": 8,
+  "text": "Auch bei (12,14) ist der Nordrand glatt und nicht ersteigbar; ich suche weiter am Osthang."
+ },
+ {
+  "tag": 8,
+  "text": "Östlich von (13,14) fällt das Land bald zum Wasser ab; dort könnte der Berg leichter zugänglich sein."
+ },
+ {
+  "tag": 8,
+  "text": "Am Osthang steigt der Fels in Stufen an; ich suche weiter nach einer nicht glatten Stelle."
+ },
+ {
+  "tag": 8,
+  "text": "Am Osthang bei (15,14) ragt eine Felsstufe auf Höhe 1 auf; ich prüfe, ob sie glatt ist."
+ },
+ {
+  "tag": 8,
+  "text": "Süd- und Ostrand des Felsbergs sind durchweg glatt; ein sanfter Anstieg war nicht dabei. Ich wende mich der Palme (12,16) zu, um eine Nuss zu bekommen."
+ },
+ {
+  "tag": 8,
+  "text": "Süd- und Ostflanke des Felsbergs sind eine Treppe glatter Stufen (0→1→2→3→4); kein sanfter Anstieg. Ich prüfe nun die West- und Nordwestflanke."
+ },
+ {
+  "tag": 8,
+  "text": "Palme (12,16) von Westen geschüttelt: Nuss fällt nach Osten auf (13,16), erreichbar auf Höhe 0."
+ },
+ {
+  "tag": 8,
+  "text": "Korrektur: Nuss #16 fiel auf (12,15), nicht (13,16)."
+ },
+ {
+  "tag": 8,
+  "text": "Kokosnuss #16 versorgt mich mit Saft und Nahrung; die Schale bleibt zurück."
+ },
+ {
+  "tag": 8,
+  "text": "Felsberg an Süd-, Ost- und Nordostseite überall glatte Stufen; ein sanfter Anstieg war nicht dabei. Morgen prüfe ich die Nordwest- und Westseite gründlich."
+ },
+ {
+  "tag": 8,
+  "text": "Am Nordwesthang bei (9,14) stößt der Fels in Kniehöhe an – auch dort keine sanfte Rampe."
+ },
+ {
+  "tag": 8,
+  "text": "Felsberg an Süd-, Ost-, Nord- und Nordwestseite glatt und stufig; sanfter Anstieg fehlt noch an der West-/Südwestflanke. Morgen zuerst dort suchen; Nüsse liegen bei (8,12), Palmen bei (12,16) und (9,18)."
+ },
+ {
+  "tag": 8,
+  "text": "Tag 8: kein sanfter Anstieg gefunden; Süd-, Ost- und Nordrand glatt. Eine Kokosnuss (#16) gegessen. Morgen die Westflanke prüfen."
+ },
+ {
+  "tag": 8,
+  "text": "Felsberg: Süd-, Ost-, Nord- und Nordwestflanke sind glatte Stufen; kein sanfter Anstieg gefunden, morgen West-/Südwestflanke prüfen. Korrektur: Palme (12,16) von Westen geschüttelt ließ Nuss #16 auf (12,15) fallen, nicht nach Osten."
+ },
+ {
+  "tag": 9,
+  "text": "Westflanke bei (7,11) ebenfalls glatt und nicht ersteigbar."
+ },
+ {
+  "tag": 9,
+  "text": "Auch (7,10) an der Westflanke ist glatt; Westseite komplett glatt."
+ },
+ {
+  "tag": 9,
+  "text": "Westflanke des Felsbergs durchweg glatt und nicht ersteigbar."
+ },
+ {
+  "tag": 9,
+  "text": "Kokosnüsse öffnen: gegen harten Fels schlagen, weicher Boden genügt nicht."
+ },
+ {
+  "tag": 9,
+  "text": "Alle Flanken des Felsbergs sind glatte Stufen; kein sanfter Anstieg. Kokosnuss öffnet man nur durch Schlag gegen harten Fels. Nüsse #5 und #13 bei (8,12) sind vom Grasrand aus nicht erreichbar."
+ },
+ {
+  "tag": 9,
+  "text": "Tag 9: Westflanke ebenfalls glatt – der gesamte Felsberg ist ringsum glatt und nicht ersteigbar. Kokosnuss gegen harten Fels schlagen öffnet sie. Eine Nuss (#17) gegessen."
+ },
+ {
+  "tag": 9,
+  "text": "Morgen: Südwestflanke des Felsbergs prüfen – alle anderen Flanken waren glatt. Vielleicht liegt östlich bei (15,14) noch eine ungeprüfte Stelle."
+ },
+ {
+  "tag": 9,
+  "text": "Tag 9: Der ganze Felsberg ist ringsum glatt und unersteigbar – Gipfel unerreichbar. Nüsse öffnet man durch Schlag gegen harten Fels. Morgen die ungeprüfte Ostseite bei (15,14) ansehen."
+ },
+ {
+  "tag": 9,
+  "text": "Der Felsberg ist ringsum (Süd, Ost, Nord, Nordwest, West) nur glatte, unersteigbare Stufen; der Gipfel scheint unerreichbar. Kokosnüsse öffnet man nur durch kräftigen Schlag gegen harten Fels."
+ },
+ {
+  "tag": 10,
+  "text": "Erster echter Kletterversuch: einzelne Felsstufe direkt besteigen."
+ },
+ {
+  "tag": 10,
+  "text": "Ostflanke bei (15,14) ebenfalls glatt – alle Flankenbestätigt: Gipfel per Klettern unerreichbar."
+ },
+ {
+  "tag": 10,
+  "text": "Kokosnuss #18 gegen die Kante von Stein #3 geschlagen – hat funktioniert, ohne hinaufsteigen zu müssen."
+ },
+ {
+  "tag": 10,
+  "text": "Die Ostflanke ist auch glatt, der Gipfel bleibt unerreichbar. Am Abend sitze ich am Südstrand bei (13,18) und schaue aufs Meer."
+ },
+ {
+  "tag": 10,
+  "text": "Tag 10: Ostflanke bei (15,14) ebenfalls glatt – Gipfel bleibt unerreichbar. Nuss gegen Stein #3 aufschlagen funktioniert. Morgen: Palme bei (9,18) und die Nüsse an der Westflanke (8,12) prüfen."
+ },
+ {
+  "tag": 10,
+  "text": "Tag 10 endet am Südstrand. Nüsse öffnet man am besten gegen Stein #3. Morgen zuerst die Nüsse bei (8,12) an der Westflanke holen."
+ },
+ {
+  "tag": 10,
+  "text": "Auch die Ostflanke bei (15,14) ist glatt – der Felsberg ist ringsum unersteigbar, der Gipfel bleibt unerreichbar. Kokosnüsse öffnet man am besten durch Schlag gegen die senkrechte Kante von Stein #3 bei (10,15); Palmen bei (12,16) und (9,18) geben Nüsse her."
+ }
+]

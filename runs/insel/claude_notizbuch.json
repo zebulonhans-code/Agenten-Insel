@@ -1,0 +1,382 @@
+[
+ {
+  "tag": 1,
+  "text": "Eine Stufe von Kniehöhe kann ich nicht einfach überwinden. Ich muss um Hindernisse herumgehen."
+ },
+ {
+  "tag": 1,
+  "text": "Palmen lassen sich schütteln, dann fallen die Nüsse herunter."
+ },
+ {
+  "tag": 1,
+  "text": "Kokosnüsse lassen sich aufheben und mit mir tragen."
+ },
+ {
+  "tag": 1,
+  "text": "Große Steine mit einer Stufe Höhe sind für mich nicht zu überwinden, ich muss sie umgehen."
+ },
+ {
+  "tag": 1,
+  "text": "Die Palmen stehen am Wasser, und nicht jede Nuss ist erreichbar. Manche Wege sind mir durch Stufen versperrt."
+ },
+ {
+  "tag": 1,
+  "text": "Ich trage Kokosnuss #4 bei mir. Der Fels im Osten ist überall eine Stufe hoch und bildet eine Grenze."
+ },
+ {
+  "tag": 2,
+  "text": "Tag 2: Auf der Karte ist x nach Osten und y nach Süden gezählt, also bedeutet Norden kleinere y-Werte. Der Stein #1 liegt im Südosten."
+ },
+ {
+  "tag": 2,
+  "text": "Tag 2: Kokosnuss #4 liegt bei (7, 9) am Boden, ich habe sie nicht mehr. Palmen im Osten schütteln lässt Nüsse herunterfallen."
+ },
+ {
+  "tag": 2,
+  "text": "Tag 2: Palme schütteln bringt nicht immer Nüsse. Beim zweiten Mal fiel nichts."
+ },
+ {
+  "tag": 2,
+  "text": "Tag 2: Kokosnuss #4 wieder aufgehoben. Stufen von Höhe 1 bleiben für mich unüberwindbar, deshalb suche ich Wege um sie herum."
+ },
+ {
+  "tag": 2,
+  "text": "Tag 2: Kokosnuss #7 von der Palme gefallen, ich trage jetzt #4. Ich kann nur eine Nuss gleichzeitig tragen, wie es aussieht."
+ },
+ {
+  "tag": 2,
+  "text": "Tag 2: Ich kann nur eine Kokosnuss tragen. Zum Ablegen und Aufheben muss ich direkt daneben stehen."
+ },
+ {
+  "tag": 2,
+  "text": "Tag 2: Palmen werfen nicht immer Nüsse ab. Nüsse auf Stufen oder hinter Hindernissen bleiben für mich oft unerreichbar."
+ },
+ {
+  "tag": 2,
+  "text": "Tag 2: Ich trage Kokosnuss #7. Kokosnüsse auf Stufen, besonders bei Höhe 1, bleiben für mich unerreichbar, es sei denn ich finde einen Weg daneben."
+ },
+ {
+  "tag": 2,
+  "text": "Tag 2: Auf dieser Insel gibt es flache Wege nach Westen und Süden, der Osten wird durch Felsstufen begrenzt. Nüsse sind leicht zu sammeln, wenn sie auf ebenem Boden neben mir liegen."
+ },
+ {
+  "tag": 2,
+  "text": "Tag 2: Ich trage Kokosnuss #4, Kokosnuss #7 liegt bei (5, 8). Ich kann nur eine Nuss gleichzeitig tragen, und Nüsse auf Stufen bleiben unerreichbar."
+ },
+ {
+  "tag": 2,
+  "text": "Tag 2: Ich trage Kokosnuss #4, Kokosnuss #7 liegt südlich von mir bei (5, 8). Ich kann nur eine Nuss gleichzeitig tragen, und Nüsse auf Stufen, besonders bei Höhe 1, sind für mich unerreichbar, wenn ich nicht daneben stehe. Palmen geben nicht bei jedem Schütteln Nüsse her."
+ },
+ {
+  "tag": 3,
+  "text": "Tag 3: Keine Nüsse in Sichtweite. Stein #1 liegt bei (6, 14) auf Höhe 1, der Felsberg ragt im Nordosten auf."
+ },
+ {
+  "tag": 3,
+  "text": "Tag 3: Ich kann immer noch nur eine Kokosnuss tragen. Ich habe #9 aufgehoben, Nuss #6 liegt auf Höhe 1 und ist schwer erreichbar."
+ },
+ {
+  "tag": 3,
+  "text": "Tag 3: Kokosnuss #7 eingesammelt. Ich trage immer nur eine; zum Tauschen lege ich zuerst ab, dann hebe ich auf."
+ },
+ {
+  "tag": 3,
+  "text": "Tag 3: Kokosnüsse #4 und #7 gesammelt, #7 liegt bei (4, 8). Ich kann nur eine Nuss tragen, deshalb lege ich vor dem nächsten Aufheben immer erst ab."
+ },
+ {
+  "tag": 3,
+  "text": "Tag 3: Nüsse #4 (4, 7), #7 (4, 8) und #9 (6, 9) liegen verstreut. Ich trage #10 und kann nur eine Nuss tragen."
+ },
+ {
+  "tag": 3,
+  "text": "Tag 3: Nüsse einzeln zu sammeln kostet viele Momente, weil ich jede Nuss erst ablegen muss, bevor ich die nächste nehme."
+ },
+ {
+  "tag": 3,
+  "text": "Tag 3: Am Abend trage ich #7, #4 liegt östlich von mir, #10 bei (3, 6), #9 bei (6, 9). Nüsse einzeln zu sammeln dauert lange."
+ },
+ {
+  "tag": 3,
+  "text": "Tag 3 Ende: Ich trage #7 bei (5, 8), #4 liegt bei (6, 8), #10 bei (3, 6), #9 bei (6, 9). Der Stein #2 liegt bei (5, 9) auf Höhe 1."
+ },
+ {
+  "tag": 3,
+  "text": "Tag 3 Ende: Ich trage Kokosnuss #7 bei (5, 8), #4 liegt östlich bei (6, 8), #10 bei (3, 6) und #9 bei (6, 9). Ich kann nur eine Nuss tragen, deshalb dauert das Sammeln lange; zum Aufheben muss ich die getragene Nuss vorher ablegen."
+ },
+ {
+  "tag": 4,
+  "text": "Tag 4: Hände leer. Die Kokosnüsse #4, #9 und #10 liegen im Norden, bei y 6 bis 9. Stein #1 liegt bei (6, 14), wenige Schritte südöstlich von mir."
+ },
+ {
+  "tag": 4,
+  "text": "Tag 4: Ich kann keine Kante erklimmen, die etwa knie-hoch ist. Nüsse auf höherem Boden sind daher schwer zu erreichen. Flache Wege zu Nüssen auf Höhe 0 nehmen."
+ },
+ {
+  "tag": 4,
+  "text": "Tag 4: Beim Ablegen landete die Nuss im Norden auf der anderen Nuss. Ich muss genau bedenken, wohin ich eine Nuss ablege."
+ },
+ {
+  "tag": 4,
+  "text": "Tag 4: Ich lege Nüsse auf freien Boden, nie auf eine andere Nuss. Ich blicke in die Richtung, in die ich eine Nuss ablegen will."
+ },
+ {
+  "tag": 4,
+  "text": "Tag 4: Ich trage meist nur eine Nuss, und jedes Ablegen kostet einen Moment. Ich sollte Nüsse möglichst nicht übereinander ablegen, sonst muss ich sie wieder aufheben."
+ },
+ {
+  "tag": 4,
+  "text": "Tag 4 Ende: Ich trage #4 bei (6, 7). Nuss #10 liegt bei (6, 6), #7 bei (4, 8), #9 bei (6, 11). Ich lege Nüsse nur auf freien Boden und meist nach Süden oder Westen, und ich kann nur eine Nuss tragen."
+ },
+ {
+  "tag": 4,
+  "text": "Tag 4 Ende: Ich trage Kokosnuss #4 bei (6, 7). Nuss #10 liegt bei (6, 6), #7 bei (4, 8) und #9 bei (6, 11). Ich kann nur eine Nuss tragen und muss sie zum Aufheben zuerst auf freiem Boden ablegen, nie auf eine andere Nuss."
+ },
+ {
+  "tag": 5,
+  "text": "Tag 5: Ich habe Kokosnuss #9 aufgehoben. Kokosnuss #4 liegt bei (6, 7), ich gehe zuerst dorthin."
+ },
+ {
+  "tag": 5,
+  "text": "Tag 5: Bisher habe ich die Nüsse #9, #4, #10 und #7 nacheinander nahe der Palme gesammelt. Ich lege jede auf freien Boden, bevor ich die nächste aufnehme."
+ },
+ {
+  "tag": 5,
+  "text": "Tag 5: Ich habe bisher die Nüsse #4, #7, #9 und #10 gesammelt bzw. verschoben. Ich trage immer nur eine und lege sie vorher auf freien Boden."
+ },
+ {
+  "tag": 5,
+  "text": "Ende Tag 5: Nuss #9 liegt bei (7, 9), #10 bei (6, 6), #7 bei (4, 9), #4 bei (3, 7). Nuss #8 liegt auf Höhe 1 bei (8, 3), der Felsen östlich von mir ist zu hoch zum Erklimmen."
+ },
+ {
+  "tag": 5,
+  "text": "Tag 5 Ende: Ich stehe bei (7, 8), Hände leer. Nüsse liegen bei #9 (7, 9), #10 (6, 6), #7 (4, 9) und #4 (3, 7); #8 liegt auf Höhe 1 bei (8, 3), zu hoch für mich. Ich lege Nüsse nur auf freien Boden, nie auf eine andere Nuss, und trage immer nur eine."
+ },
+ {
+  "tag": 6,
+  "text": "Tag 6: Ich starte bei (4, 15) und gehe nach Norden zu den Nüssen #7 (4, 9) und #4 (3, 7). Ich trage immer nur eine und lege sie auf freien Boden."
+ },
+ {
+  "tag": 6,
+  "text": "Tag 6: Nuss #7 liegt bei (4, 9), ich habe sie noch nicht weitergetragen. Als Nächstes hole ich #4 bei (3, 7)."
+ },
+ {
+  "tag": 6,
+  "text": "Tag 6: Nüsse #4 (3, 8)->(3, 7), #7 (4, 9), #10 (6, 6) liegen auf dem Boden, ich habe sie nacheinander abgelegt. Als Nächstes #9 bei (7, 9)."
+ },
+ {
+  "tag": 6,
+  "text": "Tag 6: Nüsse liegen bei #4 (3, 7), #7 (4, 9), #9 (7, 9), #10 (6, 6). #8 bei (8, 3) ist zu hoch."
+ },
+ {
+  "tag": 6,
+  "text": "Tag 6: Nüsse liegen bei #4 (3, 7), #7 (3, 8), #9 (7, 9), #10 (6, 6). #8 bei (8, 3) ist zu hoch. Ich bin ohne Nuss in der Hand."
+ },
+ {
+  "tag": 6,
+  "text": "Tag 6: Eine Palme bei (3, 5) trägt Nüsse in der Krone, die ich nicht erreiche."
+ },
+ {
+  "tag": 6,
+  "text": "Tag 6: Nuss #5 liegt bei (9, 2) auf Höhe 0, Nuss #8 bei (8, 3) auf Höhe 1. Ob ich sie erreiche, muss ich morgen prüfen."
+ },
+ {
+  "tag": 6,
+  "text": "Tag 6: Nuss #5 bei (9, 2) liegt hinter einer Palme bei (8, 2), Nuss #8 bei (8, 3) auf Höhe 1. Beide sind für mich momentan nicht erreichbar."
+ },
+ {
+  "tag": 6,
+  "text": "Ende Tag 6: Ich stehe bei (7, 2). Nuss #4 (3, 7), #7 (3, 8), #9 (7, 9), #10 (6, 6) liegen auf dem Boden. #5 (9, 2) liegt hinter der Palme (8, 2), #8 (8, 3) auf Höhe 1."
+ },
+ {
+  "tag": 6,
+  "text": "Ende Tag 6: Ich stehe bei (7, 2). Nüsse #4 (3, 7), #7 (3, 8), #9 (7, 9) und #10 (6, 6) liegen auf freiem Boden. #5 (9, 2) liegt hinter der Palme (8, 2), #8 (8, 3) auf Höhe 1; beide sind für mich momentan nicht erreichbar."
+ },
+ {
+  "tag": 7,
+  "text": "Tag 7: Ich starte bei (4, 15) ohne Nuss. Ich gehe nach Norden zu Nuss #4 bei (3, 7)."
+ },
+ {
+  "tag": 7,
+  "text": "Tag 7: Ich bin bei (4, 11) auf dem Weg nach Norden zu Nuss #7 bei (3, 8). Danach kommt #4 bei (3, 7)."
+ },
+ {
+  "tag": 7,
+  "text": "Tag 7: Ich stehe bei (4, 8) und nehme Nuss #7 im Westen auf. Danach trage ich sie zu freiem Boden."
+ },
+ {
+  "tag": 7,
+  "text": "Tag 7: Nuss #7 liegt jetzt bei (4, 7). Als Nächstes hole ich Nuss #4 bei (3, 7), die direkt westlich liegt."
+ },
+ {
+  "tag": 7,
+  "text": "Tag 7: Nuss #7 liegt bei (4, 6). Nuss #4 nehme ich jetzt im Westen auf, um sie danach abzulegen."
+ },
+ {
+  "tag": 7,
+  "text": "Tag 7: Nuss #4 liegt bei (3, 7), Nuss #7 bei (4, 6). Als Nächstes hole ich Nuss #10 bei (6, 6)."
+ },
+ {
+  "tag": 7,
+  "text": "Tag 7 Mittag: Nuss #10 liegt bei (5, 5), Nuss #7 bei (4, 6), Nuss #4 bei (3, 7). Als Nächstes hole ich Nuss #9 bei (7, 9)."
+ },
+ {
+  "tag": 7,
+  "text": "Tag 7 Mittag: Nuss #9 liegt bei (5, 8). Nüsse #4 (3, 7), #7 (4, 6) und #10 (5, 5) liegen auf dem Boden. Als Nächstes prüfe ich #8 bei (8, 3) und #5 bei (9, 2)."
+ },
+ {
+  "tag": 7,
+  "text": "Tag 7 Nachmittag: Nuss #8 lege ich bei (7, 2) ab. Die Nuss #5 bei (9, 2) liegt hinter der Palme bei (8, 2)."
+ },
+ {
+  "tag": 7,
+  "text": "Tag 7 Abend: Der Fels bei (8, 3) ist zu hoch, ich komme nicht über ihn. Nuss #5 bei (9, 2) bleibt von hier unerreichbar. Nüsse #4 (3, 7), #7 (4, 6), #10 (5, 5), #9 (5, 8) und #8 (7, 2) liegen auf dem Boden."
+ },
+ {
+  "tag": 7,
+  "text": "Tag 7 Abend: Der Fels im Osten ist zu hoch, Nuss #5 bei (9, 2) bleibt unerreichbar. Auf dem Boden liegen: #4 (3, 7), #7 (4, 6), #10 (5, 5), #9 (5, 8), #8 (7, 2)."
+ },
+ {
+  "tag": 7,
+  "text": "Tag 7 Ende: Nüsse liegen bei #4 (3, 7), #7 (4, 6), #10 (5, 5), #9 (5, 8), #8 (7, 2). Nuss #5 bei (9, 2) ist vom Fels im Osten (8, 3) aus nicht erreichbar, der Fels ist zu hoch."
+ },
+ {
+  "tag": 7,
+  "text": "Tag 7 Ende: Auf dem Boden liegen #4 (3, 7), #7 (4, 6), #10 (5, 5), #9 (5, 8) und #8 (7, 2). Nuss #5 bei (9, 2) ist hinter dem zu hohen Fels und der Palme bei (8, 2) unerreichbar."
+ },
+ {
+  "tag": 7,
+  "text": "Tag 7 Ende: Auf dem Boden liegen #4 (3, 7), #7 (4, 6), #10 (5, 5), #9 (5, 8) und #8 (7, 2). Nuss #5 bei (9, 2) ist hinter der Palme (8, 2) und dem zu hohen Fels (8, 3) nicht erreichbar. Ich kann den Fels im Osten nicht überqueren."
+ },
+ {
+  "tag": 8,
+  "text": "Tag 8: Ich starte bei (4, 15) ohne Nuss und gehe nach Norden zu Nuss #9 bei (5, 8). Nuss #5 bei (9, 2) bleibt hinter dem Fels unerreichbar."
+ },
+ {
+  "tag": 8,
+  "text": "Tag 8: Neue Nuss bei (8, 12), direkt östlich der Palme bei (7, 12). Sie ist noch nicht nummeriert."
+ },
+ {
+  "tag": 8,
+  "text": "Tag 8: Ich stehe bei (4, 8) und nehme Nuss #9 im Osten auf. Danach lege ich sie zu freiem Boden."
+ },
+ {
+  "tag": 8,
+  "text": "Tag 8: Nuss #9 liegt jetzt bei (4, 8). Als Nächstes hole ich Nuss #7 bei (4, 6)."
+ },
+ {
+  "tag": 8,
+  "text": "Tag 8: Nuss #9 liegt bei (4, 7), nicht bei (4, 8). Ich hole jetzt Nuss #4 bei (3, 7)."
+ },
+ {
+  "tag": 8,
+  "text": "Tag 8: Nuss #4 liegt jetzt bei (2, 8). Als Nächstes hole ich Nuss #7 bei (4, 6)."
+ },
+ {
+  "tag": 8,
+  "text": "Tag 8: Nuss #7 liegt jetzt bei (3, 7). Nuss #4 liegt bei (2, 8), Nuss #9 bei (4, 7)."
+ },
+ {
+  "tag": 8,
+  "text": "Tag 8: Nuss #10 liegt jetzt bei (5, 5). Auf dem Boden liegen #4 (2, 8), #7 (3, 7), #9 (4, 7) und #10 (5, 5)."
+ },
+ {
+  "tag": 8,
+  "text": "Tag 8: Nuss #9 liegt jetzt bei (5, 6). Die übrigen Nüsse sind #4 (2, 8), #7 (3, 7) und #10 (5, 5)."
+ },
+ {
+  "tag": 8,
+  "text": "Tag 8, Nachmittag: Nuss #7 liegt bei (4, 6). Als Nächstes hole ich Nuss #4 bei (2, 8)."
+ },
+ {
+  "tag": 8,
+  "text": "Tag 8, Nachmittag: Nuss #4 liegt jetzt bei (3, 9). Auf dem Boden liegen außerdem #7 (4, 6), #9 (5, 6) und #10 (5, 5)."
+ },
+ {
+  "tag": 8,
+  "text": "Tag 8, Abend: Nuss #7 liegt bei (5, 7). Auf dem Boden liegen außerdem #4 (3, 9), #9 (5, 6) und #10 (5, 5). Die Palme bei (3, 5) hat Nüsse in der Krone."
+ },
+ {
+  "tag": 8,
+  "text": "Tag 8, Abend: Die Palme bei (3, 5) hat Nüsse in der Krone, aber ich komme nicht hinauf. Nuss #10 liegt bei (5, 5), direkt östlich von mir."
+ },
+ {
+  "tag": 8,
+  "text": "Tag 8 Ende: Nüsse liegen bei #10 (5, 5), #9 (5, 6), #7 (5, 7) und #4 (3, 9). Nuss #5 bei (9, 2) bleibt hinter dem Fels unerreichbar; die Palme bei (3, 5) hat Nüsse in der Krone, zu hoch für mich."
+ },
+ {
+  "tag": 8,
+  "text": "Tag 8 Ende: Nüsse liegen bei #10 (5, 5), #9 (5, 6), #7 (5, 7) und #4 (3, 9). Nuss #5 bei (9, 2) bleibt hinter dem zu hohen Fels unerreichbar. Die Palme bei (3, 5) hat Nüsse in der Krone, die ich nicht erreiche."
+ },
+ {
+  "tag": 9,
+  "text": "Tag 9: Die Nüsse #10, #9, #7 und #4 liegen im Norden bei y 5 bis 9. Ich gehe von (4, 15) aus nach Norden, um sie zu holen."
+ },
+ {
+  "tag": 9,
+  "text": "Tag 9: Ich habe Nuss #4 aufgehoben. Als Nächstes hole ich Nuss #7 bei (5, 7) und dann Nuss #9 bei (5, 6)."
+ },
+ {
+  "tag": 9,
+  "text": "Tag 9: Nuss #4 und #7 liegen übereinander bei (4, 6). Nuss #9 liegt bei (5, 6) und #10 bei (5, 5)."
+ },
+ {
+  "tag": 9,
+  "text": "Tag 9: Ich lege Nüsse auf einen Stapel bei (4, 6). Nuss #9 liegt bei (6, 7)."
+ },
+ {
+  "tag": 9,
+  "text": "Tag 9: Vier Nüsse (#4, #7, #10, #9) liegen als Stapel bei (4, 6). Nuss #5 bei (9, 2) ist noch unerreicht. Die Palme bei (3, 5) hat zu hohe Nüsse."
+ },
+ {
+  "tag": 9,
+  "text": "Tag 9: Nuss #8 liegt bei (7, 2). Nuss #5 liegt bei (9, 2), ich versuche sie von Süden her zu erreichen."
+ },
+ {
+  "tag": 9,
+  "text": "Tag 9: Ich kann nicht auf Höhe-1-Stufen steigen; der Fels im Osten blockiert. Nuss #5 bei (9, 2) ist von hier aus nicht erreichbar."
+ },
+ {
+  "tag": 9,
+  "text": "Tag 9 Ende: Stapel mit #4, #7, #10, #9 bei (4, 6). Nuss #8 liegt bei (7, 2). Nuss #5 bei (9, 2) ist vom Fels im Osten aus nicht erreichbar."
+ },
+ {
+  "tag": 9,
+  "text": "Tag 9 Ende: Stapel mit #4, #7, #10, #9 bei (4, 6). Nuss #8 liegt bei (7, 2), Nuss #6 bei (8, 12), Nuss #5 bei (9, 2). Palme bei (7, 12) hat Nüsse in der Krone, zu hoch."
+ },
+ {
+  "tag": 9,
+  "text": "Tag 9: Die Nüsse #4, #7, #10 und #9 liegen als Stapel bei (4, 6), Nuss #8 bei (7, 2) und Nuss #6 bei (8, 12). Nuss #5 bei (9, 2) ist hinter einer zu hohen Stufe, und die Palmen bei (3, 5) und (7, 12) haben Nüsse, die ich nicht erreiche."
+ },
+ {
+  "tag": 10,
+  "text": "Tag 10: Ich starte bei (4, 15) und gehe nach Norden. Nuss #6 bei (8, 12) ist mein erstes Ziel, danach der Stapel bei (4, 6)."
+ },
+ {
+  "tag": 10,
+  "text": "Tag 10: Die Stufe bei (8, 13) ist zu hoch für mich. Nuss #6 bei (8, 12) muss ich von einer anderen Seite erreichen, vielleicht über den Norden."
+ },
+ {
+  "tag": 10,
+  "text": "Tag 10: Nuss #6 bei (8, 12) liegt hinter einer Stufe und ist von meiner Ebene aus nicht erreichbar. Ich suche die anderen Nüsse im Norden."
+ },
+ {
+  "tag": 10,
+  "text": "Tag 10: Kokosnuss #9 vom Stapel bei (4, 6) habe ich aufgehoben. Ich kann immer nur eine Nuss tragen."
+ },
+ {
+  "tag": 10,
+  "text": "Tag 10: Kokosnuss #9 liegt jetzt bei (3, 8). Der Stapel bei (4, 6) enthält noch #4, #7 und #10."
+ },
+ {
+  "tag": 10,
+  "text": "Tag 10: Nuss #6 bleibt unerreichbar. Die Nüsse #4, #7 und #10 liegen auf dem Stapel bei (4, 6), #9 liegt bei (3, 9)."
+ },
+ {
+  "tag": 10,
+  "text": "Tag 10 Ende: Stapel mit #4, #7, #10 bei (4, 6), Nuss #9 bei (3, 9). Nuss #6 bei (8, 12) ist hinter einer Stufe, Stein #2 bei (5, 9) und Stein #1 bei (6, 14) sind zu hoch für mich."
+ },
+ {
+  "tag": 10,
+  "text": "Tag 10: Die Nüsse #4, #7 und #10 liegen als Stapel bei (4, 6), Nuss #9 bei (3, 9). Nuss #6 bei (8, 12) und Stein #1 bei (6, 14) sind hinter Stufen, die ich nicht besteigen kann; ich brauche eine andere Zugangsmöglichkeit. Ich habe am Strand bei (4, 13) den Sonnenuntergang gesehen."
+ }
+]
