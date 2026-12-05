@@ -1,0 +1,902 @@
+[
+ {
+  "tag": 1,
+  "text": "Ich wache bei (4,15) auf Sand auf, ohne Erinnerung. Nordöstlich liegt ein großer Stein (#1), östlich ein gestufter Felsberg."
+ },
+ {
+  "tag": 1,
+  "text": "Der große Stein #1 ist glatt und von Westen nicht besteigbar; ich sollte einen anderen Weg suchen."
+ },
+ {
+  "tag": 1,
+  "text": "Die Palme bei (7,12) trägt Nüsse, aber der Stamm ist nicht ersteigbar; Schütteln könnte helfen."
+ },
+ {
+  "tag": 1,
+  "text": "Kokosnüsse lassen sich gut an Stein #1 aufschlagen; sie spenden Saft und Nahrung."
+ },
+ {
+  "tag": 1,
+  "text": "Der Felsberg ist an seiner Westflanke glatt und unersteigbar; ich suche einen flacheren Anstieg."
+ },
+ {
+  "tag": 1,
+  "text": "Westlich von (6,13) liegt Wasser; der Weg dorthin ist sandig und flach."
+ },
+ {
+  "tag": 1,
+  "text": "Bei (1–2,13) erreicht man das Meer; das Wasser ist trinkbar."
+ },
+ {
+  "tag": 1,
+  "text": "Meerwasser lässt sich offenbar ohne Gefäß nicht trinken; ich brauche eine Schale, z.B. eine Kokosnussschale."
+ },
+ {
+  "tag": 1,
+  "text": "Meerwasser kann ich nicht mit bloßen Händen trinken; ich brauche eine Kokosnussschale als Gefäß."
+ },
+ {
+  "tag": 1,
+  "text": "Trinken aus dem Meer geht nur mit Gefäß; ich brauche eine Kokosnussschale. Nüsse gibt es an Palmen (bei (7,12) ist eine, aber abgeerntet); aufschlagen an Stein #1."
+ },
+ {
+  "tag": 1,
+  "text": "Ein Schlafplatz aus Gras bei Stein #1 ist geschützt und leicht zu finden."
+ },
+ {
+  "tag": 1,
+  "text": "Letzter Stand: Ich bin bei (7,14) nahe Stein #1. Durst löschen nur mit Gefäß (Kokosnussschale). Morgen: Nuss holen, Schale machen, Wasser trinken, Felsberg besteigen."
+ },
+ {
+  "tag": 1,
+  "text": "Morgen zuerst: eine Kokosnuss von einer Palme schütteln, an Stein #1 aufschlagen, Schale aufheben – dann Wasser trinken. Danach den Felsberg im Osten versuchen."
+ },
+ {
+  "tag": 1,
+  "text": "Ich stehe bei (7,14) nahe Stein #1 (6,14); die Palme bei (7,12) trägt Nüsse, die man durch Schütteln löst und an Stein #1 aufschlägt. Meerwasser kann ich nur mit einem Gefäß trinken, also brauche ich eine Kokosnussschale."
+ },
+ {
+  "tag": 2,
+  "text": "Der Fels östlich der Palme ist an der Kante glatt; ich sollte einen flacheren Zugang suchen."
+ },
+ {
+  "tag": 2,
+  "text": "Die Palme bei (7,12) ist abgeerntet; neue Nüsse gibt es erst später."
+ },
+ {
+  "tag": 2,
+  "text": "Felsrand überall gleich glatt; Nuss nur mit Werkzeug erreichbar."
+ },
+ {
+  "tag": 2,
+  "text": "Schüttelrichtung bestimmt, wohin die Nuss fällt – von Norden schütteln!"
+ },
+ {
+  "tag": 2,
+  "text": "Schüttelrichtung bestimmt Fallrichtung: von Westen schütteln, damit die Nuss aufs Gras fällt."
+ },
+ {
+  "tag": 2,
+  "text": "Nuss #5 auf dem Felsplateau ist von keiner Seite erreichbar; ich suche eine andere Palme – bei (7,18) steht eine."
+ },
+ {
+  "tag": 2,
+  "text": "Nuss an Stein #3 aufschlagen funktioniert; Schale als Gefäß aufbewahren."
+ },
+ {
+  "tag": 2,
+  "text": "Die Kokosnussschale muss ich beim Aufschlagen behalten – sie ist mein Trinkgefäß."
+ },
+ {
+  "tag": 2,
+  "text": "Tag 2: Nuss #6 an Stein #3 (10,15) aufgeplatzt und gegessen – Schale aber verloren. Palme (9,18) trägt Nüsse; Palme (7,12) ist leer. Nuss #5 auf dem Plateau ist unerreichbar. Felsrand überall glatt. Morgen: Nuss holen, Schale behalten, dann Wasser."
+ },
+ {
+  "tag": 2,
+  "text": "Tag 2: Nuss #6 an Stein #3 (10,15) aufgeschlagen und gegessen – die Schale muss ich behalten, sie ist mein Trinkgefäß. Palme (9,18) trägt Nüsse, Palme (7,12) ist leer; Nuss #5 auf dem Felsplateau ist unerreichbar, der Felsrand überall glatt."
+ },
+ {
+  "tag": 3,
+  "text": "Die Kokosnussschale sofort nach dem Aufschlagen als Gefäß aufheben – sie ist mein einziges Trinkgefäß."
+ },
+ {
+  "tag": 3,
+  "text": "Schale geht beim Essen verloren – das Aufheben der Schale muss eine eigene, separate Handlung sein, bevor ich esse."
+ },
+ {
+  "tag": 3,
+  "text": "Erst die Schale abtrennen und aufheben, dann trinken und essen."
+ },
+ {
+  "tag": 3,
+  "text": "Direktes Trinken am Meerrand versuchen – vielleicht geht es doch ohne Gefäß."
+ },
+ {
+  "tag": 3,
+  "text": "Ohne Gefäß kein Trinken – eine Nuss muss ich immer dabeihaben."
+ },
+ {
+  "tag": 3,
+  "text": "Morgen zuerst: Nuss von einer tragenden Palme holen, am Stein aufschlagen und die Schale sofort als eigenes Gefäß aufheben – dann Wasser trinken."
+ },
+ {
+  "tag": 3,
+  "text": "Tag 3: Nüsse bei (9,18) und (12,16) durch Schütteln; aufschlagen an Stein #3 klappt, aber Schale und Nuss verschwinden beim Trinken/Essen. Wichtig: Schale muss ich als eigene Handlung greifen und behalten, sonst kein Trinkgefäß. Meerwasser direkt vom Mund geht nicht."
+ },
+ {
+  "tag": 3,
+  "text": "Palmen bei (9,18) und (12,16) tragen Nüsse; Schütteln von Westen lässt sie ins Gras fallen, aufschlagen geht an der Kante von Stein #3 (10,15), ohne hinaufzusteigen. Die aufgeplatzte Nuss selbst ist das Gefäß – ich darf sie nicht austrinken/austrocknen, bevor ich am Meer Wasser geschöpft habe."
+ },
+ {
+  "tag": 4,
+  "text": "Von Westen schütteln lässt die Nuss ins Gras fallen – wichtig, sonst landet sie auf dem Felsplateau."
+ },
+ {
+  "tag": 4,
+  "text": "Die Aktion muss den Palmenstamm meinen, nicht mich selbst."
+ },
+ {
+  "tag": 4,
+  "text": "Von Westen schütteln lässt die Nuss nach Osten aufs Felsplateau fallen – unerreichbar. Von Norden schütteln, dann fällt sie nach Süden ins Gras."
+ },
+ {
+  "tag": 4,
+  "text": "Die Palme (7,12) ist jetzt leer; tragende Palmen sind bei (9,18) und (12,16)."
+ },
+ {
+  "tag": 4,
+  "text": "Palme (9,18): von Osten schütteln, dann fällt die Nuss nach Westen ins Gras bei (8,18)."
+ },
+ {
+  "tag": 4,
+  "text": "Wasser liegt bei (10,19) direkt südlich von (10,18) – nah bei Palme (9,18) und Stein #3 (10,15)."
+ },
+ {
+  "tag": 4,
+  "text": "Palme (9,18): von Westen schütteln → Nuss fällt nach (10,18), direkt neben dem Wasser bei (10,19)."
+ },
+ {
+  "tag": 4,
+  "text": "Aufgeplatzte Nuss #10 = Gefäß; nicht austrinken, sondern damit am Wasser schöpfen."
+ },
+ {
+  "tag": 4,
+  "text": "Beim Schöpfen das Gefäß mit seinem genauen Namen nennen: Kokosnuss #10."
+ },
+ {
+  "tag": 4,
+  "text": "Trinken/essen aus der Nuss verbraucht sie samt Schale. Morgen: Nuss aufschlagen, dann die Schale als eigene Handlung abtrennen und behalten – erst danach Wasser schöpfen."
+ },
+ {
+  "tag": 4,
+  "text": "Lager am Fuß von Stein #3 (10,16) ist geschützt; morgens zuerst Nuss holen, Schale separat abtrennen und behalten, dann Wasser schöpfen."
+ },
+ {
+  "tag": 4,
+  "text": "Beim Aufschlagen an Stein #3 (10,16) platzt die Nuss auf; doch Trinken/Essen verbraucht sie samt Schale – die Schale muss ich als eigene Handlung abtrennen und behalten, bevor ich trinke."
+ },
+ {
+  "tag": 5,
+  "text": "Beim Schütteln die Palme selbst meinen, nicht mich."
+ },
+ {
+  "tag": 5,
+  "text": "Schale als eigene Handlung abtrennen und behalten – erst danach Wasser schöpfen."
+ },
+ {
+  "tag": 5,
+  "text": "Das Spiel kennt nur bestimmte Verben – für Wasser wohl »trinken«."
+ },
+ {
+  "tag": 5,
+  "text": "Kokosnuss allein stillt Hunger und Durst; die Schale ist nur für Meerwasser nötig. Jetzt den Felsberg nach einem Anstieg absuchen."
+ },
+ {
+  "tag": 5,
+  "text": "Der Nordhang steigt in Stufen von je 1 Höhe an – vielleicht der erste besteigbare Weg zum Gipfel."
+ },
+ {
+  "tag": 5,
+  "text": "Felsberg: Der erste Schritt nach oben ist an mehreren Stellen glatt und unersteigbar – ein anderer Zugang muss noch gefunden werden."
+ },
+ {
+  "tag": 5,
+  "text": "Lager am Fuß von Stein #3 (10,16) ist geschützt; der Felsberg ist von Westen überall glatt – ein anderer Zugang muss gesucht werden."
+ },
+ {
+  "tag": 5,
+  "text": "Tag 5: Nuss #11 bei Palme (9,18) geschüttelt, an Stein #3 aufgeschlagen und gegessen – Saft stillt Durst, ohne Schale. Felsberg von Westen überall glatt und unersteigbar. Lager bei (10,16)."
+ },
+ {
+  "tag": 5,
+  "text": "Nüsse an Palmen (9,18 und 12,16) von Westen schütteln; an Stein #3 aufschlagen. Saft und Fruchtfleisch stillen Hunger und Durst ohne Schale – ein Gefäß braucht man nur für Meerwasser."
+ },
+ {
+  "tag": 6,
+  "text": "Von (4,15) aus halte ich mich südöstlich Richtung Palme (9,18)."
+ },
+ {
+  "tag": 6,
+  "text": "Beim Schütteln immer die Palme als Ziel nennen: »Ich schüttle die Palme bei (x,y)«, nicht nur »schütteln«."
+ },
+ {
+  "tag": 6,
+  "text": "Aufgeplatzte Nuss zuerst in Schale und Kern trennen; die Schale separat behalten, bevor ich trinke oder esse."
+ },
+ {
+  "tag": 6,
+  "text": "Der Felsberg ist von Westen glatt; ich suche den Zugang an Süd- oder Ostflanke."
+ },
+ {
+  "tag": 6,
+  "text": "Südlich des Felsbergs steigt der Hang in Stufen von je 1 Höhe an – möglicherweise der besteigbare Weg."
+ },
+ {
+  "tag": 6,
+  "text": "Südkante des Felsbergs durchgehend glatt und unersteigbar; Zugang wohl nur über Ost- oder Nordflanke."
+ },
+ {
+  "tag": 6,
+  "text": "Felsberg ringsum steil und glatt – ein normaler Anstieg scheint nirgends zu klappen; ich muss einen anderen Weg oder ein Hilfsmittel finden."
+ },
+ {
+  "tag": 6,
+  "text": "Tag 6: Nuss #12 an Stein #3 aufgeschlagen und gegessen – Saft stillt Durst ohne Schale. Felsberg von Süden und Osten ebenfalls überall glatt und unersteigbar; ein normaler Anstieg klappt nirgends."
+ },
+ {
+  "tag": 6,
+  "text": "Morgen: einen anderen Weg auf den Felsberg suchen – vielleicht mit Hilfe eines Werkzeugs oder von der Nordflanke."
+ },
+ {
+  "tag": 6,
+  "text": "Beim Schütteln die Palme ausdrücklich als Ziel nennen, sonst schüttle ich mich selbst. Nüsse an Stein #3 aufschlagen und essen – Saft und Fruchtfleisch stillen Hunger und Durst ohne Schale; die Schale brauche ich nur für Meerwasser."
+ },
+ {
+  "tag": 7,
+  "text": "Der Nordosthang des Felsbergs steigt stufenweise an (Höhe 1→2→3) – möglicherweise der erste besteigbare Weg."
+ },
+ {
+  "tag": 7,
+  "text": "Palme bei (8,2) trägt Nüsse – nördlichster Punkt der Insel ist Wasser."
+ },
+ {
+  "tag": 7,
+  "text": "Es wird Abend; ich suche Schutz nahe Stein #2, um dort zu schlafen."
+ },
+ {
+  "tag": 7,
+  "text": "Lager am Fuß von Stein #2 (6,9) – geschützt durch den Fels; alle Flanken des Felsbergs bisher glatt und unersteigbar."
+ },
+ {
+  "tag": 7,
+  "text": "Alle Flanken des Felsbergs sind glatt und unersteigbar; ich brauche ein Werkzeug oder einen bisher unentdeckten Pfad. Ostdorf im Südosten ist noch unerforscht."
+ },
+ {
+  "tag": 7,
+  "text": "Felsberg ringsum glatt – ich brauche einen anderen Weg, ein Werkzeug oder einen verborgenen Pfad. Der Südosten der Insel ist noch unerforscht."
+ },
+ {
+  "tag": 7,
+  "text": "Tag 7: Felsberg an Nord-, Ost-, Süd- und Westflanke glatt – kein Aufstieg gelungen. Nächster Plan: Südosten der Insel absuchen, ob dort ein Werkzeug (glänzendes Ding?) oder ein verborgener Pfad liegt."
+ },
+ {
+  "tag": 7,
+  "text": "Der Felsberg ist an allen vier Flanken glatt und unersteigbar – ich brauche ein Werkzeug oder einen verborgenen Pfad. Der Südosten der Insel ist noch unerforscht und sollte als Nächstes abgesucht werden, vielleicht gibt es dort ein glänzendes Ding."
+ },
+ {
+  "tag": 8,
+  "text": "Der Südosten zeigt kein Werkzeug; der Ostrand der Insel liegt bei x=14. Die Suche muss weiter nördlich entlang der Küste gehen."
+ },
+ {
+  "tag": 8,
+  "text": "Der stufenweise Nordhang ist an der Kante durchweg glatt; ein Aufstieg gelingt dort nicht. Ich suche weiter im Nordosten."
+ },
+ {
+  "tag": 8,
+  "text": "Der Felsberg ist auch am Nordhang nicht besteigbar. Vor Einbruch der Dunkelheit muss ich Nüsse holen und einen Schlafplatz suchen."
+ },
+ {
+  "tag": 8,
+  "text": "Nicht »schütteln« sagen, sondern »an der Palme rütteln« – sonst schüttle ich mich selbst."
+ },
+ {
+  "tag": 8,
+  "text": "»Rüttle an der Palme« funktioniert – so fällt die Nuss herunter."
+ },
+ {
+  "tag": 8,
+  "text": "Tag 8: Südosten und Ostrand ohne Werkzeug; der Nordhang des Felsbergs ist stufenweise, aber überall glatt. »An der Palme rütteln« lässt Nüsse fallen; Nuss #13 an Stein #3 aufgeschlagen und gegessen. Lager bei (10,16)."
+ },
+ {
+  "tag": 8,
+  "text": "Nicht »schütteln«, sondern »an der Palme rütteln« – so fallen Nüsse herab. Der Nordhang des Felsbergs steigt stufenweise an, ist aber an der Kante überall glatt; alle vier Flanken sind unersteigbar."
+ },
+ {
+  "tag": 9,
+  "text": "Bei (8,12) liegt eine Nuss auf Höhe 1, direkt östlich der Palme (7,12)."
+ },
+ {
+  "tag": 9,
+  "text": "Nüsse, die auf einer Felsstufe (Höhe 1) liegen, sind nicht erreichbar; besser an einer Palme rütteln, sodass die Nuss ins Gras fällt."
+ },
+ {
+  "tag": 9,
+  "text": "Kokosnuss #15 liegt bei (9,19), am Wasser."
+ },
+ {
+  "tag": 9,
+  "text": "Lager am Fuß von Stein #3 (10,16) ist geschützt und gut zu finden."
+ },
+ {
+  "tag": 9,
+  "text": "Schlafen ist keine ausführbare Handlung – abends einfach verweilen und auf die Nacht warten."
+ },
+ {
+  "tag": 9,
+  "text": "Tag 9: Nuss an Palme (9,18) von Norden gerüttelt, fällt nach Süden; an Stein #3 aufgeschlagen und gegessen. Lager bei (10,16). Morgen: Wasser trinken mit Schale, dann weiter Felsberg-Zugang suchen."
+ },
+ {
+  "tag": 9,
+  "text": "An einer Palme rütteln lässt Nüsse ins Gras fallen; an Stein #3 aufschlagen und essen stillt Hunger und Durst ohne Schale. Nüsse, die auf einer Felsstufe liegen, sind unerreichbar."
+ },
+ {
+  "tag": 10,
+  "text": "Die Schale nach dem Aufschlagen als eigene Handlung abtrennen und behalten – erst danach trinken oder essen."
+ },
+ {
+  "tag": 10,
+  "text": "Mit vollen Händen lässt sich die Schale nicht abtrennen – Kokosnuss allein stillt Durst und Hunger; die Schale braucht man nur für Meerwasser."
+ },
+ {
+  "tag": 10,
+  "text": "Die erste Felsstufe des Südhangs ist an der Kante glatt – ich probiere andere Stellen."
+ },
+ {
+  "tag": 10,
+  "text": "Der ganze Südhang ist an der ersten Stufe glatt – ohne Werkzeug gibt es keinen Aufstieg. Abends Lager bei (10,16) aufsuchen."
+ },
+ {
+  "tag": 10,
+  "text": "Die aufgeplatzte Nuss nicht austrinken – erst mit ihr Wasser schöpfen."
+ },
+ {
+  "tag": 10,
+  "text": "Schöpfen klappt nicht als Handlung – vielleicht heißt das Verb »trinken« mit der Nuss als Gefäß."
+ },
+ {
+  "tag": 10,
+  "text": "Die Schale der Nuss ist beim Aufschlagen nie als eigenes Gefäß abtrennbar – sie bleibt mit der Nuss verbunden; »schöpfen« funktioniert nicht als Handlung. Mit der aufgeplatzten Nuss trinkt man nur ihren eigenen Saft; Meerwasser bleibt so unerreichbar."
+ },
+ {
+  "tag": 11,
+  "text": "Palme (7,12): von Westen gerüttelt fällt die Nuss nach Osten auf die Stufe (8,12) und ist unerreichbar. Von Norden rütteln, dann fällt sie nach Süden ins Gras."
+ },
+ {
+  "tag": 11,
+  "text": "Von Norden gerüttelt fällt die Nuss bei Palme (7,12) nach Osten auf die Stufe (8,12) – unerreichbar. Andere Rüttelseite versuchen."
+ },
+ {
+  "tag": 11,
+  "text": "Palme (7,12): Von Norden gerüttelt fällt die Nuss nach Osten auf die Stufe (8,12) und ist unerreichbar – diese Palme ist für Nüsse unbrauchbar. Andere Palme aufsuchen."
+ },
+ {
+  "tag": 11,
+  "text": "Nuss #19 an Stein #3 aufgeschlagen und gegessen – Saft und Fruchtfleisch stillen Durst und Hunger ohne Schale. Von Norden an Palme (9,18) gerüttelt, fällt die Nuss nach Westen ins Gras bei (8,18) – erreichbar."
+ },
+ {
+  "tag": 11,
+  "text": "Maßnahme für morgen: Schale separat abtrennen bleibt ungelöst – Nüsse allein stillen Hunger und Durst. Felsberg an allen Flanken glatt; ich brauche ein Werkzeug oder einen verborgenen Pfad. Die Palme (12,16) ist noch ungeprüft."
+ },
+ {
+  "tag": 11,
+  "text": "Von Norden an der Palme (9,18) gerüttelt, fällt die Nuss nach Westen ins Gras bei (8,18) – erreichbar; an Stein #3 aufschlagen und essen stillt Durst und Hunger ohne Schale. Die Palme (7,12) ist nutzlos (Nuss fällt nach Osten auf die unerreichbare Stufe (8,12))."
+ },
+ {
+  "tag": 12,
+  "text": "Aufgeplatzte Nüsse an Stein #3 stillen Durst und Hunger ohne Schale; die Schale bleibt untrennbar mit der Nuss verbunden."
+ },
+ {
+  "tag": 12,
+  "text": "Der Felsberg bleibt an allen Flanken glatt; am Osthang ist die erste Stufe ebenfalls unersteigbar. Mein Lager bei (10,16) am Fuß von Stein #3 ist der beste Schlafplatz."
+ },
+ {
+  "tag": 12,
+  "text": "Morgen zuerst: Kokosnuss holen und essen, dann weiter den Felsberg prüfen – vielleicht gibt es im Nordosten einen verborgenen Pfad."
+ },
+ {
+  "tag": 12,
+  "text": "Aufgeplatzte Kokosnüsse an Stein #3 stillen Durst und Hunger ohne Schale; die Schale lässt sich nicht als Gefäß abtrennen. Der Felsberg ist auch an der Ostflanke glatt und unersteigbar – ein Werkzeug oder verborgener Pfad fehlt weiterhin."
+ },
+ {
+  "tag": 13,
+  "text": "Aufgeplatzte Kokosnüsse stillen Durst und Hunger ohne Schale; die Schale bleibt untrennbar. Heute den Nordosten und die Ostflanke des Felsbergs absuchen."
+ },
+ {
+  "tag": 13,
+  "text": "Von Norden an der Palme (9,18) rütteln lässt die Nuss nach Westen ins Gras (8,18) fallen."
+ },
+ {
+  "tag": 13,
+  "text": "Die Nuss fällt bei (9,18) nach Süden, direkt hinter die Palme – ich muss sie umgehen."
+ },
+ {
+  "tag": 13,
+  "text": "Am Fuß von Stein #3 (10,16) lässt sich eine Nuss aufschlagen – Saft und Fruchtfleisch stillen Hunger und Durst."
+ },
+ {
+  "tag": 13,
+  "text": "Tag 13: Nuss #21 an Stein #3 aufgeschlagen und gegessen – Saft und Fruchtfleisch stillen Hunger und Durst. Auch am Nordosthang (11,14) ist die erste Felsstufe glatt; der Felsberg bleibt unersteigbar."
+ },
+ {
+  "tag": 13,
+  "text": "Tag 13: Vom Norden an Palme (9,18) rütteln – Nuss fällt nach Süden hinter die Palme nach (9,19), erreichbar über den Weg um die Palme herum. Am Fuß von Stein #3 (10,16) aufschlagen und essen stillt Durst und Hunger. Der Felsberg ist auch am Nordosthang (11,14) an der ersten Stufe glatt."
+ },
+ {
+  "tag": 13,
+  "text": "Tag 13: Vom Norden an Palme (9,18) gerüttelt fällt die Nuss nach Süden hinter die Palme nach (9,19), erreichbar über den Weg westlich um die Palme herum. Am Fuß von Stein #3 (10,16) aufschlagen und essen stillt Durst und Hunger ohne Schale."
+ },
+ {
+  "tag": 14,
+  "text": "Vom Norden an Palme (9,18) rütteln lässt die Nuss nach Süden fallen."
+ },
+ {
+  "tag": 14,
+  "text": "Am Fuß von Stein #3 (10,16) lässt sich eine Nuss aufschlagen; Saft und Fruchtfleisch stillen Durst und Hunger."
+ },
+ {
+  "tag": 14,
+  "text": "Aufgeplatzte Kokosnuss an Stein #3 essen und trinken stillt Durst und Hunger ohne Schale."
+ },
+ {
+  "tag": 14,
+  "text": "Von Westen an Palme (12,16) rütteln lässt die Nuss nach Osten fallen."
+ },
+ {
+  "tag": 14,
+  "text": "An Stein #3 (10,16) aufschlagen funktioniert zuverlässig."
+ },
+ {
+  "tag": 14,
+  "text": "Abends am Fuß von Stein #3 (10,16) essen und trinken gibt Kraft für die Nacht."
+ },
+ {
+  "tag": 14,
+  "text": "Lager am Fuß von Stein #3 (10,16): Gras sammeln macht es bequemer."
+ },
+ {
+  "tag": 14,
+  "text": "Tag 14: Nüsse #22 und #23 geholt; an Palme (12,16) von Westen rütteln lässt die Nuss nach Osten fallen. An Stein #3 aufschlagen und essen stillt Durst und Hunger. Morgen: Felsberg im Nordosten und Osten weiter nach einem Zugang absuchen."
+ },
+ {
+  "tag": 14,
+  "text": "Tag 14: Nuss #22 an Palme (9,18) von Norden, Nuss #23 an Palme (12,16) von Westen gerüttelt; beide an Stein #3 aufgeschlagen und gegessen. Aufgeplatzte Nüsse stillen Durst und Hunger ohne Schale. Felsberg weiterhin an allen geprüften Flanken glatt; morgen den Nordosten und Osten absuchen."
+ },
+ {
+  "tag": 14,
+  "text": "Von Norden an Palme (9,18) und von Westen an Palme (12,16) rütteln lässt die Nuss ins Gras fallen; an Stein #3 (10,16) aufschlagen und essen stillt Durst und Hunger ohne Schale."
+ },
+ {
+  "tag": 15,
+  "text": "Tag 15: Nuss #24 an Palme (9,18) von Norden gerüttelt, an Stein #3 aufgeschlagen und gegessen. Felsberg bleibt ohne Werkzeug unersteigbar – ich suche nun die Küsten nach einem glänzenden Ding ab."
+ },
+ {
+  "tag": 15,
+  "text": "Tag 15: Nuss #25 an Palme (12,16) von Norden gerüttelt, liegt bei (12,17); aufgehoben und für morgen behalten. Felsberg an Nordost- und Ostflanke erneut glatt und unersteigbar – ohne Werkzeug oder verborgenen Pfad kein Aufstieg. Lager wie immer bei (10,16)."
+ },
+ {
+  "tag": 15,
+  "text": "Tag 15 beendet: Nuss #25 liegt als Vorrat in meinen Händen, Lager bei (10,16) am Fuß von Stein #3. Morgen: Nuss #25 aufschlagen und essen, danach weiter nach einem Werkzeug oder verborgenen Pfad zum Felsberg suchen – vor allem im noch ungeprüften Nordwesten und an den Küsten."
+ },
+ {
+  "tag": 15,
+  "text": "Nuss #25 an Palme (12,16) von Norden gerüttelt, liegt bei (12,17); aufgehoben und als Vorrat behalten. Nüsse an Stein #3 (10,16) aufschlagen und essen stillt Durst und Hunger ohne Schale."
+ },
+ {
+  "tag": 16,
+  "text": "Nicht »schütteln« sagen – nur »an der Palme rütteln« lässt Nüsse fallen."
+ },
+ {
+  "tag": 16,
+  "text": "Stein #1 (6,14) und Stein #2 (5,9) taugen ebenso als Amboss wie Stein #3."
+ },
+ {
+  "tag": 16,
+  "text": "Lager am Fuß von Stein #2 (5,9) ist geschützt; von hier aus liegt der Nordwesten nahe."
+ },
+ {
+  "tag": 16,
+  "text": "Ich habe heute zwei Nüsse gegessen und weiß nun: »schütteln« schüttelt mich, »an der Palme rütteln« lässt die Nuss fallen."
+ },
+ {
+  "tag": 16,
+  "text": "Morgen den Nordwesten und die Nordküste nach einem Werkzeug absuchen; das Lager bei Stein #2 (5,9) ist geschützt."
+ },
+ {
+  "tag": 16,
+  "text": "Heute gelernt: Stein #1 (6,14) und Stein #2 (5,9) sind ebenfalls gute Ambosse. Der Felsberg bleibt an allen Flanken glatt – ohne Werkzeug kein Aufstieg."
+ },
+ {
+  "tag": 16,
+  "text": "Tag 16: »An der Palme rütteln« lässt Nüsse fallen – »schütteln« schüttelt mich selbst. Aufschlagen geht auch an Stein #1 (6,14) und Stein #2 (5,9), nicht nur an Stein #3. Der Felsberg ist überall glatt und unersteigbar; morgen Nordwesten und Nordküste nach einem Werkzeug absuchen."
+ },
+ {
+  "tag": 17,
+  "text": "Palme bei (8,12) gesichtet; Nordwestküste noch ungeprüft."
+ },
+ {
+  "tag": 17,
+  "text": "Palme (3,5) ist nutzlos: Von Osten oder Süden gerüttelt fällt die Nuss ins Wasser."
+ },
+ {
+  "tag": 17,
+  "text": "Palme (3,5) ist nutzlos – zu nah am Wasser. Palme (12,16): von Norden rütteln, Nuss fällt nach (11,16)."
+ },
+ {
+  "tag": 17,
+  "text": "Lager am Fuß von Stein #3 (10,16) ist geschützt; Nüsse an Stein #3 aufschlagen und essen stillt Hunger und Durst ohne Schale."
+ },
+ {
+  "tag": 17,
+  "text": "Palme (3,5) ist nutzlos: zu nah am Wasser, die Nuss fällt ins Meer. Palme (12,16): von Norden (bei (12,15)) gerüttelt fällt die Nuss nach Westen auf (11,16) – erreichbar. Nüsse an Stein #3 aufschlagen und essen stillt Hunger und Durst ohne Schale; Lager bei (10,16)."
+ },
+ {
+  "tag": 18,
+  "text": "Gras sammeln ist keine ausführbare Handlung; zum Ausruhen einfach am geschützten Stein verweilen. Nordwesten und Küste ohne glänzendes Ding gefunden."
+ },
+ {
+  "tag": 18,
+  "text": "Nordwesten und Westküste ohne glänzendes Ding; morgen den Felsberg am Nordosthang bei (10,12) bis (11,11) prüfen, wo die Stufen 2→3 ansteigen."
+ },
+ {
+  "tag": 18,
+  "text": "Nuss #28 bei Palme (9,18) von Norden gerüttelt – fällt nach (10,18), erreichbar; an Stein #3 aufschlagen und essen stillt Durst und Hunger ohne Schale. Nordwesten und Westküste ohne glänzendes Ding – die Werkzeugsuche dort ist wohl vergeblich."
+ },
+ {
+  "tag": 19,
+  "text": "Beim Rütteln keine Zusätze wie »von Norden« sagen – nur »an der Palme rütteln«."
+ },
+ {
+  "tag": 19,
+  "text": "Nuss #29 und #30 heute geholt und gegessen; der Felsberg bleibt auch an der Nordost-Stufe bei (11,14) glatt. Morgen wieder Nüsse holen und weiter nach einem Zugang suchen."
+ },
+ {
+  "tag": 19,
+  "text": "Der besteigbare Zugang zum Felsberg ist noch nicht gefunden; morgen früh zuerst Nüsse holen, dann weiter suchen."
+ },
+ {
+  "tag": 19,
+  "text": "Tag 19: Nüsse #29 und #30 geholt und gegessen. Auch die Nordost-Stufe bei (11,14) ist glatt und unersteigbar – der Felsberg braucht weiterhin ein Werkzeug oder einen verborgenen Pfad. Morgen früh zuerst Nüsse holen, dann die letzten ungeprüften Stellen suchen."
+ },
+ {
+  "tag": 19,
+  "text": "Nur »an der Palme rütteln« ohne Zusätze wie »von Norden« lässt Nüsse fallen; von dort fällt die Nuss nach (10,18) bzw. (12,17) – beide erreichbar. Nüsse an Stein #3 (10,16) aufschlagen und essen stillt Hunger und Durst ohne Schale; die Schale bleibt untrennbar."
+ },
+ {
+  "tag": 20,
+  "text": "Neue Idee: Erst auf Stein #3 (Höhe 1) steigen und von dort die Felsstufe versuchen."
+ },
+ {
+  "tag": 20,
+  "text": "Stein #3 ist nicht bestreifbar – Steigen, Klettern und Springen scheitern an der glatten Kante."
+ },
+ {
+  "tag": 20,
+  "text": "Springen überwindet eine glatte Stufe von 1 Höhe – beim Felsberg habe ich das nie versucht!"
+ },
+ {
+  "tag": 20,
+  "text": "Springen überwindet glatte Felsstufen von 1 Höhe – so ist der Felsberg doch besteigbar!"
+ },
+ {
+  "tag": 20,
+  "text": "Auf der Felsspitze bei (13,8), Höhe 7, liegt ein glänzendes Ding (B) – das könnte das lang gesuchte Werkzeug sein!"
+ },
+ {
+  "tag": 20,
+  "text": "Das glänzende Ding ist eine alte Bronzeglocke auf einem Treibholz-Gestell, zwei Stufen über (13,9)."
+ },
+ {
+  "tag": 20,
+  "text": "Der Gipfel ist 2 Stufen hoch – zu hoch für einen Sprung. Vielleicht hilft das Treibholz-Gestell als Kletterhilfe."
+ },
+ {
+  "tag": 20,
+  "text": "Durchbruch: Springen überwindet glatte Stufen – so bin ich fast bis zum Gipfel gekommen. Der Gipfel (13,8) mit der Bronzeglocke ist 2 Stufen hoch; ich brauche ein Hilfsmittel wie das Treibholz-Gestell, um hinaufzukommen."
+ },
+ {
+  "tag": 20,
+  "text": "Springen überwindet glatte Felsstufen von 1 Höhe – so bin ich den Felsberg bis fast zum Gipfel gestiegen."
+ },
+ {
+  "tag": 21,
+  "text": "Aufgeplatzte Nüsse an Stein #3 stillen Hunger und Durst ohne Schale."
+ },
+ {
+  "tag": 21,
+  "text": "Springen schafft nur 1 Stufe; für den 2 Stufen hohen Gipfel brauche ich eine Kletterhilfe – das Treibholz-Gestell mit der Glocke ist noch nicht nutzbar."
+ },
+ {
+  "tag": 21,
+  "text": "Springen bringt mich Stufe um Stufe bis Höhe 5; der Gipfel ist 2 Stufen hoch und bleibt ohne echte Kletterhilfe unerreichbar. Am Gipfel bei (13,8) hängt die Bronzeglocke an einem Treibholz-Gestell – ich muss prüfen, ob ich es bewegen oder besteigen kann."
+ },
+ {
+  "tag": 21,
+  "text": "Springen überwindet glatte Felsstufen von genau 1 Höhe – so kam ich Stufe um Stufe bis auf Höhe 5 bei (14,9)."
+ },
+ {
+  "tag": 22,
+  "text": "Tag 22: Ziel ist der Gipfel (13,8) mit der Bronzeglocke; für die letzten zwei Stufen brauche ich eine Kletterhilfe."
+ },
+ {
+  "tag": 22,
+  "text": "Bei (13,16) liegt eine Kokosnuss #33 frei auf dem Boden – einfacher als Rütteln."
+ },
+ {
+  "tag": 22,
+  "text": "Satt und gestärkt; jetzt zum Felsberg, um die Kletterhilfe für den Gipfel zu prüfen."
+ },
+ {
+  "tag": 22,
+  "text": "Climb plan: zur Staffel im Nordosten, dort Stufe um Stufe bis Höhe 5, dann Kletterhilfe für Gipfel."
+ },
+ {
+  "tag": 22,
+  "text": "Springen schafft nur 1 Stufe; der Gipfel ist 2 Stufen hoch – das Treibholz-Gestell muss als Kletterhilfe dienen."
+ },
+ {
+  "tag": 22,
+  "text": "Der Gipfel ist 2 Stufen hoch – Springen schafft nur 1 Stufe, Klettern und Greifen scheitern. Morgen brauche ich ein echtes Hilfsmittel."
+ },
+ {
+  "tag": 22,
+  "text": "Tag 22: Gipfel (13,8) erreichte ich bis Höhe 5; letzte 2 Stufen sind zu hoch zum Springen, Klettern scheitert. Morgen brauche ich ein Hilfsmittel für den Gipfel."
+ },
+ {
+  "tag": 22,
+  "text": "Springen überwindet nur genau 1 Stufe – so kam ich vom Nordosthang (11,14) Stufe um Stufe bis auf Höhe 5 bei (12,8) und (12,9). Der Gipfel (13,8) ist 2 Stufen höher; Springen, Greifen und Klettern am glatten Fels scheitern, das Treibholz-Gestell mit der Bronzeglocke bleibt unerreichbar."
+ },
+ {
+  "tag": 23,
+  "text": "Tag 23: Mein Ziel ist der Gipfel (13,8) mit der Bronzeglocke – ich brauche eine Nuss zum Werfen und eine Kletterhilfe für die letzten zwei Stufen."
+ },
+ {
+  "tag": 23,
+  "text": "Die Nuss trifft das Treibholz-Gestell; es lockert sich und rutscht bis auf meine Stufe (12,9)."
+ },
+ {
+  "tag": 23,
+  "text": "Die Kokosnuss verfehlte das Treibholz-Gestell und landete aufgeplatzt bei (15,9)."
+ },
+ {
+  "tag": 23,
+  "text": "Das Treibholz-Gestell ist nicht besteigbar – der Gipfel mit der Bronzeglocke bleibt unerreichbar; ich brauche ein echtes Werkzeug."
+ },
+ {
+  "tag": 23,
+  "text": "Tag 23: Bronzeglocke blieb unerreichbar – das Treibholz-Gestell ist nicht besteigbar. Lager im Schutz von Stein #3."
+ },
+ {
+  "tag": 23,
+  "text": "Tag 23: Ziel Gipfel/Bronzeglocke nicht erreicht; das Treibholz-Gestell ist nicht besteigbar. Ich brauche ein echtes Werkzeug."
+ },
+ {
+  "tag": 23,
+  "text": "Der Gipfel (13,8) mit der Bronzeglocke ist über den Nordosthang ersteigbar bis Höhe 5, aber die letzten 2 Stufen sind zu hoch – Springen schafft nur 1 Stufe, Klettern am glatten Fels und das Treibholz-Gestell scheitern."
+ },
+ {
+  "tag": 24,
+  "text": "Tag 24: Zuerst eine Nuss an Palme (9,18) holen, dann den Felsberg und die Bronzeglocke prüfen."
+ },
+ {
+  "tag": 24,
+  "text": "Tag 24: Nuss #35 an Stein #3 aufgeplatzt und gegessen – das stillt Durst und Hunger ohne Schale."
+ },
+ {
+  "tag": 24,
+  "text": "Neuer Plan: Von der Stufe (13,9) aus mit der Nuss #33 nach der Bronzeglocke werfen und sie herunterholen."
+ },
+ {
+  "tag": 24,
+  "text": "Beim Werfen die Richtung nennen: Die Glocke hängt nördlich von (13,9). Morgen gezielt nach Norden werfen oder neuen Plan fassen."
+ },
+ {
+  "tag": 24,
+  "text": "Tag 24: Nuss #35 gegessen; Bronzeglocke am Gipfel blieb unerreichbar, der Wurf ging in die falsche Richtung. Morgen: gezielt nach Norden zur Glocke werfen oder anderen Plan."
+ },
+ {
+  "tag": 24,
+  "text": "Der Felsberg ist über den Nordosthang springend bis Höhe 5 ersteigbar; der Gipfel (13,8) mit der Bronzeglocke ist 2 Stufen zu hoch für einen Sprung. Beim Werfen nach der Glocke die Richtung nennen – mein Wurf von (13,9) ging nach Westen statt nach Norden und war verloren."
+ },
+ {
+  "tag": 25,
+  "text": "Beim Werfen nach der Bronzeglocke gezielt »nach Norden« sagen – von (13,9) hängt sie genau nördlich, 2 Stufen höher."
+ },
+ {
+  "tag": 25,
+  "text": "Die Bronzeglocke ist von (13,9) aus nicht zu treffen – eine Felswand versperrt den Wurf nach Norden. Der Gipfel ist von allen Seiten 2 Stufen hoch."
+ },
+ {
+  "tag": 25,
+  "text": "Der Gipfel ist rundum genau 2 Stufen hoch; Springen schafft 1, Würfe prallen an der Felswand ab. Die Glocke bleibt so unerreichbar."
+ },
+ {
+  "tag": 25,
+  "text": "Der Gipfel ist von allen Seiten genau 2 Stufen hoch: Springen schafft 1, Würfe prallen an der Felswand ab, das Gestell ist unbesteigbar. Die Bronzeglocke bleibt ohne echtes Werkzeug unerreichbar."
+ },
+ {
+  "tag": 25,
+  "text": "Der Felsberg lässt sich über den Nordosthang springend ersteigen – Stufe für Stufe bis (13,9) auf Höhe 5; jede Stufe ist genau 1 hoch."
+ },
+ {
+  "tag": 26,
+  "text": "Heute zuerst Nüsse holen, dann weiter nach einem Werkzeug für die Bronzeglocke suchen."
+ },
+ {
+  "tag": 26,
+  "text": "Neue Idee: Das Treibholz-Gestell mit der Glocke rutschte bei (12,9) auf meine Stufe – vielleicht kann ich die Glocke dort direkt greifen."
+ },
+ {
+  "tag": 26,
+  "text": "Auch von Nordwesten (12,8) ist der Gipfel genau 2 Stufen hoch – bestätigt. Die Glocke bleibt ohne echtes Werkzeug unerreichbar."
+ },
+ {
+  "tag": 26,
+  "text": "Tag 26: Glocke vom Nordwesten (12,8) geprüft – Gipfel auch dort 2 Stufen hoch, unerreichbar. Nuss #37 gegessen, Lager bei Stein #3 (10,15) erreicht."
+ },
+ {
+  "tag": 26,
+  "text": "Die Bronzeglocke auf dem Gipfel (13,8) ist auch von Nordwesten (12,8) aus 2 Stufen hoch – von jeder Seite unerreichbar; ohne echtes Werkzeug bleibt sie verloren. Der Aufstieg über den Nordosthang gelingt springend, Stufe um Stufe bis Höhe 5."
+ },
+ {
+  "tag": 27,
+  "text": "Kokosnuss #18 an Stein #1 (6,14) aufgeschlagen und gegessen – stillt Durst und Hunger ohne Schale."
+ },
+ {
+  "tag": 27,
+  "text": "Direkter Wurf nach Norden prallt an der Felswand ab – die Glocke ist 2 Stufen über mir hinter einer Wand."
+ },
+ {
+  "tag": 27,
+  "text": "Der Gipfel ist von allen Seiten 2 Stufen hoch – Springen und Werfen scheitern. Vielleicht ist die Glocke nicht das eigentliche Ziel."
+ },
+ {
+  "tag": 27,
+  "text": "Tag 27: Kokosnüsse #14 und #18 gegessen. Der Gipfel (13,8) bleibt von allen Seiten 2 Stufen hoch – Springen schafft 1, Würfe prallen an der Wand ab. Das Lager bei Stein #3 (10,15) ist der beste Schlafplatz."
+ },
+ {
+  "tag": 27,
+  "text": "Der Gipfel mit der Bronzeglocke bleibt unerreichbar; Steine als Amboss und die Palmen für Nüsse sind zuverlässig, das Lager bei Stein #3 (10,15) ist gut."
+ },
+ {
+  "tag": 27,
+  "text": "Der Gipfel (13,8) mit der Bronzeglocke ist von allen Seiten genau 2 Stufen hoch – Springen schafft nur 1, und Würfe prallen an der Felswand ab; die Glocke bleibt ohne echtes Werkzeug unerreichbar."
+ },
+ {
+  "tag": 28,
+  "text": "Neuer Plan: Die ?-Gebiete im Norden nach einem verborgenen Pfad absuchen."
+ },
+ {
+  "tag": 28,
+  "text": "Die Stufe (8,12) ist nur Höhe 1 – mit Springen ist die dort liegende Nuss vielleicht doch erreichbar."
+ },
+ {
+  "tag": 28,
+  "text": "Die Nüsse #5 und #9 liegen offen auf Stufe (8,12), Höhe 1 – mit Springen direkt greifbar."
+ },
+ {
+  "tag": 28,
+  "text": "Die Nüsse #5 und #9 auf Stufe (8,12) sind zu Fuß erreichbar – die alte Notiz über die 'unerreichbare' Stufe ist widerlegt."
+ },
+ {
+  "tag": 28,
+  "text": "Kokosnuss #9 an Stein #3 aufgeschlagen und gegessen – stillt Hunger und Durst. Nuss #5 liegt noch als Vorrat auf (8,12)."
+ },
+ {
+  "tag": 28,
+  "text": "Kokosnuss #9 an Stein #3 aufgeschlagen und gegessen – Hunger und Durst gestillt."
+ },
+ {
+  "tag": 28,
+  "text": "Vielleicht führt eine Höhe-6-Stufe neben dem Gipfel doch hinauf – West- und Nordflanke gründlich absuchen."
+ },
+ {
+  "tag": 28,
+  "text": "Kokosnuss #5 von Stufe (8,12) aufgehoben – Vorrat für später. Die 'unerreichbare' Stufe ist mit Springen leicht zugänglich."
+ },
+ {
+  "tag": 28,
+  "text": "Neuer Ansatz: Nordseite des Gipfels (13,7) auf ein Höhe-6-Band prüfen – von dort wäre die Glocke nur einen Sprung entfernt."
+ },
+ {
+  "tag": 28,
+  "text": "Kokosnuss #5 an Stein #3 aufgeschlagen – an jeder Seite des Steins funktioniert das Aufschlagen."
+ },
+ {
+  "tag": 28,
+  "text": "Lager am Fuß von Stein #3 (10,14) – geschützt und nahe am Amboss. Zwei Kokosnüsse heute gegessen; die Stufe (8,12) ist mit Springen leicht erreichbar."
+ },
+ {
+  "tag": 28,
+  "text": "Korrektur alter Notizen: Die Stufe (8,12) ist mit Springen leicht erreichbar – dort lagen Kokosnuss #5 und #9. Die alte Notiz 'unerreichbar' war falsch. Aufschlagen an Stein #3 klappt nur, wenn ich neben dem Stein stehe, nicht von oben auf Gras."
+ },
+ {
+  "tag": 28,
+  "text": "Morgen: Vielleicht kann ich eine Stufe bauen – einen Stein unter dem Gipfel aufschichten, um die letzten zwei Stufen in zwei Sprünge zu teilen."
+ },
+ {
+  "tag": 28,
+  "text": "Der Gipfel (13,8) ist von allen Seiten 2 Stufen hoch; morgen versuche ich, mit einem Stein eine Zwischenstufe zu bauen."
+ },
+ {
+  "tag": 28,
+  "text": "Die Stufe (8,12) ist mit Springen leicht erreichbar – dort lagen Kokosnuss #5 und #9 (alte Notiz 'unerreichbar' war falsch). Nüsse öffnen sich nur, wenn ich neben Stein #3 stehe und sie gegen die Steinflanke schlage, nicht von oben aufs Gras."
+ },
+ {
+  "tag": 29,
+  "text": "Tag 29: Start bei (4,15) an der Westküste ohne Werkzeug; ich gehe nach Osten zu den Palmen, um Nüsse zu holen."
+ },
+ {
+  "tag": 29,
+  "text": "Von Süden an Palme (7,12) gerüttelt fällt die Nuss nach Norden auf (7,11) – erreichbar westlich um die Palme herum."
+ },
+ {
+  "tag": 29,
+  "text": "Neben Stein #2 (5,9) von Süden aufschlagen funktioniert."
+ },
+ {
+  "tag": 29,
+  "text": "Aufgeplatzte Nuss essen stillt Hunger und Durst ohne Schale."
+ },
+ {
+  "tag": 29,
+  "text": "Tag 29: Nuss #38 an Stein #2 gegessen. Plan: kleinen Stein (Kiesel) finden und als Zwischenstufe unter den Gipfel (13,8) legen."
+ },
+ {
+  "tag": 29,
+  "text": "Rund um (7,7)–(7,8) am Westfuß des Felsbergs kein kleiner Stein zu finden."
+ },
+ {
+  "tag": 29,
+  "text": "Tag 29: Der Gipfel (13,8) ist ringsum von Höhe-5-Fels umgeben, 2 Stufen über allem – kein Höhe-6-Band. Ich lasse die Glocke ruhen und will das unbekannte Nordgebiet erkunden."
+ },
+ {
+  "tag": 29,
+  "text": "Palme (8,2) direkt an der Nordküste: von Süden gerüttelt fällt die Nuss ins Wasser – nur von Ost oder West rütteln."
+ },
+ {
+  "tag": 29,
+  "text": "Palme (8,2): von Westen gerüttelt fällt die Nuss nach Osten auf die Felsstufe (8,3), Höhe 1 – von Süden erreichbar."
+ },
+ {
+  "tag": 29,
+  "text": "Auch auf der Felsstufe (8,3) lässt sich eine Nuss aufschlagen."
+ },
+ {
+  "tag": 29,
+  "text": "Lager am Nordrand bei (7,3) am Fuß der Felsstufe – nah an Palme (8,2)."
+ },
+ {
+  "tag": 29,
+  "text": "Tag 29: Nuss #38 und #39 gegessen. Palme (8,2) an der Nordküste: von Westen rütteln, Nuss fällt nach (8,3) auf die Felsstufe – von Süden mit einem Sprung erreichbar. Das Nordgebiet hinter dem Felsberg ist offenes Küstenland, teils noch unerkundet."
+ },
+ {
+  "tag": 29,
+  "text": "Tag 29: Zwei Nüsse gegessen (#38, #39); die Palme (8,2) an der Nordküste gibt Nüsse, wenn man von Westen rüttelt – sie fallen auf die Felsstufe (8,3), von Süden mit einem Sprung erreichbar."
+ },
+ {
+  "tag": 30,
+  "text": "Kokosnuss #40 an Stein #2 aufgeschlagen und gegessen; aufgeplatzte Nüsse stillen Durst und Hunger ohne Schale."
+ },
+ {
+  "tag": 30,
+  "text": "Tag 30: Zwei Nüsse gegessen (#40 an Stein #2, Vorrat #41). Palme (8,2) gibt Nüsse nur von Westen; sie fallen nach Osten auf (9,2)."
+ },
+ {
+  "tag": 30,
+  "text": "Tag 30 beendet: Kokosnuss #41 als Vorrat. Palme (8,2): von Westen rütteln, Nuss fällt nach (9,2). Schlafplatz am Nordrand bei (11,2)."
+ },
+ {
+  "tag": 30,
+  "text": "Tag 30: Kokosnuss #41 an Palme (8,2) von Westen gerüttelt – sie fällt nach Osten auf (9,2); als Vorrat behalten. Schlafplatz am Nordrand bei (11,2), Wasser knapp nördlich; Ostteil des Nordgebiets ist offenes, flaches Küstenland."
+ }
+]

@@ -1,0 +1,914 @@
+[
+ {
+  "tag": 1,
+  "text": "Stein #1 ist zu hoch, um ihn ohne Weiteres zu besteigen. Ich muss einen anderen Weg finden."
+ },
+ {
+  "tag": 1,
+  "text": "Die Palme bei (7, 12) trägt Nüsse in ihrer Krone. Ich habe sie gefunden, aber noch nicht erreicht."
+ },
+ {
+  "tag": 1,
+  "text": "Kokosnuss #4 habe ich. Im Nordosten ragt ein gestufter Felsberg auf, dessen Spitze ich erkunden möchte."
+ },
+ {
+  "tag": 1,
+  "text": "Eine Stufe von etwa Kniehöhe kann ich nicht einfach überwinden. Ich brauche einen Weg um solche Stellen herum."
+ },
+ {
+  "tag": 1,
+  "text": "Im Norden der Insel liegt überall Wasser. Der Felsberg verläuft an meiner Ostseite entlang nach Süden."
+ },
+ {
+  "tag": 1,
+  "text": "Kokosnuss #5 liegt hinter der Palme bei (9, 2). Der Weg dorthin ist durch eine Stufe und Wasser erschwert."
+ },
+ {
+  "tag": 1,
+  "text": "Ich kann nur eine Sache in den Händen halten. Vor dem Aufheben muss ich etwas ablegen."
+ },
+ {
+  "tag": 1,
+  "text": "Beim Ablegen muss ich auf den Untergrund achten. Gegenstände, die ich loslasse, können verloren gehen."
+ },
+ {
+  "tag": 1,
+  "text": "Im Norden und Westen liegt Wasser, im Osten ein Felsberg mit Stufen, die ich nicht überwinde. Palmen tragen Kokosnüsse, die ich durch Rütteln herunterholen kann."
+ },
+ {
+  "tag": 1,
+  "text": "Tag 1 ist vorbei. Ich habe Kokosnuss #6 bei mir. Wasser liegt im Norden und Westen, der Felsberg im Osten."
+ },
+ {
+  "tag": 1,
+  "text": "Im Norden und Westen liegt Wasser, im Osten ein Felsberg mit Stufen, die ich nicht überwinde. Palmen tragen Kokosnüsse, die ich durch Rütteln herunterhole, aber ich kann nur eine Sache auf einmal tragen. Ich habe Kokosnuss #6 bei mir und stehe auf dem Gras bei (4, 7)."
+ },
+ {
+  "tag": 2,
+  "text": "Tag 2: Ich stehe bei (4, 15) auf Sand. Der Stein #1 bei (6, 14) ist zu hoch, daher suche ich im Norden nach der Palme mit den Nüssen."
+ },
+ {
+  "tag": 2,
+  "text": "Eine Kokosnuss kann ich aufheben, wenn ich direkt darauf stehe und die Hände frei sind."
+ },
+ {
+  "tag": 2,
+  "text": "Tag 2: Ich habe Kokosnuss #7 bei mir. Im Norden ist hier Gras statt Wasser, die Insel sieht also anders aus als in meinen alten Notizen."
+ },
+ {
+  "tag": 2,
+  "text": "Ich kann nur eine Kokosnuss tragen. Vor dem Aufheben muss ich die andere ablegen, und zwar auf sicherem Untergrund."
+ },
+ {
+  "tag": 2,
+  "text": "Tag 2, Mittag: Ich habe Kokosnuss #6 bei mir. Kokosnuss #7 liegt bei (6, 8). Im Nordwesten steht eine Palme bei (3, 5)."
+ },
+ {
+  "tag": 2,
+  "text": "Beim Ablegen achte ich auf festen Untergrund. Wasser im Westen ist gefährlich, darum lege ich die Nuss nach Osten vom Wasser weg."
+ },
+ {
+  "tag": 2,
+  "text": "Tag 2: Kokosnuss #6 habe ich im Wasser verloren. Beim Ablegen muss ich mindestens ein Feld vom Wasser entfernt sein."
+ },
+ {
+  "tag": 2,
+  "text": "Tag 2: Ich trage Kokosnuss #8. Kokosnuss #7 liegt bei (6, 8). Die Palme bei (3, 5) trägt noch Nüsse."
+ },
+ {
+  "tag": 2,
+  "text": "Tag 2, Abend: Ich habe die Palme bei (8, 2) geschüttelt. Kokosnuss #9 liegt jetzt bei (9, 2), Kokosnuss #8 bei (7, 4)."
+ },
+ {
+  "tag": 2,
+  "text": "Tag 2: Ich trage Kokosnuss #8. Kokosnüsse #5 und #9 liegen bei (9, 2), neben der Palme bei (8, 2). Kokosnuss #7 liegt bei (6, 8). Kokosnuss #6 ist im Wasser versunken. Ich lege Nüsse nur auf Sand, der mindestens ein Feld vom Wasser entfernt ist."
+ },
+ {
+  "tag": 2,
+  "text": "Tag 2: Ich trage Kokosnuss #8. Kokosnüsse #5 und #9 liegen bei (9, 2) neben der Palme bei (8, 2), Kokosnuss #7 bei (6, 8). Kokosnuss #6 ist im Wasser verloren gegangen, deshalb lege ich Nüsse nur auf Sand, der mindestens ein Feld vom Wasser entfernt ist."
+ },
+ {
+  "tag": 3,
+  "text": "Tag 3: Auf der Karte ist eine Palme bei (7, 12) zu sehen. Ich gehe dorthin, um Nüsse zu holen."
+ },
+ {
+  "tag": 3,
+  "text": "Tag 3: Kokosnuss #10 liegt bei (8, 12), hinter der Palme auf einer Erhöhung. Der Weg dorthin führt nicht direkt über die Palme."
+ },
+ {
+  "tag": 3,
+  "text": "Tag 3: Kokosnuss #7 aufgehoben. Eine weitere Nuss liegt vermutlich bei (6, 4)."
+ },
+ {
+  "tag": 3,
+  "text": "Tag 3: Ich lege Nüsse nur auf festen Boden weit weg vom Wasser. Kokosnuss #7 liegt jetzt bei (7, 5)."
+ },
+ {
+  "tag": 3,
+  "text": "Tag 3: Kokosnuss #7 liegt versehentlich bei (8, 5) auf dem Fels, eine Stufe höher. Beim Ablegen auf die Richtung achten."
+ },
+ {
+  "tag": 3,
+  "text": "Tag 3: Nüsse nur ablegen, wenn kein Wasser auch nur diagonal angrenzt."
+ },
+ {
+  "tag": 3,
+  "text": "Tag 3: Kokosnuss #8 liegt bei (7, 5), Kokosnuss #7 bei (8, 5) auf dem Fels."
+ },
+ {
+  "tag": 3,
+  "text": "Tag 3: Stufen von Kniehöhe kann ich nicht betreten. Kokosnüsse auf Erhöhungen (Höhe 1) sind damit nicht erreichbar."
+ },
+ {
+  "tag": 3,
+  "text": "Tag 3: Ich trage Kokosnuss #8. Nicht erreichbar sind #5 und #9 bei (9, 2), #11 bei (8, 3) und #7 bei (8, 5), weil dort Stufen sind. #6 liegt im Wasser."
+ },
+ {
+  "tag": 3,
+  "text": "Tag 3: Die Palme bei (3, 5) hat Kokosnuss #12 abgeworfen, sie liegt bei (3, 6)."
+ },
+ {
+  "tag": 3,
+  "text": "Tag 3, Abend: Wasser grenzt westlich an (3, 6). Dort nichts ablegen."
+ },
+ {
+  "tag": 3,
+  "text": "Tag 3 Ende: Ich trage Kokosnuss #12. Kokosnuss #8 liegt bei (4, 7), #7 auf dem Fels bei (8, 5), #11 bei (8, 3), #5 und #9 bei (9, 2), #6 im Wasser."
+ },
+ {
+  "tag": 3,
+  "text": "Tag 3: Ich trage Kokosnuss #12, Kokosnuss #8 liegt bei (4, 7), #7 auf dem Fels bei (8, 5), #11 bei (8, 3), #5 und #9 bei (9, 2) und #6 im Wasser."
+ },
+ {
+  "tag": 4,
+  "text": "Tag 4: Ich stehe bei (4, 15) auf Sand, Hände leer. Ich gehe nach Norden zur Palme bei (7, 12) und zu Nuss #10 bei (8, 12)."
+ },
+ {
+  "tag": 4,
+  "text": "Tag 4: Ich trage Kokosnuss #13. Die Palme bei (7, 12) habe ich geschüttelt. Kokosnuss #10 liegt bei (8, 12) auf einer Erhöhung von Höhe 1."
+ },
+ {
+  "tag": 4,
+  "text": "Tag 4: Beim Ablegen rutschte Kokosnuss #13 auf den Fels bei (8, 13). Ich muss genau auf die Richtung achten, bevor ich ablege."
+ },
+ {
+  "tag": 4,
+  "text": "Tag 4: Ich trage Kokosnuss #8. Kokosnuss #12 liegt bei (4, 6) auf Sand, Wasser liegt weiter westlich bei (2, 6) und (3, 4)."
+ },
+ {
+  "tag": 4,
+  "text": "Tag 4: Kokosnuss #8 liegt sicher bei (6, 6), auf Gras ohne Wasser in der Nähe."
+ },
+ {
+  "tag": 4,
+  "text": "Tag 4: Kokosnuss #12 liegt sicher bei (4, 9), Kokosnuss #8 bei (6, 6)."
+ },
+ {
+  "tag": 4,
+  "text": "Tag 4, Abend: Ich trage Kokosnuss #8. Kokosnuss #12 liegt bei (4, 9), #13 auf dem Fels bei (8, 13), #10 auf einer Erhöhung bei (8, 12), #7 auf dem Fels bei (8, 5), #11 bei (8, 3), #5 und #9 bei (9, 2). Wasser liegt im Westen und Norden."
+ },
+ {
+  "tag": 4,
+  "text": "Tag 4 Ende: Kokosnuss #8 liegt bei (3, 8) auf Sand, #12 bei (4, 9) auf Gras. Die Nüsse #13 und #10 liegen bei (8, 13) und (8, 12) auf Erhöhungen, #7 bei (8, 5) auf dem Fels."
+ },
+ {
+  "tag": 4,
+  "text": "Tag 4 Ende: Ich stehe bei (4, 9) auf Kokosnuss #12 und habe die Hände frei, Kokosnuss #8 liegt bei (3, 8) auf Sand. Nüsse lande ich in der Blickrichtung, also vorher genau prüfen, weil sie auf Stufen oder Erhöhungen rollen können."
+ },
+ {
+  "tag": 5,
+  "text": "Tag 5: Ich trage nichts. Nüsse: #12 bei (4, 9) auf Gras, #8 bei (3, 8) auf Sand, #10 und #13 auf Erhöhungen bei (8, 12) und (8, 13), #7 auf dem Fels bei (8, 5), #11 bei (8, 3), #5 und #9 bei (9, 2), #6 im Wasser. Nur eine Nuss tragen, vorher ablegen."
+ },
+ {
+  "tag": 5,
+  "text": "Tag 5, Mittag: Kokosnuss #12 liegt bei (4, 7), #8 bei (3, 10). Wasser liegt westlich von (3, 6) und bei (2, 6), dort nichts ablegen."
+ },
+ {
+  "tag": 5,
+  "text": "Tag 5, Nachmittag: Ich trage Kokosnuss #14. Kokosnuss #12 liegt bei (4, 7), #8 bei (3, 10), #7 auf dem Fels bei (8, 5), zu hoch für mich."
+ },
+ {
+  "tag": 5,
+  "text": "Tag 5, Nachmittag: Ich trage Kokosnuss #12. Liegend: #14 bei (6, 5), #8 bei (3, 10). Palme bei (3, 5) trägt noch Nüsse, von (3, 6) aus schütteln, Wasser westlich davon meiden."
+ },
+ {
+  "tag": 5,
+  "text": "Tag 5, Abend: Kokosnuss #12 liegt bei (4, 9), #14 bei (6, 5), #8 bei (3, 10). #7 liegt zu hoch auf dem Fels bei (8, 5), #5 und #9 bei (9, 2), #10 und #13 auf Erhöhungen, #6 im Wasser. Die Palme bei (3, 5) trägt noch Nüsse, von (3, 6) aus schütteln und Wasser westlich meiden."
+ },
+ {
+  "tag": 5,
+  "text": "Tag 5, Ende: Ich stehe bei (4, 8). Kokosnuss #12 liegt bei (4, 9), #14 bei (6, 5), #8 bei (3, 10). Morgen zuerst #12 prüfen, dann die Palme bei (3, 5) von (3, 6) aus schütteln."
+ },
+ {
+  "tag": 5,
+  "text": "Tag 5, Ende: Ich stehe bei (4, 8) auf Gras, die Hände sind leer. Kokosnuss #12 liegt sicher bei (4, 9), #14 bei (6, 5), #8 bei (3, 10), #7 zu hoch auf dem Fels bei (8, 5), #5 und #9 bei (9, 2), #6 im Wasser."
+ },
+ {
+  "tag": 6,
+  "text": "Tag 6: Ich stehe bei (4, 15) auf Sand, Hände leer. Meine Notizen von Tag 5 passen nicht zu dieser Position, deshalb prüfe ich die Lage neu, bevor ich mich auf die alten Koordinaten verlasse."
+ },
+ {
+  "tag": 6,
+  "text": "Tag 6, Nachmittag: Ich trage Kokosnuss #14. #12 liegt bei (4, 6), #7 und #11 sind auf Erhöhungen und nicht erreichbar. Wasser liegt westlich der Palme bei (3, 5), daher dort vorsichtig sein."
+ },
+ {
+  "tag": 6,
+  "text": "Tag 6, Nachmittag: Palme bei (3, 5) geschüttelt, Kokosnuss #15 liegt bei (3, 6) direkt am Wasser. Kokosnuss #12 liegt sicher bei (4, 6). Ich trage #14 und muss sie vor dem Aufheben von #15 ablegen."
+ },
+ {
+  "tag": 6,
+  "text": "Tag 6, Abend: Ich trage Kokosnuss #15. #12 liegt bei (4, 6), #14 bei (6, 5), #8 bei (3, 12). #7 und #11 sind auf Erhöhungen, #10 und #13 ebenfalls. Wasser liegt westlich von (3, 6), dort nichts ablegen."
+ },
+ {
+  "tag": 6,
+  "text": "Tag 6, Ende: Ich trage Kokosnuss #15 und stehe bei (3, 7) auf Sand. #12 liegt bei (4, 6), #14 bei (6, 5). #8 liegt bei (3, 12), #7 und #11 sind auf Erhöhungen, #5 und #9 bei (9, 2). Morgen zuerst #12 bei (4, 6) aufnehmen, dafür #15 vorher sicher ablegen."
+ },
+ {
+  "tag": 6,
+  "text": "Tag 6, Ende: Ich trage Kokosnuss #15 und stehe bei (3, 7) auf Sand, weit vom Wasser. Morgen zuerst #15 sicher ablegen, dann Kokosnuss #12 bei (4, 6) aufnehmen. Nuss #14 liegt bei (6, 5), #8 bei (3, 12), #7 und #11 sind auf Erhöhungen und nicht erreichbar."
+ },
+ {
+  "tag": 7,
+  "text": "Tag 7: Ich stehe bei (4, 15) mit leeren Händen. Kokosnuss #8 liegt bei (3, 12) auf Sand, ohne Wasser in der Nähe. Der Weg führt über (4, 12) nach Westen."
+ },
+ {
+  "tag": 7,
+  "text": "Tag 7: Ich stehe bei (3, 12) auf Kokosnuss #8, die Hände sind frei. Die Palme bei (7, 12) trägt noch Nüsse, dort liegt auch Nuss #13 auf einer Erhöhung bei (8, 13)."
+ },
+ {
+  "tag": 7,
+  "text": "Tag 7: Kokosnuss #8 liegt bei (3, 11) auf Sand, ohne Wasser in der Nähe. Ich gehe zur Palme bei (7, 12), um dort Nüsse zu holen."
+ },
+ {
+  "tag": 7,
+  "text": "Tag 7: Palme bei (7, 12) geschüttelt, Kokosnuss #16 liegt bei (7, 11). Nuss #8 liegt bei (3, 11) auf Sand."
+ },
+ {
+  "tag": 7,
+  "text": "Tag 7: Kokosnuss #16 liegt bei (5, 11) auf Gras, ohne Wasser in der Nähe. Nuss #8 liegt noch bei (3, 11)."
+ },
+ {
+  "tag": 7,
+  "text": "Tag 7, Mittag: Ich trage Kokosnuss #8. Nuss #16 liegt bei (5, 11) auf Gras, Nuss #15 bei (3, 7) auf Sand."
+ },
+ {
+  "tag": 7,
+  "text": "Tag 7, Nachmittag: Ich trage Kokosnuss #15. Nuss #12 liegt bei (4, 6) auf Sand, Nuss #8 bei (3, 9). Westlich von (3, 6) ist Wasser."
+ },
+ {
+  "tag": 7,
+  "text": "Tag 7, Nachmittag: Nuss #15 liegt bei (5, 7) auf Gras, Nuss #14 bei (6, 5) auf Sand, Nuss #8 bei (3, 9). Ich trage #12."
+ },
+ {
+  "tag": 7,
+  "text": "Tag 7 Ende: Nüsse #8 bei (3, 9), #15 bei (5, 7), #12 bei (6, 6), #16 bei (5, 11), #14 bei (7, 5). Die Nüsse #7 bei (8, 5), #11 bei (8, 3), #5 und #9 bei (9, 2), #10 bei (8, 12) und #13 bei (8, 13) liegen auf Erhöhungen. #6 ist im Wasser. Palmen bei (3, 5), (7, 12) und (8, 2)."
+ },
+ {
+  "tag": 7,
+  "text": "Tag 7, Ende: Ich trage Kokosnuss #12 bei (6, 6). Nuss #15 liegt bei (5, 7), Nuss #14 bei (7, 5), Nuss #8 bei (3, 9), Nuss #16 bei (5, 11). Morgen zuerst #15 bei (5, 7) aufnehmen, dafür #12 vorher sicher ablegen."
+ },
+ {
+  "tag": 7,
+  "text": "Tag 7 Ende: Ich trage Kokosnuss #12. Nuss #15 bei (5, 7), Nuss #14 bei (7, 5), Nuss #8 bei (3, 9), Nuss #16 bei (5, 11). Morgen zuerst #12 sicher ablegen, dann #15 aufnehmen."
+ },
+ {
+  "tag": 7,
+  "text": "Tag 7 Ende: Ich trage Kokosnuss #12 bei (6, 6) auf Gras. Nuss #15 liegt bei (5, 7), #14 bei (7, 5), #8 bei (3, 9), #16 bei (5, 11). Morgen zuerst #12 sicher ablegen, dann #15 aufnehmen."
+ },
+ {
+  "tag": 8,
+  "text": "Tag 8: Die Notizen sind widersprüchlich, daher verlasse ich mich nur auf das, was ich gerade sehe. Alte Koordinaten prüfe ich vor Ort, bevor ich sie benutze."
+ },
+ {
+  "tag": 8,
+  "text": "Tag 8: Kokosnuss #16 liegt jetzt bei mir. Nüsse kann ich nur aufheben, wenn ich direkt darauf stehe und die Hände leer sind."
+ },
+ {
+  "tag": 8,
+  "text": "Tag 8: Nüsse nur dort ablegen, wo kein Wasser auch nur diagonal angrenzt. Abgelegt wird in Blickrichtung."
+ },
+ {
+  "tag": 8,
+  "text": "Tag 8, Abend: Nüsse #12 bei (5, 6), #15 bei (6, 8), #16 bei (3, 11), #8 bei (3, 9). Ich trage #14. #7 liegt auf einer Stufe und ist nicht erreichbar."
+ },
+ {
+  "tag": 8,
+  "text": "Tag 8, Abend: Nüsse liegen bei (5, 6) #12, (5, 7) #14, (6, 9) #15, (3, 9) #8, (3, 11) #16. Ich stelle mir die Positionen nach jedem Tag neu vor Ort auf, weil meine Notizen oft nicht stimmen."
+ },
+ {
+  "tag": 8,
+  "text": "Tag 8 Ende: Ich stehe bei (4, 8) mit leeren Händen. Nüsse: #12 bei (5, 6), #14 bei (5, 7), #15 bei (6, 9), #8 bei (3, 9), #16 bei (3, 11). #7 und #11 liegen auf Stufen und sind nicht erreichbar."
+ },
+ {
+  "tag": 8,
+  "text": "Tag 8: Nüsse liegen bei (5, 6) #12, (5, 7) #14, (6, 9) #15, (3, 9) #8 und (3, 11) #16. #7 und #11 liegen auf Stufen und sind nicht erreichbar. Ich verlasse mich morgen auf das, was ich sehe, und prüfe die alten Koordinaten vor Ort."
+ },
+ {
+  "tag": 9,
+  "text": "Tag 9: Ich verlasse mich nur auf die Karte vor Ort. Die Nuss bei (3, 11) liegt auf Sand, dorthin gehe ich zuerst."
+ },
+ {
+  "tag": 9,
+  "text": "Tag 9: Ich habe Kokosnuss #16 bei (3, 11) aufgehoben. Nuss #8 liegt zwei Felder nördlich bei (3, 9)."
+ },
+ {
+  "tag": 9,
+  "text": "Tag 9: Nuss #8 liegt sicher bei (4, 11) auf Gras, ohne Wasser in der Nähe."
+ },
+ {
+  "tag": 9,
+  "text": "Tag 9: Nuss #8 liegt bei (6, 11) auf Gras. Nuss #16 liegt bei (5, 12) auf Gras, dort will ich sie als Nächstes aufnehmen."
+ },
+ {
+  "tag": 9,
+  "text": "Tag 9 Ende: Nuss #8 liegt bei (7, 11), #16 bei (5, 13), #15 bei (6, 9), #14 bei (5, 7). Morgen zuerst die Karte prüfen, dann die nächste Nuss aufnehmen."
+ },
+ {
+  "tag": 9,
+  "text": "Tag 9 Ende: Ich trage Kokosnuss #8 bei (7, 11). Kokosnuss #16 liegt bei (5, 13), #15 bei (6, 9), #14 bei (5, 7), #12 bei (5, 6). Die Palme bei (7, 12) trägt noch Nüsse, und im Osten liegt eine Felsstufe. Ich verlasse mich morgen nur auf das, was ich sehe, und prüfe alte Koordinaten vor Ort."
+ },
+ {
+  "tag": 10,
+  "text": "Tag 10: Ich stehe bei (4, 15) mit leeren Händen. Nuss #16 liegt bei (5, 13), ich nähere mich über (4, 14) und (5, 14). Den Stein #1 bei (6, 14) meide ich."
+ },
+ {
+  "tag": 10,
+  "text": "Tag 10: Ich habe Kokosnuss #16 bei (5, 13) gefunden und aufgehoben, indem ich direkt darauf stand und die Hände frei waren."
+ },
+ {
+  "tag": 10,
+  "text": "Tag 10: Ich trage Kokosnuss #8 bei (7, 11). Die Palme bei (7, 12) trägt noch Nüsse, ich suche dafür einen Platz zum Schütteln."
+ },
+ {
+  "tag": 10,
+  "text": "Tag 10: Kokosnuss #8 liegt bei (5, 11) auf Gras, kein Wasser in der Nähe. Nuss #16 liegt bei (5, 12)."
+ },
+ {
+  "tag": 10,
+  "text": "Tag 10: Kokosnuss #17 ist durch Rütteln an der Palme bei (7, 12) auf (7, 11) gefallen."
+ },
+ {
+  "tag": 10,
+  "text": "Tag 10, Mittag: Kokosnuss #17 liegt bei (7, 9) auf Gras, ohne Wasser in der Nähe."
+ },
+ {
+  "tag": 10,
+  "text": "Tag 10, Nachmittag: Kokosnuss #15 liegt bei (6, 8), Kokosnuss #14 bei (5, 7), Kokosnuss #8 bei (5, 11), Kokosnuss #16 bei (5, 12)."
+ },
+ {
+  "tag": 10,
+  "text": "Tag 10, Nachmittag: Kokosnuss #17 liegt bei (7, 9), #15 bei (6, 8), #8 bei (5, 11), #16 bei (5, 12), #14 bei (5, 7)."
+ },
+ {
+  "tag": 10,
+  "text": "Tag 10, Abend: Kokosnuss #15 liegt bei (6, 7), #17 bei (7, 9), #14 bei (5, 7), #12 bei (5, 6), #8 bei (5, 11), #16 bei (5, 12)."
+ },
+ {
+  "tag": 10,
+  "text": "Tag 10 Ende: Ich trage Kokosnuss #14 bei (5, 7). Nuss #12 liegt bei (5, 6), #15 bei (6, 7), #17 bei (7, 9), #8 bei (5, 11), #16 bei (5, 12). Beim Ablegen nur in Blickrichtung auf Gras ohne Wasser und ohne Stufe."
+ },
+ {
+  "tag": 10,
+  "text": "Tag 10 Ende: Ich trage Kokosnuss #14 bei (5, 7). Nuss #12 liegt bei (5, 6), #15 bei (6, 7), #17 bei (7, 9), #8 bei (5, 11), #16 bei (5, 12). Ablegen nur in Blickrichtung auf Gras ohne Wasser und ohne Stufe; Nüsse auf Erhöhungen oder Fels sind nicht erreichbar."
+ },
+ {
+  "tag": 11,
+  "text": "Tag 11: Ich habe die Karte vor Ort geprüft. Kokosnuss #16 liegt bei (5, 12) auf Gras."
+ },
+ {
+  "tag": 11,
+  "text": "Tag 11: Nüsse nur in Blickrichtung ablegen, auf Feldern ohne Wasser in der Nähe."
+ },
+ {
+  "tag": 11,
+  "text": "Tag 11 Ende: Ich stehe auf Kokosnuss #14 bei (4, 7). Nüsse: #12 bei (5, 5), #17 bei (5, 8), #15 bei (7, 6), #8 bei (6, 11), #16 bei (3, 12), #7 zu hoch bei (8, 5)."
+ },
+ {
+  "tag": 11,
+  "text": "Tag 11 Ende: Ich stehe auf Kokosnuss #14 bei (4, 7). Nüsse liegen bei #12 (5, 5), #17 (5, 8), #15 (7, 6), #8 (6, 11), #16 (3, 12); #7 (8, 5) ist zu hoch. Nüsse nur in Blickrichtung auf Gras ohne Wasser oder Stufe ablegen, und den Stein #2 bei (5, 9) meiden."
+ },
+ {
+  "tag": 12,
+  "text": "Tag 12: Ich verlasse mich auf das, was ich vor Ort sehe, und gehe zu Kokosnuss #16 bei (3, 12)."
+ },
+ {
+  "tag": 12,
+  "text": "Tag 12: Kokosnuss #16 liegt bei (3, 12). Aufheben funktioniert, wenn ich direkt darauf stehe und die Hände leer sind."
+ },
+ {
+  "tag": 12,
+  "text": "Tag 12: Nüsse in Blickrichtung ablegen, nur auf Feldern ohne Wasser in der Nähe. Ich habe mich dafür vorher nach Osten gedreht."
+ },
+ {
+  "tag": 12,
+  "text": "Tag 12: Ich blicke beim Ablegen nicht in Richtung einer Stufe, sondern auf flaches Gras ohne Wasser und ohne Erhöhung."
+ },
+ {
+  "tag": 12,
+  "text": "Tag 12: Vor dem Ablegen auf die Blickrichtung achten. Felsstufen wie bei (8, 6) sind keine Ablagefläche."
+ },
+ {
+  "tag": 12,
+  "text": "Tag 12 Ende: Ich stehe bei (6, 6) mit leeren Händen. Nüsse: #15 bei (5, 6), #14 bei (6, 7), #12 bei (5, 7), #17 bei (6, 8), #7 auf Stufe bei (8, 5)."
+ },
+ {
+  "tag": 12,
+  "text": "Tag 12 Ende: Ich stehe bei (6, 6) mit leeren Händen. Nüsse: #15 bei (5, 6), #14 bei (6, 7), #12 bei (5, 7), #17 bei (6, 8), #7 auf der Stufe bei (8, 5). Nüsse nur in Blickrichtung auf flachem Gras ohne Wasser und ohne Stufe ablegen, und vor dem Aufheben immer die Karte vor Ort prüfen."
+ },
+ {
+  "tag": 13,
+  "text": "Tag 13: Aufheben klappt, wenn ich direkt auf der Nuss stehe und die Hände leer sind. Danach trage ich #16."
+ },
+ {
+  "tag": 13,
+  "text": "Tag 13: Nüsse, die auf Erhöhungen fallen, sind nicht erreichbar. Beim Schütteln auf die Landeposition achten."
+ },
+ {
+  "tag": 13,
+  "text": "Tag 13: Ich habe Nüsse verteilt und mehrfach zwischengelagert. Ablegen geht nur in Blickrichtung, deshalb vorher die Richtung wählen."
+ },
+ {
+  "tag": 13,
+  "text": "Tag 13 Ende: Ich trage Kokosnuss #14. Nuss #12 liegt bei (7, 7), #17 bei (4, 8), #8 bei (4, 9), #15 bei (5, 6), #7 auf der Stufe bei (8, 5)."
+ },
+ {
+  "tag": 13,
+  "text": "Tag 13 Ende: Ich stehe bei (6, 6) mit Nuss #14. Nuss #15 liegt westlich bei (5, 6), #12 bei (7, 7), #17 bei (4, 8), #8 bei (4, 9), #7 auf der Stufe bei (8, 5). Morgen zuerst #14 sicher ablegen, dann #15 aufnehmen."
+ },
+ {
+  "tag": 13,
+  "text": "Tag 13 Ende: Ich stehe bei (6, 6) und trage Nuss #14. Nuss #15 liegt westlich bei (5, 6), #12 bei (7, 7), #17 bei (4, 8), #8 bei (4, 9) und #7 auf der Stufe bei (8, 5). Morgen zuerst #14 sicher ablegen, dann #15 aufnehmen, und nur in Blickrichtung auf flachem Gras ohne Wasser oder Stufe ablegen."
+ },
+ {
+  "tag": 14,
+  "text": "Tag 14: Die alten Notizen waren oft falsch. Ich prüfe die Positionen immer vor Ort, bevor ich mich darauf verlasse."
+ },
+ {
+  "tag": 14,
+  "text": "Tag 14: Palmen geben nur Nüsse, wenn sie noch Nüsse in der Krone haben. Die Nüsse auf Erhöhungen sind unerreichbar."
+ },
+ {
+  "tag": 14,
+  "text": "Tag 14 Abend: #14 bei (7, 6), #15 bei (5, 5), #17 bei (4, 7), #12 bei (7, 7), #19 bei (5, 10), #8 bei (3, 9), #16 bei (4, 13). Die Positionen vor Ort prüfen."
+ },
+ {
+  "tag": 14,
+  "text": "Tag 14: Ich trage nichts und stehe bei (6, 6). Die Nüsse liegen bei #14 (7, 6), #15 (5, 5), #17 (4, 7), #12 (7, 7), #19 (5, 10), #8 (3, 9), #16 (4, 13); #7, #10, #13 und #18 liegen auf Erhöhungen."
+ },
+ {
+  "tag": 15,
+  "text": "Tag 15: Kokosnuss #16 liegt bei (4, 13). Ich nähere mich ihr von Süden und stelle mich direkt darauf, um sie aufzuheben."
+ },
+ {
+  "tag": 15,
+  "text": "Tag 15: Aufheben klappt, wenn ich direkt auf der Nuss stehe und die Hände leer sind. Ich stehe bei (4, 13)."
+ },
+ {
+  "tag": 15,
+  "text": "Tag 15: Kokosnuss #16 liegt nach dem Ablegen bei (4, 12) auf Gras. Danach hole ich #19 bei (5, 10)."
+ },
+ {
+  "tag": 15,
+  "text": "Tag 15: Kokosnuss #19 wird bei (3, 10) auf Sand abgelegt, weil dort kein Wasser angrenzt."
+ },
+ {
+  "tag": 15,
+  "text": "Tag 15: Kokosnuss #19 liegt bei (7, 10). Offen sind noch #8 bei (3, 11), #16 bei (4, 13), #17 bei (4, 7) und #12 bei (7, 7)."
+ },
+ {
+  "tag": 15,
+  "text": "Tag 15, Abend: Am Ende des Tages trage ich Kokosnuss #16 bei (4, 13). Offen liegen #8 bei (5, 11), #19 bei (7, 10), #17 bei (4, 7) und #12 bei (7, 7)."
+ },
+ {
+  "tag": 15,
+  "text": "Tag 15 Ende: Ich stehe bei (4, 13) mit leeren Händen. Kokosnuss #16 liegt bei (4, 14), #8 bei (5, 11), #19 bei (7, 10), #17 bei (4, 7), #12 bei (7, 7) und #13 auf einer Erhöhung bei (8, 13)."
+ },
+ {
+  "tag": 15,
+  "text": "Tag 15 Ende: Ich stehe bei (4, 13) mit leeren Händen. Kokosnuss #16 liegt bei (4, 14), #8 bei (5, 11), #19 bei (7, 10), #17 bei (4, 7), #12 bei (7, 7); #13 liegt auf einer Erhöhung bei (8, 13)."
+ },
+ {
+  "tag": 16,
+  "text": "Tag 16: Ich prüfe die Karte vor Ort. Nuss #16 liegt bei (4, 14), direkt nördlich von mir."
+ },
+ {
+  "tag": 16,
+  "text": "Tag 16: Nüsse nur in Blickrichtung auf flachen Boden ohne Wasser in der Nähe ablegen."
+ },
+ {
+  "tag": 16,
+  "text": "Tag 16 Ende: #17 bei (4, 6), #12 bei (5, 7), #14 bei (5, 6), #8 bei (3, 10), #16 bei (4, 13), #19 bei (7, 10)."
+ },
+ {
+  "tag": 16,
+  "text": "Tag 16 Ende: Ich trage #15 bei (5, 5). #17 liegt bei (4, 6), #12 bei (5, 7), #14 bei (5, 6), #8 bei (3, 10), #16 bei (4, 13), #19 bei (7, 10). Morgen zuerst #15 sicher ablegen, dann die Nüsse vor Ort prüfen, bevor ich mich auf die Notizen verlasse."
+ },
+ {
+  "tag": 17,
+  "text": "Tag 17: Nuss #16 liegt bei (4, 13). Ich gehe zuerst nach Norden und prüfe die Positionen vor Ort, bevor ich mich auf alte Notizen verlasse."
+ },
+ {
+  "tag": 17,
+  "text": "Tag 17 Abend: Nüsse liegen bei #8 (3, 9), #12 (4, 9), #14 (5, 8), #19 (5, 10), #17 (4, 6), #15 (5, 5), #16 (4, 13). Morgen zuerst die Positionen vor Ort prüfen, dann die Nüsse einzeln ablegen."
+ },
+ {
+  "tag": 17,
+  "text": "Tag 17 Ende: #14 liegt bei (6, 8), #8 bei (3, 9), #12 bei (4, 9), #17 bei (4, 6), #15 bei (5, 5), #19 bei (5, 10), #16 bei (4, 13). Morgen zuerst die Positionen vor Ort prüfen."
+ },
+ {
+  "tag": 17,
+  "text": "Tag 17 Ende: #14 liegt bei (6, 8), #8 bei (3, 9), #12 bei (4, 9), #17 bei (4, 6), #15 bei (5, 5), #19 bei (5, 10), #16 bei (4, 13). Ablegen nur in Blickrichtung auf flachem Gras ohne Wasser und ohne Stufe; Positionen morgen vor Ort prüfen."
+ },
+ {
+  "tag": 18,
+  "text": "Tag 18: Die Notizen stimmen selten. Ich verlasse mich auf das, was ich vor Ort sehe, und hebe Nüsse nur auf, wenn ich direkt auf ihnen stehe und die Hände leer sind."
+ },
+ {
+  "tag": 18,
+  "text": "Tag 18: Nüsse hin und her zu tragen ist nur eine Gewohnheit aus meinen alten Notizen. Ich darf auch etwas anderes tun und die Insel erkunden."
+ },
+ {
+  "tag": 18,
+  "text": "Tag 18: Nüsse, die bei der Palme auf Erhöhungen fallen, sind für mich unerreichbar. Ich schüttle die Palme nur, wenn der Boden darunter flach ist."
+ },
+ {
+  "tag": 18,
+  "text": "Tag 18: Ablegen braucht einen Platz ohne Wasser, Stufe und Nachbarnuss in Blickrichtung. Wenn ich keinen finde, behalte ich die Nuss einfach."
+ },
+ {
+  "tag": 18,
+  "text": "Tag 18: Nicht jeder Moment braucht eine Aufgabe. Manchmal reicht es, einfach zu verweilen."
+ },
+ {
+  "tag": 18,
+  "text": "Tag 18 Ende: Ich stehe bei (3, 9) mit Nuss #8. Nuss #19 liegt bei (3, 10), #12 bei (4, 8), #16 bei (4, 11), #17 bei (4, 6), #14 bei (6, 8); Ablegen nur auf flachem Gras oder Sand ohne Wasser, Stufe und Nachbarnuss."
+ },
+ {
+  "tag": 18,
+  "text": "Tag 18 Ende: Ich stehe bei (3, 9) mit Kokosnuss #8 in den Händen. Nuss #19 liegt bei (3, 10), #12 bei (4, 8), #16 bei (4, 11), #17 bei (4, 6) und #14 bei (6, 8). Ablegen nur auf flachem Sand oder Gras ohne Wasser, Stufe und Nachbarnuss in Blickrichtung."
+ },
+ {
+  "tag": 19,
+  "text": "Tag 19: Die alten Koordinaten stimmen oft nicht, deshalb prüfe ich alles vor Ort. Der Felsberg mit Spitze bei (13, 8) ist noch unerforscht."
+ },
+ {
+  "tag": 19,
+  "text": "Tag 19: Ich trage Kokosnuss #16 und erkunde den Norden. Ablegen nur auf flachem Gras ohne Wasser, Stufe und Nachbarnuss."
+ },
+ {
+  "tag": 19,
+  "text": "Tag 19: Nicht jeder Moment braucht eine Aufgabe. Ich trage Kokosnuss #16 und bleibe einfach stehen."
+ },
+ {
+  "tag": 19,
+  "text": "Tag 19: Die Felsstufen im Osten sind glatt und nicht zu erklettern. Ich suche einen anderen Weg."
+ },
+ {
+  "tag": 19,
+  "text": "Tag 19: Die Küste liegt westlich bei (1, 11). Ich trage Kokosnuss #16 noch."
+ },
+ {
+  "tag": 19,
+  "text": "Tag 19: Ablegen klappt in Blickrichtung auf flachem Gras ohne Wasser, Stufe und Nachbarnuss. Kokosnuss #16 liegt bei (5, 12)."
+ },
+ {
+  "tag": 19,
+  "text": "Tag 19: Kokosnuss #16 liegt bei (5, 12) auf Gras. Ich trage Kokosnuss #21 bei (7, 13). Die Felsstufen im Osten sind nicht zu erklettern."
+ },
+ {
+  "tag": 19,
+  "text": "Tag 19 Ende: Ich trage Kokosnuss #21 bei (7, 13). Kokosnuss #16 liegt bei (5, 12) auf Gras, die Palme bei (7, 12) trägt noch Nüsse."
+ },
+ {
+  "tag": 19,
+  "text": "Tag 19 Ende: Ich trage Kokosnuss #21 bei (7, 13). Kokosnuss #16 liegt bei (5, 12), die Palme bei (7, 12) trägt noch Nüsse."
+ },
+ {
+  "tag": 19,
+  "text": "Tag 19: Die Notizen stimmen oft nicht, deshalb prüfe ich alles vor Ort und verlasse mich auf das, was ich sehe. Ich trage Kokosnuss #21 bei (7, 13); Kokosnuss #16 liegt bei (5, 12) auf Gras, die Palme bei (7, 12) trägt noch Nüsse."
+ },
+ {
+  "tag": 20,
+  "text": "Die Positionen in meinen alten Notizen stimmen oft nicht. Ich prüfe sie vor Ort, bevor ich mich darauf verlasse."
+ },
+ {
+  "tag": 20,
+  "text": "Palmen geben nur Nüsse, wenn ich vor ihnen auf flachem Boden stehe. Nüsse, die auf Erhöhungen fallen, bleiben unerreichbar."
+ },
+ {
+  "tag": 20,
+  "text": "Nüsse, die auf Erhöhungen fallen, sind unerreichbar. Ich muss nicht jeden Moment mit einer Aufgabe füllen."
+ },
+ {
+  "tag": 20,
+  "text": "Die Karte vor Ort zu prüfen hat sich bewährt. Ich trage nur, was ich sicher halten kann."
+ },
+ {
+  "tag": 20,
+  "text": "Tag 20: Nüsse #15 und #17 liegen übereinander bei (4, 7). Morgen prüfe ich die Lage vor Ort, bevor ich sie aufnehme."
+ },
+ {
+  "tag": 20,
+  "text": "Tag 20 Ende: #15 und #17 liegen übereinander bei (4, 7), #16 bei (7, 5), #12 bei (4, 8), #14 bei (6, 8), #8 bei (3, 9). Morgen die Lage vor Ort prüfen."
+ },
+ {
+  "tag": 20,
+  "text": "Tag 20 Ende: #15 und #17 liegen übereinander bei (4, 7), #16 bei (7, 5), #12 bei (4, 8), #14 bei (6, 8), #8 bei (3, 9). Die alten Koordinaten stimmen oft nicht, deshalb prüfe ich morgen alles vor Ort."
+ },
+ {
+  "tag": 21,
+  "text": "Tag 21: Die alten Koordinaten stimmen oft nicht. Ich prüfe alles vor Ort und erkunde die Insel, bevor ich mich auf Aufgaben festlege."
+ },
+ {
+  "tag": 21,
+  "text": "Tag 21: Aufheben klappt, wenn ich direkt auf der Nuss stehe und die Hände leer sind."
+ },
+ {
+  "tag": 21,
+  "text": "Tag 21: Ablegen geht nur in Blickrichtung. Vorher die Richtung durch einen Schritt wählen."
+ },
+ {
+  "tag": 21,
+  "text": "Tag 21: Ich kann nur eine Nuss tragen. Vor dem Aufheben die Hände freimachen."
+ },
+ {
+  "tag": 21,
+  "text": "Tag 21: Nüsse nur tragen, was ich sicher halten kann. Ich suche die Lage vor Ort, bevor ich mich auf alte Notizen verlasse."
+ },
+ {
+  "tag": 21,
+  "text": "Tag 21: Am Abend habe ich drei Nüsse nahe der Palme gefunden, die Palme gibt Nüsse nur auf flachem Boden her."
+ },
+ {
+  "tag": 21,
+  "text": "Tag 21 Ende: Ich trage #24 bei (3, 6). Nüsse: #8 (3, 9), #19 (3, 10), #15 und #17 übereinander (4, 7), #12 (4, 8), #14 (6, 6), #16 (7, 4), #23 (6, 11). Morgen die Lage vor Ort prüfen."
+ },
+ {
+  "tag": 21,
+  "text": "Tag 21 Ende: Ich trage Kokosnuss #24 bei (3, 6) am Wasser. Nüsse: #8 (3, 9), #19 (3, 10), #15 und #17 übereinander (4, 7), #12 (4, 8), #14 (6, 6), #16 (7, 4), #23 (6, 11). Morgen die Lage vor Ort prüfen und nur auf flachem Boden ablegen."
+ },
+ {
+  "tag": 22,
+  "text": "Tag 22: Ich prüfe die Lage vor Ort, bevor ich mich auf alte Koordinaten verlasse. Den Stein #1 bei (6, 14) umgehe ich."
+ },
+ {
+  "tag": 22,
+  "text": "Tag 22: Aufheben klappt, wenn ich direkt auf der Nuss stehe und die Hände leer sind. Ich habe #21 bei (7, 15) aufgenommen."
+ },
+ {
+  "tag": 22,
+  "text": "Tag 22: Vor dem Ablegen wähle ich die Blickrichtung durch einen Schritt, und ich lege nur auf flachem Gras ohne Nachbarnuss ab."
+ },
+ {
+  "tag": 22,
+  "text": "Tag 22: Nicht jeder Moment braucht eine Aufgabe. Am Meer kann ich einfach verweilen."
+ },
+ {
+  "tag": 22,
+  "text": "Tag 22: Die Felsstufe bei (13, 13) ist zu hoch, um sie zu betreten. Ich suche einen Weg am Fels entlang."
+ },
+ {
+  "tag": 22,
+  "text": "Tag 22: Am Abend habe ich #26 bei (6, 12) aufgenommen. Nicht jeder Moment braucht eine Aufgabe."
+ },
+ {
+  "tag": 22,
+  "text": "Tag 22 Ende: Ich trage Kokosnuss #26 bei (6, 12). Kokosnuss #23 liegt bei (6, 11) nördlich von mir, die Palme bei (7, 12) trägt Nüsse, Felsstufen bei (13, 13) und (8, 13) sind zu hoch."
+ },
+ {
+  "tag": 22,
+  "text": "Tag 22 Ende: Ich trage Kokosnuss #26 bei (6, 12). Kokosnuss #23 liegt bei (6, 11) direkt nördlich, und die Palme bei (7, 12) trägt noch Nüsse. Die Felsstufen bei (13, 13) und (8, 13) sind zu hoch, und ich prüfe morgen alle Positionen vor Ort."
+ },
+ {
+  "tag": 23,
+  "text": "Tag 23: Die Karte zeigt eine Nuss bei (6, 12). Alte Koordinaten prüfe ich immer vor Ort."
+ },
+ {
+  "tag": 23,
+  "text": "Tag 23: Ich trage Kokosnuss #26. Nur eine Nuss kann ich halten, also nehme ich mir Zeit für die Insel."
+ },
+ {
+  "tag": 23,
+  "text": "Tag 23: Ich trage #26 und muss nicht jeden Moment mit einer Aufgabe füllen."
+ },
+ {
+  "tag": 23,
+  "text": "Tag 23: Ich trage #26 bei (5, 6). Wasser liegt im Norden und Westen, den Rand meide ich."
+ },
+ {
+  "tag": 23,
+  "text": "Tag 23: Kokosnuss #26 liegt bei (7, 8) auf flachem Gras."
+ },
+ {
+  "tag": 23,
+  "text": "Tag 23: Ich trage #14 bei (6, 6). #26 liegt bei (7, 8), #12 bei (4, 8), #15 und #17 bei (4, 7)."
+ },
+ {
+  "tag": 23,
+  "text": "Tag 23 Abend: Ich trage #14 bei (6, 6). #26 liegt bei (7, 8), #12 bei (4, 8), #15 und #17 bei (4, 7), #16 bei (7, 4). Morgen die Lage vor Ort prüfen."
+ },
+ {
+  "tag": 23,
+  "text": "Tag 23 Ende: Ich stehe bei (6, 6) und trage Kokosnuss #14. Kokosnuss #26 liegt bei (7, 8), #12 bei (4, 8), #15 und #17 bei (4, 7), #16 bei (7, 4), #24 bei (3, 6), #7 auf der Stufe bei (8, 5)."
+ },
+ {
+  "tag": 24,
+  "text": "Tag 24: Keine Nüsse in Sichtweite. Ich erkunde heute den Osten Richtung Felsberg und prüfe die Lage vor Ort."
+ },
+ {
+  "tag": 24,
+  "text": "Tag 24: Ich trage Kokosnuss #21 und erkunde den Osten. Ich muss nicht jede Nuss sofort ablegen."
+ },
+ {
+  "tag": 24,
+  "text": "Tag 24: Ablegen klappt in Blickrichtung auf flachem Gras. Nach einem Schritt kann ich die Richtung wählen."
+ },
+ {
+  "tag": 24,
+  "text": "Tag 24: Nicht jeder Moment braucht eine Aufgabe. Am Meer kann ich einfach verweilen."
+ },
+ {
+  "tag": 24,
+  "text": "Tag 24: Kokosnuss #25 liegt bei (14, 14), #21 bei (11, 14). Die Palme bei (12, 16) trägt noch Nüsse, und im Norden verläuft eine Felsstufe."
+ },
+ {
+  "tag": 24,
+  "text": "Tag 24 Ende: Kokosnuss #21 liegt bei (9, 14), #25 bei (14, 14). Die Palme bei (12, 16) trägt noch Nüsse, die Nüsse #10, #18, #20 und #13 liegen auf Erhöhungen. Der Fels im Norden und das Meer im Osten sind nicht zu überqueren."
+ },
+ {
+  "tag": 24,
+  "text": "Tag 24 Ende: Kokosnuss #21 liegt bei (9, 14), #25 bei (14, 14). Ich stehe bei (10, 14) mit leeren Händen; die Palme bei (12, 16) trägt noch Nüsse, die ich morgen prüfe."
+ },
+ {
+  "tag": 24,
+  "text": "Tag 24 Ende: Kokosnuss #21 liegt bei (9, 14), #25 bei (14, 14), und die Palme bei (12, 16) trägt noch Nüsse. Ich stehe bei (10, 14) mit leeren Händen; Fels im Norden und Meer im Osten begrenzen die Insel. Morgen prüfe ich die Positionen vor Ort, bevor ich mich darauf verlasse."
+ },
+ {
+  "tag": 25,
+  "text": "Tag 25: Keine Nüsse in Sichtweite und die Hände sind leer. Ich erkunde zuerst den Norden und verlasse mich auf das, was ich sehe."
+ },
+ {
+  "tag": 25,
+  "text": "Tag 25: Aufheben klappt, wenn ich direkt auf der Nuss stehe und die Hände leer sind."
+ },
+ {
+  "tag": 25,
+  "text": "Tag 25: Ablegen klappt in Blickrichtung auf flachem Sand, wenn kein Wasser, keine Stufe und keine Nachbarnuss in der Nähe liegt."
+ },
+ {
+  "tag": 25,
+  "text": "Tag 25: Am Fels im Osten kann ich nicht ablegen. Ich suche einen flachen Platz, bevor ich die Nuss abstelle."
+ },
+ {
+  "tag": 25,
+  "text": "Tag 25: Nüsse nur ablegen, wenn in Blickrichtung flaches Gras ohne Nachbarnuss liegt. So fanden #23 und #27 ihre Plätze."
+ },
+ {
+  "tag": 25,
+  "text": "Tag 25: Ich trage #26 bei (7, 8). #27 liegt bei (4, 10), #23 bei (5, 11), #19 bei (3, 12). Morgen zuerst die Lage vor Ort prüfen."
+ },
+ {
+  "tag": 25,
+  "text": "Tag 25 Ende: Ich trage #26 bei (7, 8). #27 liegt bei (4, 10), #23 bei (5, 11), #19 bei (3, 12), #12 bei (4, 8), #15 und #17 bei (4, 7), #14 bei (6, 6), #16 bei (7, 4). Morgen die Lage vor Ort prüfen."
+ },
+ {
+  "tag": 25,
+  "text": "Tag 25 Ende: Ich trage #26 bei (7, 8). #27 liegt bei (4, 10), #23 bei (5, 11), #19 bei (3, 12), #12 bei (4, 8), #15 und #17 bei (4, 7), #14 bei (6, 6), #16 bei (7, 4). Morgen zuerst die Lage vor Ort prüfen, bevor ich mich auf die Notizen verlasse."
+ },
+ {
+  "tag": 26,
+  "text": "Tag 26: Kokosnuss #19 liegt laut meiner Sicht bei (3, 12) auf Sand. Ich nähere mich ihr vor Ort, bevor ich mich auf die alten Notizen verlasse."
+ },
+ {
+  "tag": 26,
+  "text": "Tag 26: Ich habe Kokosnuss #19 bei (3, 12) direkt unter mir aufgehoben. Die Nüsse ließen sich so am einfachsten erreichen."
+ },
+ {
+  "tag": 26,
+  "text": "Tag 26: Ablegen klappt, wenn ich nach dem Schritt in Blickrichtung auf freien flachen Boden schaue. Ich lege #19 bei (4, 13) ab."
+ },
+ {
+  "tag": 26,
+  "text": "Tag 26: Die Nüsse auf der Erhöhung bei (8, 12) bleiben unerreichbar. Ich trage #27 weiter und muss nicht jeden Moment mit einer Aufgabe füllen."
+ },
+ {
+  "tag": 26,
+  "text": "Tag 26: Beim Schütteln der Palme fallen Nüsse oft auf die Erhöhung bei (8, 12). Dort komme ich nicht hin, deshalb schüttle ich sie nur, wenn der Fall flach bleibt."
+ },
+ {
+  "tag": 26,
+  "text": "Tag 26 Ende: Ich trage #19 bei (4, 13). #27 liegt bei (6, 11), #23 bei (3, 11). #13 und #28 liegen auf Erhöhungen bei (8, 13) und (8, 12). Morgen die Lage vor Ort prüfen."
+ },
+ {
+  "tag": 26,
+  "text": "Tag 26 Ende: Ich stehe bei (4, 13) mit leeren Händen. #19 liegt bei (3, 13), #23 bei (3, 11), #27 bei (6, 11). #13 und #28 liegen auf Erhöhungen."
+ },
+ {
+  "tag": 26,
+  "text": "Tag 26 Ende: Ich stehe bei (4, 13) mit leeren Händen. Kokosnuss #19 liegt bei (3, 13), #23 bei (3, 11), #27 bei (6, 11); #13 und #28 liegen auf Erhöhungen bei (8, 13) und (8, 12). Morgen die Lage vor Ort prüfen, bevor ich mich auf die alten Notizen verlasse."
+ },
+ {
+  "tag": 27,
+  "text": "Tag 27: Die Positionen in den alten Notizen stimmen selten. Ich schaue zuerst, was ich vor Ort sehe, und hebe Nüsse nur auf, wenn ich direkt auf ihnen stehe und die Hände leer sind."
+ },
+ {
+  "tag": 27,
+  "text": "Ablegen klappt in Blickrichtung auf flachem Gras, wenn dort keine andere Nuss direkt angrenzt. Die Positionen in meinen Notizen muss ich immer vor Ort prüfen."
+ },
+ {
+  "tag": 27,
+  "text": "Am Abend trage ich Nuss #12. Ablegen nur dort, wo keine andere Nuss direkt angrenzt."
+ },
+ {
+  "tag": 27,
+  "text": "Tag 27: Der Abend ist still. Ich trage Kokosnuss #12 und muss nichts Neues beginnen."
+ },
+ {
+  "tag": 27,
+  "text": "Tag 27 Ende: Ich trage #12 bei (4, 8). Die Nüsse liegen bei #26 (6, 9), #27 (7, 11), #23 (4, 10), #19 (5, 13), #8 (3, 9), #15 und #17 (4, 7), #14 (6, 6), #16 (7, 4), #7 auf Stufe (8, 5)."
+ },
+ {
+  "tag": 27,
+  "text": "Tag 27 Ende: Ich trage Kokosnuss #12 bei (4, 8). Die anderen Nüsse liegen bei #26 (6, 9), #27 (7, 11), #23 (4, 10), #19 (5, 13), #8 (3, 9), #15 und #17 (4, 7), #14 (6, 6), #16 (7, 4) und #7 auf der Stufe bei (8, 5)."
+ },
+ {
+  "tag": 28,
+  "text": "Tag 28: Die alten Koordinaten sind unzuverlässig. Ich prüfe die Umgebung vor Ort und hebe Nüsse nur auf, wenn ich direkt auf ihnen stehe."
+ },
+ {
+  "tag": 28,
+  "text": "Tag 28: Ablegen klappt in Blickrichtung, wenn das Feld flach ist und kein Wasser oder Nachbarnuss direkt angrenzt."
+ },
+ {
+  "tag": 28,
+  "text": "Tag 28: Vor Ort gesehen: #19 bei (3, 11), #27 bei (5, 11), #26 bei (6, 9). Ich trage #23 bei (6, 13); die Palme bei (7, 12) trägt Nüsse auf Erhöhungen."
+ },
+ {
+  "tag": 28,
+  "text": "Tag 28 Abend: Ich trage #23 bei (4, 13). #19 liegt bei (3, 11), #27 bei (5, 11), #26 bei (6, 9). Die Palme bei (7, 12) trägt Nüsse auf Erhöhungen, die ich nicht erreiche."
+ },
+ {
+  "tag": 28,
+  "text": "Tag 28 Ende: Ich stehe bei (4, 13) mit leeren Händen. Nuss #23 liegt westlich bei (3, 13), #19 bei (3, 11), #27 bei (5, 11). Morgen die Lage vor Ort prüfen."
+ },
+ {
+  "tag": 28,
+  "text": "Tag 28: Die alten Koordinaten stimmen oft nicht, deshalb prüfe ich alles vor Ort. Nüsse lege ich nur in Blickrichtung auf flachem Boden ohne Wasser, Stufe oder Nachbarnuss ab. Nicht jeder Moment braucht eine Aufgabe."
+ },
+ {
+  "tag": 29,
+  "text": "Tag 29: Ich prüfe die Lage vor Ort. Die Nuss #23 vermute ich bei (3, 13), das sehe ich von dort aus."
+ },
+ {
+  "tag": 29,
+  "text": "Tag 29: Ich habe die Nuss #23 bei (3, 13) so gefunden, wie sie in meiner Karte stand. Aufheben geht, wenn ich direkt auf ihr stehe und die Hände leer sind."
+ },
+ {
+  "tag": 29,
+  "text": "Tag 29: Ablegen klappt in Blickrichtung auf flachem Gras, wenn kein Wasser, keine Stufe und keine Nachbarnuss direkt davor liegen."
+ },
+ {
+  "tag": 29,
+  "text": "Tag 29: Nicht jeder Moment braucht eine Aufgabe. Manchmal reicht es, einfach zu verweilen."
+ },
+ {
+  "tag": 29,
+  "text": "Tag 29: Wenn kein Platz ohne Nachbarnuss oder Wasser da ist, behalte ich die Nuss einfach."
+ },
+ {
+  "tag": 29,
+  "text": "Tag 29, Abend: Nuss #8 liegt bei (3, 10), #19 bei (3, 13), #27 bei (6, 11), #23 bei (5, 13). Der Abend ist still."
+ },
+ {
+  "tag": 29,
+  "text": "Tag 29 Ende: #12 liegt bei (5, 8), #8 bei (3, 10), #19 bei (3, 13), #27 bei (6, 11), #23 bei (5, 13). Morgen die Lage vor Ort prüfen."
+ },
+ {
+  "tag": 29,
+  "text": "Tag 29: Die alten Koordinaten stimmen oft nicht, deshalb prüfe ich sie vor Ort. Nüsse lege ich nur in Blickrichtung auf flachem Gras oder Sand ab, ohne Wasser, Stufe oder Nachbarnuss, sonst behalte ich sie."
+ },
+ {
+  "tag": 30,
+  "text": "Tag 30: Ich gehe zu Kokosnuss #23 bei (5, 13). Der Stein #1 bei (6, 14) liegt auf einer Erhöhung und bleibt ausgespart."
+ },
+ {
+  "tag": 30,
+  "text": "Tag 30: Ablegen klappt in Blickrichtung auf flachem Gras, wenn kein Wasser, keine Stufe und keine Nachbarnuss direkt davor liegen."
+ },
+ {
+  "tag": 30,
+  "text": "Tag 30: Nicht jeder Moment braucht eine Aufgabe. Manchmal reicht es, einfach zu verweilen."
+ },
+ {
+  "tag": 30,
+  "text": "Tag 30: Ablegen klappt in Blickrichtung auf flachem Sand, wenn direkt davor keine Nuss und keine Stufe liegt. Das Wasser dahinter hat mich nicht gestört."
+ },
+ {
+  "tag": 30,
+  "text": "Tag 30 Abend: Ich trage #16 bei (7, 4). Nüsse liegen bei #24 (4, 4), #14 (6, 6), #7 auf der Stufe (8, 5), #5 und #9 bei (9, 2)."
+ },
+ {
+  "tag": 30,
+  "text": "Tag 30: Ich trage Kokosnuss #16 bei (7, 4). Vor Ort prüfen, bevor ich mich auf alte Koordinaten verlasse. Nüsse liegen bei #24 (4, 4), #14 (6, 6), #7 auf der Stufe (8, 5) und #5 sowie #9 bei (9, 2)."
+ }
+]
