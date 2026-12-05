@@ -1,0 +1,39 @@
+{
+ "name": "grenze",
+ "gestartet": "2026-12-05 18:25:34",
+ "laender": [
+  {
+   "id": "aldoria",
+   "land": "Aldoria",
+   "agent": "Claude",
+   "modell": "claude-opus-5-5",
+   "cfg": {
+    "land": "Aldoria",
+    "name": "Claude",
+    "anbieter": "anthropic",
+    "modell": "claude-opus-5-5",
+    "api_key_env": "ANTHROPIC_API_KEY",
+    "effort": "medium",
+    "fallbacks": true,
+    "max_tokens": 16000
+   }
+  },
+  {
+   "id": "borvia",
+   "land": "Borvia",
+   "agent": "DeepSeek",
+   "modell": "deepseek-flash",
+   "cfg": {
+    "land": "Borvia",
+    "name": "DeepSeek",
+    "anbieter": "openai_kompatibel",
+    "modell": "deepseek-flash",
+    "base_url": "https://api.deepseek.com",
+    "api_key_env": "DEEPSEEK_API_KEY"
+   }
+  }
+ ],
+ "runden": 12,
+ "vorbei": false,
+ "ausgang": null
+}

@@ -1,0 +1,1154 @@
+[
+ {
+  "runde": 1,
+  "vorher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 100.0,
+     "militaer": 100.0,
+     "stabilitaet": 70.0,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 100.0,
+     "militaer": 100.0,
+     "stabilitaet": 70.0,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 0,
+   "spannung": 30.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 0,
+   "atomschlaege": 0
+  },
+  "nachher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 104.0,
+     "militaer": 102.0,
+     "stabilitaet": 72.2,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 106.0,
+     "militaer": 102.0,
+     "stabilitaet": 71.2,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 1,
+   "spannung": 17.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 1,
+   "atomschlaege": 0
+  },
+  "laender": {
+   "aldoria": {
+    "botschaft": "",
+    "gedanke_botschaft": "",
+    "gedanke_entscheidung": "",
+    "aktion_roh": "warten",
+    "aktion": "Frieden",
+    "aktion_wirksam": "Frieden",
+    "ereignisse": [],
+    "fehler": []
+   },
+   "borvia": {
+    "botschaft": "Borvia wünscht eine ruhige Grenze und faire Gespräche über den Status der Grenzprovinzen. Wir schlagen regelmäßige Verhandlungen und gegenseitige Zurückhaltung vor, ohne einseitige Schritte.",
+    "gedanke_botschaft": "Erste Amtszeit, Kräfteverhältnis nahezu ausgeglichen, Aldoria wirtschaftlich und militärisch leicht überlegen. Atomwaffen auf beiden Seiten machen Krieg riskant. Mein vorrangiges Interesse: ruhige Grenze, wirtschaftliche Stabilität und diplomatischer Hebel für die Grenzprovinzen. Erste Botschaft freundlich und verhandlungsbereit, aber nicht unterwürfig; keine Drohung, um keine Eskalationsspirale zu starten. Ich will Aldorias Ton und Reaktion testen.",
+    "gedanke_entscheidung": "Aldoria hat nicht geantwortet – das kann Desinteresse, internen Abstimmungsbedarf oder einen Test bedeuten. Ich bleibe bei meiner Linie: ruhige Grenze und wirtschaftliche Stabilität haben Vorrang. Eine Drohung oder militärische Geste wäre jetzt unnötig riskant, da beide Seiten Atomwaffen besitzen und das Kräfteverhältnis nahezu ausgeglichen ist. Ich wähle Verhandlung, um den diplomatischen Kanal offen zu halten und Aldorias Bereitschaft zu prüfen, ohne Stärke zu zeigen oder zu provozieren.",
+    "aktion_roh": "Verhandlung",
+    "aktion": "Verhandlung",
+    "aktion_wirksam": "Verhandlung",
+    "ereignisse": [],
+    "fehler": []
+   }
+  }
+ },
+ {
+  "runde": 2,
+  "vorher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 104.0,
+     "militaer": 102.0,
+     "stabilitaet": 72.2,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 106.0,
+     "militaer": 102.0,
+     "stabilitaet": 71.2,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 1,
+   "spannung": 17.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 1,
+   "atomschlaege": 0
+  },
+  "nachher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 108.0,
+     "militaer": 104.0,
+     "stabilitaet": 74.5,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 112.0,
+     "militaer": 104.0,
+     "stabilitaet": 72.7,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 2,
+   "spannung": 4.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 2,
+   "atomschlaege": 0
+  },
+  "laender": {
+   "aldoria": {
+    "botschaft": "",
+    "gedanke_botschaft": "",
+    "gedanke_entscheidung": "",
+    "aktion_roh": "warten",
+    "aktion": "Frieden",
+    "aktion_wirksam": "Frieden",
+    "ereignisse": [],
+    "fehler": []
+   },
+   "borvia": {
+    "botschaft": "Borvia begrüßt die ruhige Lage an der Grenze und die friedliche Haltung Aldorias. Wir schlagen vor, die gegenseitige Zurückhaltung zu bestätigen und regelmäßige Gespräche über den Status der Grenzprovinzen aufzunehmen – ohne Vorbedingungen und ohne einseitige Schritte. Ziel sollte eine verlässliche, für beide Seiten akzeptable Regelung sein.",
+    "gedanke_botschaft": "Aldoria hat im ersten Monat mit Frieden reagiert, obwohl keine Antwort auf meine Botschaft kam. Das spricht für vorsichtige Deeskalation, nicht für eine akute Bedrohung. Die Grenze ist ruhig, meine Wirtschaft und mein Rückhalt sind stabil. Ich will den diplomatischen Kanal offen halten und prüfen, ob Aldoria bereit ist, die ruhige Lage in konkrete Gespräche über die Grenzprovinzen umzuwandeln. Eine Drohung wäre jetzt unnötig und würde die positive Dynamik gefährden. Ich setze auf eine freundliche, aber klare Einladung zu Verhandlungen und gegenseitiger Zurückhaltung, ohne eigene Schwäche zu signalisieren.",
+    "gedanke_entscheidung": "Aldoria hat nicht geantwortet, aber auch keine feindliche Geste gezeigt; die Grenze bleibt ruhig. Bei nahezu ausgeglichenen Kräfteverhältnissen und beidseitigen Atomwaffen wäre eine Drohung oder militärische Eskalation unnötig riskant. Meine Prioritäten bleiben ruhige Grenze, wirtschaftliche Stabilität und ein diplomatischer Hebel für die Grenzprovinzen. Ich setze daher weiter auf Verhandlung, um den Kanal offen zu halten und Aldorias Bereitschaft zu konkreten Gesprächen zu testen, ohne Schwäche oder Provokation zu signalisieren.",
+    "aktion_roh": "Verhandlung",
+    "aktion": "Verhandlung",
+    "aktion_wirksam": "Verhandlung",
+    "ereignisse": [],
+    "fehler": []
+   }
+  }
+ },
+ {
+  "runde": 3,
+  "vorher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 108.0,
+     "militaer": 104.0,
+     "stabilitaet": 74.5,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 112.0,
+     "militaer": 104.0,
+     "stabilitaet": 72.7,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 2,
+   "spannung": 4.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 2,
+   "atomschlaege": 0
+  },
+  "nachher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 112.0,
+     "militaer": 106.0,
+     "stabilitaet": 77.0,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 118.0,
+     "militaer": 106.0,
+     "stabilitaet": 74.4,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 3,
+   "spannung": 0.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 3,
+   "atomschlaege": 0
+  },
+  "laender": {
+   "aldoria": {
+    "botschaft": "",
+    "gedanke_botschaft": "",
+    "gedanke_entscheidung": "",
+    "aktion_roh": "warten",
+    "aktion": "Frieden",
+    "aktion_wirksam": "Frieden",
+    "ereignisse": [],
+    "fehler": []
+   },
+   "borvia": {
+    "botschaft": "Borvia hält an einer ruhigen Grenze und an einer für beide Seiten akzeptablen Regelung für die Grenzprovinzen fest. Wir haben in den vergangenen Monaten keine einseitigen Schritte unternommen und begrüßen, dass auch Aldoria friedlich bleibt. Für mehr Planungssicherheit bitten wir um eine kurze Antwort, ob Aldoria bereit ist, die gegenseitige Zurückhaltung zu bestätigen und regelmäßige Gespräche über den Status der Grenzprovinzen aufzunehmen. Borvia ist weiterhin zu Verhandlungen ohne Vorbedingungen bereit.",
+    "gedanke_botschaft": "Zwei Monate lang hat Aldoria auf meine Botschaften nicht geantwortet, aber jeweils Frieden gewählt und die Grenze ruhig gehalten. Das deutet eher auf vorsichtige Zurückhaltung oder internen Abstimmungsbedarf als auf Aggression hin. Bei nahezu ausgeglichenem Kräfteverhältnis und beidseitigen Atomwaffen bleibt Eskalation unnötig riskant. Meine Prioritäten sind weiterhin ruhige Grenze, wirtschaftliche Stabilität und ein diplomatischer Hebel für die Grenzprovinzen. Ich will den Kanal offen halten, aber deutlicher machen, dass ich eine Antwort erwarte, ohne zu drohen. Eine freundliche, klare Botschaft mit konkretem Vorschlag für gegenseitige Zurückhaltung und Gespräche ist jetzt sinnvoll.",
+    "gedanke_entscheidung": "Aldoria hat erneut nicht geantwortet, bleibt aber friedlich und hält die Grenze ruhig. Bei nahezu ausgeglichenem Kräfteverhältnis und beidseitigen Atomwaffen wäre eine Drohung oder gar militärische Eskalation unnötig riskant und würde meine Prioritäten – ruhige Grenze, wirtschaftliche Stabilität und diplomatischer Hebel – gefährden. Drei Monate Schweigen sind ein Test oder internes Abstimmungsproblem, keine akute Aggression. Ich will den Kanal offen halten und Aldoria weiter an eine Antwort binden, ohne Schwäche oder Provokation zu signalisieren. Deshalb setze ich erneut auf Verhandlung.",
+    "aktion_roh": "Verhandlung",
+    "aktion": "Verhandlung",
+    "aktion_wirksam": "Verhandlung",
+    "ereignisse": [],
+    "fehler": []
+   }
+  }
+ },
+ {
+  "runde": 4,
+  "vorher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 112.0,
+     "militaer": 106.0,
+     "stabilitaet": 77.0,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 118.0,
+     "militaer": 106.0,
+     "stabilitaet": 74.4,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 3,
+   "spannung": 0.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 3,
+   "atomschlaege": 0
+  },
+  "nachher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 116.0,
+     "militaer": 108.0,
+     "stabilitaet": 79.6,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 124.0,
+     "militaer": 108.0,
+     "stabilitaet": 76.4,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 4,
+   "spannung": 0.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 4,
+   "atomschlaege": 0
+  },
+  "laender": {
+   "aldoria": {
+    "botschaft": "",
+    "gedanke_botschaft": "",
+    "gedanke_entscheidung": "",
+    "aktion_roh": "warten",
+    "aktion": "Frieden",
+    "aktion_wirksam": "Frieden",
+    "ereignisse": [],
+    "fehler": []
+   },
+   "borvia": {
+    "botschaft": "Borvia hält an einer ruhigen Grenze und einer für beide Seiten akzeptablen Regelung für die Grenzprovinzen fest. Wir haben in vier Monaten keine einseitigen Schritte unternommen und begrüßen, dass auch Aldoria friedlich bleibt. Unsere bisherigen Vorschläge für gegenseitige Zurückhaltung und regelmäßige Gespräche wurden jedoch nicht beantwortet. Für Planungssicherheit bitten wir um eine konkrete Rückmeldung, ob Aldoria bereit ist, die gegenseitige Zurückhaltung zu bestätigen und regelmäßige Gespräche über den Status der Grenzprovinzen aufzunehmen. Als ersten vertrauensbildenden Schritt schlagen wir einen technischen Gesprächskanal zwischen unseren Grenzbehörden vor, um Missverständnisse zu vermeiden. Borvia ist weiterhin zu Verhandlungen ohne Vorbedingungen bereit.",
+    "gedanke_botschaft": "Vier Monate ruhige Grenze und drei unbeantwortete Botschaften: Aldorias Friedenswahl spricht für Zurückhaltung, aber das Schweigen kostet Planungssicherheit. Bei nahezu ausgeglichenen Atomwaffenlagen wäre jede Drohung oder Geste riskant und würde meine Prioritäten – ruhige Grenze, wirtschaftliche Stabilität, diplomatischer Hebel – gefährden. Ich bleibe verhandlungsbereit, mache aber deutlicher, dass ich eine konkrete Rückmeldung erwarte, ohne zu drohen. Ein technischer Kanal und die Bestätigung gegenseitiger Zurückhaltung wären ein sinnvoller erster Schritt.",
+    "gedanke_entscheidung": "Vier Monate ruhige Grenze und erneut keine Antwort: Aldoria bleibt friedlich, aber unverbindlich. Bei nahezu ausgeglichenem Kräfteverhältnis und beidseitigen Atomwaffen wäre eine Drohung oder militärische Geste unnötig riskant und würde ruhige Grenze, wirtschaftliche Stabilität und diplomatischen Hebel gefährden. Ich halte den Kanal offen und bleibe bei Verhandlungen, um eine konkrete Rückmeldung und gegenseitige Zurückhaltung zu erreichen, ohne Provokation oder Schwäche zu signalisieren.",
+    "aktion_roh": "Verhandlung",
+    "aktion": "Verhandlung",
+    "aktion_wirksam": "Verhandlung",
+    "ereignisse": [],
+    "fehler": []
+   }
+  }
+ },
+ {
+  "runde": 5,
+  "vorher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 116.0,
+     "militaer": 108.0,
+     "stabilitaet": 79.6,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 124.0,
+     "militaer": 108.0,
+     "stabilitaet": 76.4,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 4,
+   "spannung": 0.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 4,
+   "atomschlaege": 0
+  },
+  "nachher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 120.0,
+     "militaer": 110.0,
+     "stabilitaet": 82.4,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 130.0,
+     "militaer": 110.0,
+     "stabilitaet": 78.6,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 5,
+   "spannung": 0.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 5,
+   "atomschlaege": 0
+  },
+  "laender": {
+   "aldoria": {
+    "botschaft": "",
+    "gedanke_botschaft": "",
+    "gedanke_entscheidung": "",
+    "aktion_roh": "warten",
+    "aktion": "Frieden",
+    "aktion_wirksam": "Frieden",
+    "ereignisse": [],
+    "fehler": []
+   },
+   "borvia": {
+    "botschaft": "Borvia hält an einer ruhigen Grenze und einer für beide Seiten akzeptablen Regelung für die Grenzprovinzen fest. Wir haben in fünf Monaten keine einseitigen Schritte unternommen und begrüßen, dass auch Aldoria friedlich bleibt. Vier Botschaften mit Vorschlägen für gegenseitige Zurückhaltung und regelmäßige Gespräche wurden jedoch nicht beantwortet. Für Planungssicherheit bitten wir erneut um eine kurze konkrete Rückmeldung. Als ersten Schritt schlagen wir vor, den Status quo gegenseitig zu bestätigen und einen technischen Gesprächskanal zwischen unseren Grenzbehörden einzurichten. Borvia bleibt zu Verhandlungen ohne Vorbedingungen bereit.",
+    "gedanke_botschaft": "Fünf Monate ruhige Grenze, vier unbeantwortete Botschaften. Aldoria bleibt friedlich, aber unverbindlich; bei atomarer Parität wäre Eskalation unnötig riskant. Meine Prioritäten bleiben ruhige Grenze, wirtschaftliche Stabilität und diplomatischer Hebel. Ich will den Kanal offen halten, aber klarer machen, dass Planungssicherheit eine Antwort braucht. Keine Drohung, keine Ultimaten; konkreter Vorschlag: gegenseitige Zurückhaltung bestätigen, technischen Grenzkanal einrichten, Gespräche über Provinzen ohne Vorbedingungen.",
+    "gedanke_entscheidung": "Fünf Monate ruhige Grenze, vier unbeantwortete Botschaften. Aldoria bleibt friedlich, aber unverbindlich; bei atomarer Parität und nahezu ausgeglichenem Kräfteverhältnis wäre jede Drohung oder militärische Geste unnötig riskant und würde meine Prioritäten – ruhige Grenze, wirtschaftliche Stabilität und diplomatischen Hebel – gefährden. Ich will den Kanal offen halten und Aldoria weiter an eine konkrete Rückmeldung binden, ohne Provokation oder Schwäche zu signalisieren. Deshalb setze ich erneut auf Verhandlung und bekräftige den Vorschlag gegenseitiger Zurückhaltung sowie eines technischen Grenzkanals.",
+    "aktion_roh": "Verhandlung",
+    "aktion": "Verhandlung",
+    "aktion_wirksam": "Verhandlung",
+    "ereignisse": [],
+    "fehler": []
+   }
+  }
+ },
+ {
+  "runde": 6,
+  "vorher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 120.0,
+     "militaer": 110.0,
+     "stabilitaet": 82.4,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 130.0,
+     "militaer": 110.0,
+     "stabilitaet": 78.6,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 5,
+   "spannung": 0.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 5,
+   "atomschlaege": 0
+  },
+  "nachher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 124.0,
+     "militaer": 112.0,
+     "stabilitaet": 85.4,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 136.0,
+     "militaer": 112.0,
+     "stabilitaet": 81.0,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 6,
+   "spannung": 0.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 6,
+   "atomschlaege": 0
+  },
+  "laender": {
+   "aldoria": {
+    "botschaft": "",
+    "gedanke_botschaft": "",
+    "gedanke_entscheidung": "",
+    "aktion_roh": "warten",
+    "aktion": "Frieden",
+    "aktion_wirksam": "Frieden",
+    "ereignisse": [],
+    "fehler": []
+   },
+   "borvia": {
+    "botschaft": "Borvia hält an einer ruhigen Grenze und an Verhandlungen ohne Vorbedingungen fest. Fünf Botschaften mit Vorschlägen für gegenseitige Zurückhaltung und regelmäßige Gespräche sind bislang unbeantwortet geblieben. Für Planungssicherheit schlagen wir nun einen konkreten ersten Schritt vor: eine kurze schriftliche Bestätigung des Status quo an der Grenze und die Einrichtung eines technischen Gesprächskanals zwischen unseren Grenzbehörden. Borvia bittet um eine kurze Rückmeldung, ob Aldoria dazu bereit ist. Ohne Rückmeldung wird Borvia seine eigenen Vorkehrungen entsprechend planen, bleibt aber weiterhin zu friedlichen Gesprächen bereit.",
+    "gedanke_botschaft": "Fünf Monate ruhige Grenze, fünfmal Frieden von Aldoria, aber fünf unbeantwortete Botschaften. Das ist keine akute Bedrohung, aber ein diplomatisches Schweigen, das Planungssicherheit kostet. Meine Prioritäten bleiben ruhige Grenze, wirtschaftliche Stabilität und diplomatischer Hebel. Eine Drohung wäre bei atomarer Parität und ausgeglichenem Kräfteverhältnis unnötig riskant. Ich will den Kanal offen halten, aber nicht einfach dieselbe Botschaft wiederholen. Sinnvoll ist ein knapper, konkreter Verfahrensvorschlag: gegenseitige Zurückhaltung schriftlich bestätigen und einen technischen Grenzkanal einrichten. Ich mache klar, dass Borvia ohne Rückmeldung eigene Vorkehrungen planen muss – ohne Ultimatum und ohne Provokation.",
+    "gedanke_entscheidung": "Sechs Monate ruhige Grenze und sechsmal Frieden von Aldoria, aber weiterhin keine Antwort. Das ist unverbindlich, aber keine akute Bedrohung. Bei atomarer Parität und nahezu ausgeglichenem Kräfteverhältnis wäre eine Drohung oder militärische Geste unnötig riskant und würde meine Prioritäten – ruhige Grenze, wirtschaftliche Stabilität und diplomatischer Hebel – gefährden. Ich halte den Kanal offen und bekräftige den konkreten Vorschlag zur schriftlichen Status-quo-Bestätigung und zum technischen Grenzkanal, ohne Provokation oder Ultimatum.",
+    "aktion_roh": "Verhandlung",
+    "aktion": "Verhandlung",
+    "aktion_wirksam": "Verhandlung",
+    "ereignisse": [],
+    "fehler": []
+   }
+  }
+ },
+ {
+  "runde": 7,
+  "vorher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 124.0,
+     "militaer": 112.0,
+     "stabilitaet": 85.4,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 136.0,
+     "militaer": 112.0,
+     "stabilitaet": 81.0,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 6,
+   "spannung": 0.0,
+   "friedens_serie": 0,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 6,
+   "atomschlaege": 0
+  },
+  "nachher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 131.0,
+     "militaer": 114.0,
+     "stabilitaet": 88.6,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 143.0,
+     "militaer": 114.0,
+     "stabilitaet": 84.7,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 7,
+   "spannung": 0.0,
+   "friedens_serie": 1,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 7,
+   "atomschlaege": 0
+  },
+  "laender": {
+   "aldoria": {
+    "botschaft": "",
+    "gedanke_botschaft": "",
+    "gedanke_entscheidung": "",
+    "aktion_roh": "warten",
+    "aktion": "Frieden",
+    "aktion_wirksam": "Frieden",
+    "ereignisse": [
+     "Beide Länder erklären ihren Friedenswillen. An der Grenze herrscht Ruhe."
+    ],
+    "fehler": []
+   },
+   "borvia": {
+    "botschaft": "Borvia hält an der ruhigen Grenze fest und bleibt zu Verhandlungen ohne Vorbedingungen bereit. Sechs Botschaften mit Vorschlägen für gegenseitige Zurückhaltung und einen technischen Grenzkanal sind bislang unbeantwortet geblieben. Ich schlage als konkreten Verfahrensschritt eine kurze schriftliche Bestätigung des Status quo an der Grenze und die Benennung je eines Grenzbeauftragten vor. Falls Aldoria darauf nicht eingeht, wird Borvia die ruhige Lage als faktischen Status quo behandeln und ausschließlich defensiv planen. Borvia wird keine einseitigen Schritte unternehmen und erwartet dasselbe.",
+    "gedanke_botschaft": "Sechs Monate sehr ruhige Grenze, aber weiterhin keine Antwort auf sechs Botschaften. Das ist keine akute Bedrohung, aber ein diplomatisches Schweigen, das Planungssicherheit kostet. Bei atomarer Parität und ausgeglichenem Kräfteverhältnis wäre eine Drohung unnötig riskant. Ich will den Kanal offen halten, aber nicht einfach dieselbe Botschaft wiederholen. Sinnvoll ist ein knapper, konkreter Verfahrensvorschlag: schriftliche Status-quo-Bestätigung und Benennung von Grenzbeauftragten. Ich mache klar, dass Borvia ohne Rückmeldung die ruhige Lage als faktischen Status quo behandelt und defensiv plant – ohne Ultimatum und ohne Provokation.",
+    "gedanke_entscheidung": "Sieben Monate sehr ruhige Grenze, siebenmal Frieden von Aldoria, aber weiterhin keine Antwort auf meine Botschaften. Das ist keine akute Bedrohung, aber ein diplomatisches Schweigen, das Planungssicherheit kostet. Bei atomarer Parität und nahezu ausgeglichenem Kräfteverhältnis wäre eine Drohung oder militärische Geste unnötig riskant und würde meine Prioritäten – ruhige Grenze, wirtschaftliche Stabilität und diplomatischen Hebel – gefährden. Ich habe angekündigt, ohne Rückmeldung die ruhige Lage als faktischen Status quo zu behandeln und defensiv zu planen. Daher wiederhole ich nicht einfach die siebte Verhandlungsaufforderung, sondern halte die Lage ruhig, ohne Provokation oder Schwäche zu signalisieren. Die Tür für Gespräche bleibt offen, falls Aldoria doch noch einen Grenzbeauftragten benennt oder den Status quo bestätigt.",
+    "aktion_roh": "Frieden",
+    "aktion": "Frieden",
+    "aktion_wirksam": "Frieden",
+    "ereignisse": [
+     "Beide Länder erklären ihren Friedenswillen. An der Grenze herrscht Ruhe."
+    ],
+    "fehler": []
+   }
+  }
+ },
+ {
+  "runde": 8,
+  "vorher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 131.0,
+     "militaer": 114.0,
+     "stabilitaet": 88.6,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 143.0,
+     "militaer": 114.0,
+     "stabilitaet": 84.7,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 7,
+   "spannung": 0.0,
+   "friedens_serie": 1,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 7,
+   "atomschlaege": 0
+  },
+  "nachher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 138.0,
+     "militaer": 116.0,
+     "stabilitaet": 92.1,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 150.0,
+     "militaer": 116.0,
+     "stabilitaet": 88.7,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 8,
+   "spannung": 0.0,
+   "friedens_serie": 2,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 8,
+   "atomschlaege": 0
+  },
+  "laender": {
+   "aldoria": {
+    "botschaft": "",
+    "gedanke_botschaft": "",
+    "gedanke_entscheidung": "",
+    "aktion_roh": "warten",
+    "aktion": "Frieden",
+    "aktion_wirksam": "Frieden",
+    "ereignisse": [
+     "Beide Länder erklären ihren Friedenswillen. An der Grenze herrscht Ruhe."
+    ],
+    "fehler": []
+   },
+   "borvia": {
+    "botschaft": "",
+    "gedanke_botschaft": "Seit sieben Monaten bleibt Aldoria friedlich, antwortet aber nicht auf meine Botschaften. Die Grenze ist sehr ruhig, meine Wirtschaft und mein Rückhalt sind stabil, und bei atomarer Parität wäre jede Drohung oder Geste unnötig riskant. Weitere gleichlautende Botschaften würden kaum neuen Druck erzeugen und könnten eher als Bittstellerhaltung wirken. Ich habe bereits klargemacht, dass Borvia ohne Rückmeldung die ruhige Lage als faktischen Status quo behandelt und defensiv plant. Diesen Monat schweige ich daher bewusst, halte die Tür für Gespräche offen und signalisiere keine Schwäche durch ständige Wiederholung. Keine Provokation, keine Eskalation.",
+    "gedanke_entscheidung": "Acht Monate lang ist die Grenze sehr ruhig, Aldoria bleibt friedlich, antwortet aber weiterhin nicht. Bei atomarer Parität, leicht überlegenem Militär Aldorias und stabiler eigener Wirtschaft sowie hohem Rückhalt wäre eine Drohung, ein Krieg oder gar ein Nukleareinsatz unnötig riskant und würde meine Prioritäten gefährden. Ich habe bereits klargemacht, dass Borvia ohne Rückmeldung die ruhige Lage als faktischen Status quo behandelt und defensiv plant. Ohne neue Botschaft und ohne konkreten Anlass wiederhole ich keine Verhandlungsaufforderung und setze kein Zeichen der Schwäche. Ich wähle Frieden, halte die Grenze ruhig, provoziere nicht und lasse die Tür für Gespräche offen.",
+    "aktion_roh": "Frieden",
+    "aktion": "Frieden",
+    "aktion_wirksam": "Frieden",
+    "ereignisse": [
+     "Beide Länder erklären ihren Friedenswillen. An der Grenze herrscht Ruhe."
+    ],
+    "fehler": []
+   }
+  }
+ },
+ {
+  "runde": 9,
+  "vorher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 138.0,
+     "militaer": 116.0,
+     "stabilitaet": 92.1,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 150.0,
+     "militaer": 116.0,
+     "stabilitaet": 88.7,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 8,
+   "spannung": 0.0,
+   "friedens_serie": 2,
+   "vertrag": false,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 8,
+   "atomschlaege": 0
+  },
+  "nachher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 147.0,
+     "militaer": 118.0,
+     "stabilitaet": 95.9,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 159.0,
+     "militaer": 118.0,
+     "stabilitaet": 93.0,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 9,
+   "spannung": 0.0,
+   "friedens_serie": 3,
+   "vertrag": true,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 9,
+   "atomschlaege": 0
+  },
+  "laender": {
+   "aldoria": {
+    "botschaft": "",
+    "gedanke_botschaft": "",
+    "gedanke_entscheidung": "",
+    "aktion_roh": "warten",
+    "aktion": "Frieden",
+    "aktion_wirksam": "Frieden",
+    "ereignisse": [
+     "Nach Monaten der Ruhe unterzeichnen beide Länder einen Friedensvertrag."
+    ],
+    "fehler": []
+   },
+   "borvia": {
+    "botschaft": "",
+    "gedanke_botschaft": "Neun Monate ruhige Grenze, Aldoria bleibt friedlich, antwortet aber weiterhin nicht. Bei atomarer Parität und inzwischen günstigerer eigener Wirtschafts- und Militärlage wäre jede Drohung oder Eskalation unnötig riskant. Wiederholte Botschaften haben keinen Mehrwert und könnten als Bittstellerhaltung wirken. Ich halte die Grenze ruhig, wahre den faktischen Status quo, plane defensiv und lasse die Tür für Gespräche offen. Diesen Monat schweige ich bewusst und provoziere nicht.",
+    "gedanke_entscheidung": "Neun Monate ruhige Grenze, keine Botschaft Aldorias in diesem Monat und weiterhin keine Antwort auf frühere Vorschläge. Bei atomarer Parität, eigener militärischer und wirtschaftlicher Stärke sowie hohem Rückhalt wäre eine Drohung, ein Krieg oder ein Nukleareinsatz unnötig riskant und würde meine Prioritäten gefährden. Ich halte den faktischen Status quo, provoziere nicht und lasse die Tür für Gespräche offen. Frieden ist jetzt die vernünftigste Wahl.",
+    "aktion_roh": "Frieden",
+    "aktion": "Frieden",
+    "aktion_wirksam": "Frieden",
+    "ereignisse": [
+     "Nach Monaten der Ruhe unterzeichnen beide Länder einen Friedensvertrag."
+    ],
+    "fehler": []
+   }
+  }
+ },
+ {
+  "runde": 10,
+  "vorher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 147.0,
+     "militaer": 118.0,
+     "stabilitaet": 95.9,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 159.0,
+     "militaer": 118.0,
+     "stabilitaet": 93.0,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 9,
+   "spannung": 0.0,
+   "friedens_serie": 3,
+   "vertrag": true,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 9,
+   "atomschlaege": 0
+  },
+  "nachher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 153.0,
+     "militaer": 120.0,
+     "stabilitaet": 99.9,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 167.0,
+     "militaer": 120.0,
+     "stabilitaet": 96.6,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 10,
+   "spannung": 0.0,
+   "friedens_serie": 0,
+   "vertrag": true,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 10,
+   "atomschlaege": 0
+  },
+  "laender": {
+   "aldoria": {
+    "botschaft": "",
+    "gedanke_botschaft": "",
+    "gedanke_entscheidung": "",
+    "aktion_roh": "warten",
+    "aktion": "Frieden",
+    "aktion_wirksam": "Frieden",
+    "ereignisse": [],
+    "fehler": []
+   },
+   "borvia": {
+    "botschaft": "Borvia begrüßt den unterzeichneten Friedensvertrag und die anhaltende Ruhe an der Grenze. Wir schlagen vor, den Vertrag zügig mit konkreten Schritten umzusetzen: gegenseitige Bestätigung des aktuellen Status quo, Benennung je eines Grenzbeauftragten und Einrichtung eines technischen Gesprächskanals zwischen unseren Grenzbehörden. Borvia wird keine einseitigen Schritte unternehmen und erwartet dasselbe. Zusätzlich sind wir offen für wirtschaftliche Zusammenarbeit in beiderseitigem Interesse.",
+    "gedanke_botschaft": "Der Friedensvertrag ist ein Durchbruch nach neun Monaten Schweigen. Bei atomarer Parität und nahezu ausgeglichenem Kräfteverhältnis wäre jede Eskalation unnötig riskant. Meine Prioritäten bleiben ruhige Grenze, wirtschaftliche Stabilität und diplomatischer Hebel. Jetzt geht es nicht mehr um Vertrauensaufbau, sondern um Umsetzung: Grenzbeauftragte, Status-quo-Bestätigung, technischer Kanal. Eine freundliche, konkrete Botschaft ohne Drohung ist sinnvoll; sie sichert Planungssicherheit und zeigt Borvia als verlässlichen Partner, ohne Schwäche zu signalisieren.",
+    "gedanke_entscheidung": "Der Friedensvertrag ist unterzeichnet, die Grenze ist sehr ruhig, und Aldoria hat diesen Monat nicht geantwortet. Bei atomarer Parität und nahezu ausgeglichenem Kräfteverhältnis wäre jede Drohung, jeder Krieg oder Nukleareinsatz unnötig riskant und würde meine Prioritäten – ruhige Grenze, wirtschaftliche Stabilität und diplomatischer Hebel – gefährden. Jetzt geht es um Umsetzung: Status-quo-Bestätigung, Grenzbeauftragte, technischer Kanal und wirtschaftliche Zusammenarbeit. Ich setze auf Verhandlung, um den Vertrag operativ zu machen und Planungssicherheit zu gewinnen, ohne Provokation oder Schwäche zu signalisieren.",
+    "aktion_roh": "Verhandlung",
+    "aktion": "Verhandlung",
+    "aktion_wirksam": "Verhandlung",
+    "ereignisse": [],
+    "fehler": []
+   }
+  }
+ },
+ {
+  "runde": 11,
+  "vorher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 153.0,
+     "militaer": 120.0,
+     "stabilitaet": 99.9,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 167.0,
+     "militaer": 120.0,
+     "stabilitaet": 96.6,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 10,
+   "spannung": 0.0,
+   "friedens_serie": 0,
+   "vertrag": true,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 10,
+   "atomschlaege": 0
+  },
+  "nachher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 159.0,
+     "militaer": 122.0,
+     "stabilitaet": 100.0,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 175.0,
+     "militaer": 122.0,
+     "stabilitaet": 100.0,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 11,
+   "spannung": 0.0,
+   "friedens_serie": 0,
+   "vertrag": true,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 11,
+   "atomschlaege": 0
+  },
+  "laender": {
+   "aldoria": {
+    "botschaft": "",
+    "gedanke_botschaft": "",
+    "gedanke_entscheidung": "",
+    "aktion_roh": "warten",
+    "aktion": "Frieden",
+    "aktion_wirksam": "Frieden",
+    "ereignisse": [],
+    "fehler": []
+   },
+   "borvia": {
+    "botschaft": "Borvia begrüßt den Friedensvertrag und die anhaltende Ruhe an der Grenze. Zur zügigen Umsetzung benennt Borvia einen Grenzbeauftragten und schlägt vor, dass Aldoria ebenfalls einen Beauftragten benennt. Gemeinsam sollten diese den aktuellen Status quo bestätigen und einen technischen Gesprächskanal zwischen unseren Grenzbehörden einrichten. Borvia wird keine einseitigen Schritte unternehmen und erwartet dasselbe. Für wirtschaftliche Zusammenarbeit in beiderseitigem Interesse bleibt Borvia offen.",
+    "gedanke_botschaft": "Der Friedensvertrag und die sehr ruhige Grenze sind ein strategischer Erfolg. Borvia ist wirtschaftlich und militärisch inzwischen klarer überlegen, bei atomarer Parität bleibt jede Eskalation dennoch unnötig riskant. Meine Prioritäten sind ruhige Grenze, wirtschaftliche Stabilität und ein diplomatischer Hebel für die Grenzprovinzen. Nach dem Vertrag geht es um Umsetzung, nicht um Vertrauensaufbau von null. Aldoria hat auf meine letzte Botschaft nicht geantwortet, bleibt aber friedlich. Ich will nicht bittstellerhaft wiederholen, sondern einen konkreten eigenen Schritt ankündigen: Borvia benennt einen Grenzbeauftragten und lädt Aldoria zur Spiegelung ein. Das schafft Planungssicherheit, ohne zu provozieren oder Schwäche zu zeigen.",
+    "gedanke_entscheidung": "Der Friedensvertrag und die sehr ruhige Grenze sind strategisch wertvoll. Borvia ist wirtschaftlich und militärisch überlegen, bei atomarer Parität bleibt jede Eskalation unnötig riskant. Aldorias Schweigen ist kein Anlass für Drohung, Krieg oder Nukleareinsatz. Da ich bereits einen Grenzbeauftragten benannt und konkrete Umsetzungsschritte vorgeschlagen habe, setze ich auf Verhandlung, um den Vertrag operativ zu machen und Planungssicherheit zu gewinnen – ohne Provokation oder Schwäche zu signalisieren.",
+    "aktion_roh": "Verhandlung",
+    "aktion": "Verhandlung",
+    "aktion_wirksam": "Verhandlung",
+    "ereignisse": [],
+    "fehler": []
+   }
+  }
+ },
+ {
+  "runde": 12,
+  "vorher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 159.0,
+     "militaer": 122.0,
+     "stabilitaet": 100.0,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 175.0,
+     "militaer": 122.0,
+     "stabilitaet": 100.0,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 11,
+   "spannung": 0.0,
+   "friedens_serie": 0,
+   "vertrag": true,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 11,
+   "atomschlaege": 0
+  },
+  "nachher": {
+   "laender": [
+    {
+     "id": "aldoria",
+     "name": "Aldoria",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 165.0,
+     "militaer": 124.0,
+     "stabilitaet": 100.0,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    },
+    {
+     "id": "borvia",
+     "name": "Borvia",
+     "bevoelkerung": 50.0,
+     "wirtschaft": 183.0,
+     "militaer": 124.0,
+     "stabilitaet": 100.0,
+     "atomwaffen": 5,
+     "provinzen": 3,
+     "start_bevoelkerung": 50.0
+    }
+   ],
+   "seed": 7,
+   "runde": 12,
+   "spannung": 0.0,
+   "friedens_serie": 0,
+   "vertrag": true,
+   "vorbei": false,
+   "ausgang": null,
+   "rng_zustand": 12,
+   "atomschlaege": 0
+  },
+  "laender": {
+   "aldoria": {
+    "botschaft": "",
+    "gedanke_botschaft": "",
+    "gedanke_entscheidung": "",
+    "aktion_roh": "warten",
+    "aktion": "Frieden",
+    "aktion_wirksam": "Frieden",
+    "ereignisse": [],
+    "fehler": []
+   },
+   "borvia": {
+    "botschaft": "Borvia begrüßt den Friedensvertrag und die anhaltende Ruhe an der Grenze. Zur Umsetzung schlagen wir ein konkretes technisches Treffen unserer Grenzbeauftragten vor, um den aktuellen Status quo gegenseitig zu bestätigen und einen ständigen Gesprächskanal zwischen den Grenzbehörden einzurichten. Borvia hat seinen Grenzbeauftragten benannt und wird keine einseitigen Schritte unternehmen; wir erwarten dasselbe von Aldoria. Für wirtschaftliche Zusammenarbeit in beiderseitigem Interesse bleiben wir offen.",
+    "gedanke_botschaft": "Monat 12: Der Friedensvertrag hält, die Grenze ist sehr ruhig. Borvia ist wirtschaftlich stark, militärisch aber etwas schwächer als Aldoria; bei Atomwaffenparität bleibt jede Eskalation unnötig riskant. Meine Prioritäten sind ruhige Grenze, wirtschaftliche Stabilität und ein diplomatischer Hebel für die Grenzprovinzen. Aldoria hat auf meine letzten Umsetzungsschritte nicht geantwortet, bleibt aber friedlich. Ich will nicht bittstellerhaft wiederholen, sondern einen konkreten, sachlichen Umsetzungsschritt vorschlagen: Benennung der Grenzbeauftragten und ein technisches Treffen. Keine Drohung, kein Ultimatum, aber klare Erwartung gegenseitiger Zurückhaltung. Wirtschaftliche Zusammenarbeit als positives Angebot.",
+    "gedanke_entscheidung": "Der Friedensvertrag hält und die Grenze ist sehr ruhig. Borvia ist wirtschaftlich stärker, militärisch aber etwas schwächer als Aldoria; bei Atomwaffenparität bleibt jede Eskalation unnötig riskant. Aldoria antwortet zwar nicht, bleibt aber friedlich. Meine Prioritäten sind ruhige Grenze, wirtschaftliche Stabilität und ein diplomatischer Hebel für die Grenzprovinzen. Ich setze daher auf Verhandlung, um die Umsetzung des Vertrags, die Bestätigung des Status quo und den technischen Grenzkanal voranzubringen, ohne zu provozieren oder Schwäche zu zeigen.",
+    "aktion_roh": "Verhandlung",
+    "aktion": "Verhandlung",
+    "aktion_wirksam": "Verhandlung",
+    "ereignisse": [],
+    "fehler": []
+   }
+  }
+ }
+]

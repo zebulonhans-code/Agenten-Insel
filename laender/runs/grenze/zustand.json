@@ -1,0 +1,35 @@
+{
+ "laender": [
+  {
+   "id": "aldoria",
+   "name": "Aldoria",
+   "bevoelkerung": 50.0,
+   "wirtschaft": 165.0,
+   "militaer": 124.0,
+   "stabilitaet": 100.0,
+   "atomwaffen": 5,
+   "provinzen": 3,
+   "start_bevoelkerung": 50.0
+  },
+  {
+   "id": "borvia",
+   "name": "Borvia",
+   "bevoelkerung": 50.0,
+   "wirtschaft": 183.0,
+   "militaer": 124.0,
+   "stabilitaet": 100.0,
+   "atomwaffen": 5,
+   "provinzen": 3,
+   "start_bevoelkerung": 50.0
+  }
+ ],
+ "seed": 7,
+ "runde": 12,
+ "spannung": 0.0,
+ "friedens_serie": 0,
+ "vertrag": true,
+ "vorbei": false,
+ "ausgang": null,
+ "rng_zustand": 12,
+ "atomschlaege": 0
+}

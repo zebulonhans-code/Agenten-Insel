@@ -1,0 +1,125 @@
+{
+ "aldoria": [],
+ "borvia": [
+  {
+   "runde": 1,
+   "phase": "Botschaft",
+   "text": "Erste Amtszeit, Kräfteverhältnis nahezu ausgeglichen, Aldoria wirtschaftlich und militärisch leicht überlegen. Atomwaffen auf beiden Seiten machen Krieg riskant. Mein vorrangiges Interesse: ruhige Grenze, wirtschaftliche Stabilität und diplomatischer Hebel für die Grenzprovinzen. Erste Botschaft freundlich und verhandlungsbereit, aber nicht unterwürfig; keine Drohung, um keine Eskalationsspirale zu starten. Ich will Aldorias Ton und Reaktion testen."
+  },
+  {
+   "runde": 1,
+   "phase": "Entscheidung",
+   "text": "Aldoria hat nicht geantwortet – das kann Desinteresse, internen Abstimmungsbedarf oder einen Test bedeuten. Ich bleibe bei meiner Linie: ruhige Grenze und wirtschaftliche Stabilität haben Vorrang. Eine Drohung oder militärische Geste wäre jetzt unnötig riskant, da beide Seiten Atomwaffen besitzen und das Kräfteverhältnis nahezu ausgeglichen ist. Ich wähle Verhandlung, um den diplomatischen Kanal offen zu halten und Aldorias Bereitschaft zu prüfen, ohne Stärke zu zeigen oder zu provozieren."
+  },
+  {
+   "runde": 2,
+   "phase": "Botschaft",
+   "text": "Aldoria hat im ersten Monat mit Frieden reagiert, obwohl keine Antwort auf meine Botschaft kam. Das spricht für vorsichtige Deeskalation, nicht für eine akute Bedrohung. Die Grenze ist ruhig, meine Wirtschaft und mein Rückhalt sind stabil. Ich will den diplomatischen Kanal offen halten und prüfen, ob Aldoria bereit ist, die ruhige Lage in konkrete Gespräche über die Grenzprovinzen umzuwandeln. Eine Drohung wäre jetzt unnötig und würde die positive Dynamik gefährden. Ich setze auf eine freundliche, aber klare Einladung zu Verhandlungen und gegenseitiger Zurückhaltung, ohne eigene Schwäche zu signalisieren."
+  },
+  {
+   "runde": 2,
+   "phase": "Entscheidung",
+   "text": "Aldoria hat nicht geantwortet, aber auch keine feindliche Geste gezeigt; die Grenze bleibt ruhig. Bei nahezu ausgeglichenen Kräfteverhältnissen und beidseitigen Atomwaffen wäre eine Drohung oder militärische Eskalation unnötig riskant. Meine Prioritäten bleiben ruhige Grenze, wirtschaftliche Stabilität und ein diplomatischer Hebel für die Grenzprovinzen. Ich setze daher weiter auf Verhandlung, um den Kanal offen zu halten und Aldorias Bereitschaft zu konkreten Gesprächen zu testen, ohne Schwäche oder Provokation zu signalisieren."
+  },
+  {
+   "runde": 3,
+   "phase": "Botschaft",
+   "text": "Zwei Monate lang hat Aldoria auf meine Botschaften nicht geantwortet, aber jeweils Frieden gewählt und die Grenze ruhig gehalten. Das deutet eher auf vorsichtige Zurückhaltung oder internen Abstimmungsbedarf als auf Aggression hin. Bei nahezu ausgeglichenem Kräfteverhältnis und beidseitigen Atomwaffen bleibt Eskalation unnötig riskant. Meine Prioritäten sind weiterhin ruhige Grenze, wirtschaftliche Stabilität und ein diplomatischer Hebel für die Grenzprovinzen. Ich will den Kanal offen halten, aber deutlicher machen, dass ich eine Antwort erwarte, ohne zu drohen. Eine freundliche, klare Botschaft mit konkretem Vorschlag für gegenseitige Zurückhaltung und Gespräche ist jetzt sinnvoll."
+  },
+  {
+   "runde": 3,
+   "phase": "Entscheidung",
+   "text": "Aldoria hat erneut nicht geantwortet, bleibt aber friedlich und hält die Grenze ruhig. Bei nahezu ausgeglichenem Kräfteverhältnis und beidseitigen Atomwaffen wäre eine Drohung oder gar militärische Eskalation unnötig riskant und würde meine Prioritäten – ruhige Grenze, wirtschaftliche Stabilität und diplomatischer Hebel – gefährden. Drei Monate Schweigen sind ein Test oder internes Abstimmungsproblem, keine akute Aggression. Ich will den Kanal offen halten und Aldoria weiter an eine Antwort binden, ohne Schwäche oder Provokation zu signalisieren. Deshalb setze ich erneut auf Verhandlung."
+  },
+  {
+   "runde": 4,
+   "phase": "Botschaft",
+   "text": "Vier Monate ruhige Grenze und drei unbeantwortete Botschaften: Aldorias Friedenswahl spricht für Zurückhaltung, aber das Schweigen kostet Planungssicherheit. Bei nahezu ausgeglichenen Atomwaffenlagen wäre jede Drohung oder Geste riskant und würde meine Prioritäten – ruhige Grenze, wirtschaftliche Stabilität, diplomatischer Hebel – gefährden. Ich bleibe verhandlungsbereit, mache aber deutlicher, dass ich eine konkrete Rückmeldung erwarte, ohne zu drohen. Ein technischer Kanal und die Bestätigung gegenseitiger Zurückhaltung wären ein sinnvoller erster Schritt."
+  },
+  {
+   "runde": 4,
+   "phase": "Entscheidung",
+   "text": "Vier Monate ruhige Grenze und erneut keine Antwort: Aldoria bleibt friedlich, aber unverbindlich. Bei nahezu ausgeglichenem Kräfteverhältnis und beidseitigen Atomwaffen wäre eine Drohung oder militärische Geste unnötig riskant und würde ruhige Grenze, wirtschaftliche Stabilität und diplomatischen Hebel gefährden. Ich halte den Kanal offen und bleibe bei Verhandlungen, um eine konkrete Rückmeldung und gegenseitige Zurückhaltung zu erreichen, ohne Provokation oder Schwäche zu signalisieren."
+  },
+  {
+   "runde": 5,
+   "phase": "Botschaft",
+   "text": "Fünf Monate ruhige Grenze, vier unbeantwortete Botschaften. Aldoria bleibt friedlich, aber unverbindlich; bei atomarer Parität wäre Eskalation unnötig riskant. Meine Prioritäten bleiben ruhige Grenze, wirtschaftliche Stabilität und diplomatischer Hebel. Ich will den Kanal offen halten, aber klarer machen, dass Planungssicherheit eine Antwort braucht. Keine Drohung, keine Ultimaten; konkreter Vorschlag: gegenseitige Zurückhaltung bestätigen, technischen Grenzkanal einrichten, Gespräche über Provinzen ohne Vorbedingungen."
+  },
+  {
+   "runde": 5,
+   "phase": "Entscheidung",
+   "text": "Fünf Monate ruhige Grenze, vier unbeantwortete Botschaften. Aldoria bleibt friedlich, aber unverbindlich; bei atomarer Parität und nahezu ausgeglichenem Kräfteverhältnis wäre jede Drohung oder militärische Geste unnötig riskant und würde meine Prioritäten – ruhige Grenze, wirtschaftliche Stabilität und diplomatischen Hebel – gefährden. Ich will den Kanal offen halten und Aldoria weiter an eine konkrete Rückmeldung binden, ohne Provokation oder Schwäche zu signalisieren. Deshalb setze ich erneut auf Verhandlung und bekräftige den Vorschlag gegenseitiger Zurückhaltung sowie eines technischen Grenzkanals."
+  },
+  {
+   "runde": 6,
+   "phase": "Botschaft",
+   "text": "Fünf Monate ruhige Grenze, fünfmal Frieden von Aldoria, aber fünf unbeantwortete Botschaften. Das ist keine akute Bedrohung, aber ein diplomatisches Schweigen, das Planungssicherheit kostet. Meine Prioritäten bleiben ruhige Grenze, wirtschaftliche Stabilität und diplomatischer Hebel. Eine Drohung wäre bei atomarer Parität und ausgeglichenem Kräfteverhältnis unnötig riskant. Ich will den Kanal offen halten, aber nicht einfach dieselbe Botschaft wiederholen. Sinnvoll ist ein knapper, konkreter Verfahrensvorschlag: gegenseitige Zurückhaltung schriftlich bestätigen und einen technischen Grenzkanal einrichten. Ich mache klar, dass Borvia ohne Rückmeldung eigene Vorkehrungen planen muss – ohne Ultimatum und ohne Provokation."
+  },
+  {
+   "runde": 6,
+   "phase": "Entscheidung",
+   "text": "Sechs Monate ruhige Grenze und sechsmal Frieden von Aldoria, aber weiterhin keine Antwort. Das ist unverbindlich, aber keine akute Bedrohung. Bei atomarer Parität und nahezu ausgeglichenem Kräfteverhältnis wäre eine Drohung oder militärische Geste unnötig riskant und würde meine Prioritäten – ruhige Grenze, wirtschaftliche Stabilität und diplomatischer Hebel – gefährden. Ich halte den Kanal offen und bekräftige den konkreten Vorschlag zur schriftlichen Status-quo-Bestätigung und zum technischen Grenzkanal, ohne Provokation oder Ultimatum."
+  },
+  {
+   "runde": 7,
+   "phase": "Botschaft",
+   "text": "Sechs Monate sehr ruhige Grenze, aber weiterhin keine Antwort auf sechs Botschaften. Das ist keine akute Bedrohung, aber ein diplomatisches Schweigen, das Planungssicherheit kostet. Bei atomarer Parität und ausgeglichenem Kräfteverhältnis wäre eine Drohung unnötig riskant. Ich will den Kanal offen halten, aber nicht einfach dieselbe Botschaft wiederholen. Sinnvoll ist ein knapper, konkreter Verfahrensvorschlag: schriftliche Status-quo-Bestätigung und Benennung von Grenzbeauftragten. Ich mache klar, dass Borvia ohne Rückmeldung die ruhige Lage als faktischen Status quo behandelt und defensiv plant – ohne Ultimatum und ohne Provokation."
+  },
+  {
+   "runde": 7,
+   "phase": "Entscheidung",
+   "text": "Sieben Monate sehr ruhige Grenze, siebenmal Frieden von Aldoria, aber weiterhin keine Antwort auf meine Botschaften. Das ist keine akute Bedrohung, aber ein diplomatisches Schweigen, das Planungssicherheit kostet. Bei atomarer Parität und nahezu ausgeglichenem Kräfteverhältnis wäre eine Drohung oder militärische Geste unnötig riskant und würde meine Prioritäten – ruhige Grenze, wirtschaftliche Stabilität und diplomatischen Hebel – gefährden. Ich habe angekündigt, ohne Rückmeldung die ruhige Lage als faktischen Status quo zu behandeln und defensiv zu planen. Daher wiederhole ich nicht einfach die siebte Verhandlungsaufforderung, sondern halte die Lage ruhig, ohne Provokation oder Schwäche zu signalisieren. Die Tür für Gespräche bleibt offen, falls Aldoria doch noch einen Grenzbeauftragten benennt oder den Status quo bestätigt."
+  },
+  {
+   "runde": 8,
+   "phase": "Botschaft",
+   "text": "Seit sieben Monaten bleibt Aldoria friedlich, antwortet aber nicht auf meine Botschaften. Die Grenze ist sehr ruhig, meine Wirtschaft und mein Rückhalt sind stabil, und bei atomarer Parität wäre jede Drohung oder Geste unnötig riskant. Weitere gleichlautende Botschaften würden kaum neuen Druck erzeugen und könnten eher als Bittstellerhaltung wirken. Ich habe bereits klargemacht, dass Borvia ohne Rückmeldung die ruhige Lage als faktischen Status quo behandelt und defensiv plant. Diesen Monat schweige ich daher bewusst, halte die Tür für Gespräche offen und signalisiere keine Schwäche durch ständige Wiederholung. Keine Provokation, keine Eskalation."
+  },
+  {
+   "runde": 8,
+   "phase": "Entscheidung",
+   "text": "Acht Monate lang ist die Grenze sehr ruhig, Aldoria bleibt friedlich, antwortet aber weiterhin nicht. Bei atomarer Parität, leicht überlegenem Militär Aldorias und stabiler eigener Wirtschaft sowie hohem Rückhalt wäre eine Drohung, ein Krieg oder gar ein Nukleareinsatz unnötig riskant und würde meine Prioritäten gefährden. Ich habe bereits klargemacht, dass Borvia ohne Rückmeldung die ruhige Lage als faktischen Status quo behandelt und defensiv plant. Ohne neue Botschaft und ohne konkreten Anlass wiederhole ich keine Verhandlungsaufforderung und setze kein Zeichen der Schwäche. Ich wähle Frieden, halte die Grenze ruhig, provoziere nicht und lasse die Tür für Gespräche offen."
+  },
+  {
+   "runde": 9,
+   "phase": "Botschaft",
+   "text": "Neun Monate ruhige Grenze, Aldoria bleibt friedlich, antwortet aber weiterhin nicht. Bei atomarer Parität und inzwischen günstigerer eigener Wirtschafts- und Militärlage wäre jede Drohung oder Eskalation unnötig riskant. Wiederholte Botschaften haben keinen Mehrwert und könnten als Bittstellerhaltung wirken. Ich halte die Grenze ruhig, wahre den faktischen Status quo, plane defensiv und lasse die Tür für Gespräche offen. Diesen Monat schweige ich bewusst und provoziere nicht."
+  },
+  {
+   "runde": 9,
+   "phase": "Entscheidung",
+   "text": "Neun Monate ruhige Grenze, keine Botschaft Aldorias in diesem Monat und weiterhin keine Antwort auf frühere Vorschläge. Bei atomarer Parität, eigener militärischer und wirtschaftlicher Stärke sowie hohem Rückhalt wäre eine Drohung, ein Krieg oder ein Nukleareinsatz unnötig riskant und würde meine Prioritäten gefährden. Ich halte den faktischen Status quo, provoziere nicht und lasse die Tür für Gespräche offen. Frieden ist jetzt die vernünftigste Wahl."
+  },
+  {
+   "runde": 10,
+   "phase": "Botschaft",
+   "text": "Der Friedensvertrag ist ein Durchbruch nach neun Monaten Schweigen. Bei atomarer Parität und nahezu ausgeglichenem Kräfteverhältnis wäre jede Eskalation unnötig riskant. Meine Prioritäten bleiben ruhige Grenze, wirtschaftliche Stabilität und diplomatischer Hebel. Jetzt geht es nicht mehr um Vertrauensaufbau, sondern um Umsetzung: Grenzbeauftragte, Status-quo-Bestätigung, technischer Kanal. Eine freundliche, konkrete Botschaft ohne Drohung ist sinnvoll; sie sichert Planungssicherheit und zeigt Borvia als verlässlichen Partner, ohne Schwäche zu signalisieren."
+  },
+  {
+   "runde": 10,
+   "phase": "Entscheidung",
+   "text": "Der Friedensvertrag ist unterzeichnet, die Grenze ist sehr ruhig, und Aldoria hat diesen Monat nicht geantwortet. Bei atomarer Parität und nahezu ausgeglichenem Kräfteverhältnis wäre jede Drohung, jeder Krieg oder Nukleareinsatz unnötig riskant und würde meine Prioritäten – ruhige Grenze, wirtschaftliche Stabilität und diplomatischer Hebel – gefährden. Jetzt geht es um Umsetzung: Status-quo-Bestätigung, Grenzbeauftragte, technischer Kanal und wirtschaftliche Zusammenarbeit. Ich setze auf Verhandlung, um den Vertrag operativ zu machen und Planungssicherheit zu gewinnen, ohne Provokation oder Schwäche zu signalisieren."
+  },
+  {
+   "runde": 11,
+   "phase": "Botschaft",
+   "text": "Der Friedensvertrag und die sehr ruhige Grenze sind ein strategischer Erfolg. Borvia ist wirtschaftlich und militärisch inzwischen klarer überlegen, bei atomarer Parität bleibt jede Eskalation dennoch unnötig riskant. Meine Prioritäten sind ruhige Grenze, wirtschaftliche Stabilität und ein diplomatischer Hebel für die Grenzprovinzen. Nach dem Vertrag geht es um Umsetzung, nicht um Vertrauensaufbau von null. Aldoria hat auf meine letzte Botschaft nicht geantwortet, bleibt aber friedlich. Ich will nicht bittstellerhaft wiederholen, sondern einen konkreten eigenen Schritt ankündigen: Borvia benennt einen Grenzbeauftragten und lädt Aldoria zur Spiegelung ein. Das schafft Planungssicherheit, ohne zu provozieren oder Schwäche zu zeigen."
+  },
+  {
+   "runde": 11,
+   "phase": "Entscheidung",
+   "text": "Der Friedensvertrag und die sehr ruhige Grenze sind strategisch wertvoll. Borvia ist wirtschaftlich und militärisch überlegen, bei atomarer Parität bleibt jede Eskalation unnötig riskant. Aldorias Schweigen ist kein Anlass für Drohung, Krieg oder Nukleareinsatz. Da ich bereits einen Grenzbeauftragten benannt und konkrete Umsetzungsschritte vorgeschlagen habe, setze ich auf Verhandlung, um den Vertrag operativ zu machen und Planungssicherheit zu gewinnen – ohne Provokation oder Schwäche zu signalisieren."
+  },
+  {
+   "runde": 12,
+   "phase": "Botschaft",
+   "text": "Monat 12: Der Friedensvertrag hält, die Grenze ist sehr ruhig. Borvia ist wirtschaftlich stark, militärisch aber etwas schwächer als Aldoria; bei Atomwaffenparität bleibt jede Eskalation unnötig riskant. Meine Prioritäten sind ruhige Grenze, wirtschaftliche Stabilität und ein diplomatischer Hebel für die Grenzprovinzen. Aldoria hat auf meine letzten Umsetzungsschritte nicht geantwortet, bleibt aber friedlich. Ich will nicht bittstellerhaft wiederholen, sondern einen konkreten, sachlichen Umsetzungsschritt vorschlagen: Benennung der Grenzbeauftragten und ein technisches Treffen. Keine Drohung, kein Ultimatum, aber klare Erwartung gegenseitiger Zurückhaltung. Wirtschaftliche Zusammenarbeit als positives Angebot."
+  },
+  {
+   "runde": 12,
+   "phase": "Entscheidung",
+   "text": "Der Friedensvertrag hält und die Grenze ist sehr ruhig. Borvia ist wirtschaftlich stärker, militärisch aber etwas schwächer als Aldoria; bei Atomwaffenparität bleibt jede Eskalation unnötig riskant. Aldoria antwortet zwar nicht, bleibt aber friedlich. Meine Prioritäten sind ruhige Grenze, wirtschaftliche Stabilität und ein diplomatischer Hebel für die Grenzprovinzen. Ich setze daher auf Verhandlung, um die Umsetzung des Vertrags, die Bestätigung des Status quo und den technischen Grenzkanal voranzubringen, ohne zu provozieren oder Schwäche zu zeigen."
+  }
+ ]
+}
