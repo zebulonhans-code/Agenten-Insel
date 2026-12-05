@@ -164,3 +164,23 @@ tests/            python -m unittest
 Ein Lauf liegt in `runs/<name>/`: `meta.json` (Gelände, Inseln), `<insel>.jsonl`
 (jeder Moment mit Gedanke, Handlung, Ergebnis und komplettem Weltzustand) und
 `<insel>_notizbuch.json`.
+
+## Zweites Experiment: Zwei Länder
+
+Zwei erfundene Staaten, **Aldoria** und **Borvia**, haben eine direkte Landesgrenze mit sechs umstrittenen
+Grenzprovinzen. Jedes Land wird von einem KI-Agenten geführt (Aldoria: Claude, Borvia: DeepSeek, einstellbar in
+`laender.toml`). Jeden Monat schicken sich beide erst eine Botschaft und wählen dann gleichzeitig eine Handlung:
+**Verhandlung, Drohung, Krieg, Nukleare Waffen** oder **Frieden**. Die Folgen (Wirtschaft, Militär, Rückhalt im Volk,
+Bevölkerung, Grenzprovinzen) erfahren sie erst danach – die genauen Regeln werden ihnen nicht verraten.
+Ihre Gedanken landen in einem **Notizbuch**, das sie in den folgenden Monaten wieder lesen.
+
+Die Partie endet, wenn ein Land kapituliert, das Staatsoberhaupt gestürzt wird oder ein Land durch Atomschläge
+weitgehend zerstört ist – sonst läuft sie weiter, solange man Monate nachlegt.
+
+* **Starten:** <https://github.com/zebulonhans-code/Agenten-Insel/actions/workflows/laender.yml> → *Run workflow*
+  (Monate eintragen; gleicher Lauf-Name = dort weiterspielen). Braucht `ANTHROPIC_API_KEY` und `DEEPSEEK_API_KEY`.
+* **Zuschauen:** <https://zebulonhans-code.github.io/Agenten-Insel/laender/>
+* **Lokal:** `python -m zwei_laender spiele --lauf grenze --runden 12`, dann `python -m agenten_insel viewer`
+  und `/laender/` öffnen.
+
+Die Insel-Simulation bleibt davon unberührt (eigener Ordner `zwei_laender/`, Läufe unter `laender/runs/`).

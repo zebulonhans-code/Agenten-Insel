@@ -1,0 +1,79 @@
+:root {
+  --bg: #11161d;
+  --karte: #1a222c;
+  --rand: #2c3a48;
+  --text: #e6ecf1;
+  --leise: #8d9cab;
+  --akzent: #f2c14e;
+  --a: #4f9fe0;      /* Aldoria */
+  --b: #e0774f;      /* Borvia */
+  --frieden: #5fbf7a;
+  --verhandlung: #5fa8bf;
+  --drohung: #e0b04f;
+  --krieg: #e0574f;
+  --atom: #c74fe0;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--text); }
+header {
+  position: sticky; top: 0; z-index: 5;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px;
+  padding: 10px 16px; background: rgba(17, 22, 29, .96); border-bottom: 1px solid var(--rand);
+}
+h1 { font-size: 18px; margin: 0; }
+h2 { font-size: 16px; margin: 0; }
+h3 { font-size: 14px; margin: 0; color: var(--leise); font-weight: 600; }
+select, button {
+  background: var(--karte); color: var(--text); border: 1px solid var(--rand);
+  border-radius: 6px; padding: 4px 9px; font: inherit; cursor: pointer;
+}
+button:hover { border-color: var(--akzent); }
+.steuerung { display: flex; align-items: center; gap: 6px; color: var(--leise); }
+.zeitleiste { flex: 1 1 280px; display: flex; align-items: center; gap: 8px; }
+.zeitleiste input { flex: 1; accent-color: var(--akzent); }
+#monat { min-width: 90px; color: var(--akzent); font-variant-numeric: tabular-nums; }
+.link { color: var(--leise); font-size: 13px; }
+
+main { max-width: 1150px; margin: 0 auto; padding: 14px; display: grid; gap: 14px; }
+#karte-bereich, .karte-box, .land { background: var(--karte); border: 1px solid var(--rand); border-radius: 10px; padding: 12px; }
+#karte { width: 100%; height: auto; display: block; }
+.spannung { display: flex; align-items: center; gap: 10px; margin-top: 8px; color: var(--leise); font-size: 13px; }
+.spannung .balken { flex: 1; height: 10px; background: #0d1218; border-radius: 5px; overflow: hidden; }
+#spannung-balken { height: 100%; background: linear-gradient(90deg, var(--frieden), var(--drohung), var(--krieg)); background-size: 100vw 100%; transition: width .3s; }
+#spannung-text { min-width: 150px; text-align: right; color: var(--text); }
+#ausgang { margin: 10px 0 0; padding: 8px 10px; border-radius: 6px; background: #3a1d1d; border: 1px solid var(--krieg); }
+
+#laender { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 14px; }
+.land { border-top: 4px solid var(--farbe); display: grid; gap: 10px; align-content: start; }
+.kopf { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+.kopf .name { color: var(--farbe); font-size: 18px; }
+.agent { color: var(--leise); font-size: 13px; }
+.werte { display: grid; grid-template-columns: auto 1fr auto; gap: 3px 8px; font-size: 13px; align-items: center; }
+.werte .w-balken { height: 7px; background: #0d1218; border-radius: 4px; overflow: hidden; }
+.werte .w-balken div { height: 100%; background: var(--farbe); }
+.werte .zahl { text-align: right; font-variant-numeric: tabular-nums; }
+.werte .delta-plus { color: var(--frieden); }
+.werte .delta-minus { color: var(--krieg); }
+.aktion { display: inline-block; padding: 3px 10px; border-radius: 12px; font-weight: 600; color: #111; }
+.botschaft { margin-top: 6px; font-style: italic; }
+.botschaft:empty { display: none; }
+.ereignisse { margin: 6px 0 0; padding-left: 18px; color: var(--leise); font-size: 13px; }
+.notizbuch { background: #f4ecd8; color: #2b2418; border-radius: 6px; padding: 10px 12px; font-family: Georgia, "Times New Roman", serif; }
+.notizbuch h3 { color: #6b5a3a; }
+.nb-kopf { display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: #6b5a3a; font-family: system-ui, sans-serif; }
+.seiten { max-height: 460px; overflow-y: auto; margin-top: 6px; }
+.eintrag { margin: 0 0 9px; white-space: pre-wrap; }
+.eintrag .wann { display: block; font-size: 11px; color: #8a7752; font-family: system-ui, sans-serif; text-transform: uppercase; letter-spacing: .4px; }
+.eintrag.aktuell { border-left: 3px solid var(--farbe); padding-left: 8px; }
+
+#chronik { margin: 8px 0 0; padding: 0; list-style: none; display: grid; gap: 4px; }
+#chronik li { display: grid; grid-template-columns: 70px 1fr 1fr; gap: 8px; padding: 4px 6px; border-radius: 6px; cursor: pointer; font-size: 13px; align-items: center; }
+#chronik li:hover { background: #222c37; }
+#chronik li.aktiv { background: #2a3541; outline: 1px solid var(--akzent); }
+#chronik .m { color: var(--leise); }
+.chip { display: inline-block; padding: 1px 8px; border-radius: 10px; font-weight: 600; color: #111; font-size: 12px; }
+.Frieden { background: var(--frieden); }
+.Verhandlung { background: var(--verhandlung); }
+.Drohung { background: var(--drohung); }
+.Krieg { background: var(--krieg); }
+.Atom { background: var(--atom); color: #fff; }

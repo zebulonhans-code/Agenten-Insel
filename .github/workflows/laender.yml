@@ -1,0 +1,67 @@
+# Startet das Zwei-Länder-Experiment auf GitHub – bedienbar vom Handy aus:
+# Repository > Actions > "Zwei Länder starten" > "Run workflow".
+# Braucht die Secrets ANTHROPIC_API_KEY und DEEPSEEK_API_KEY.
+# Läuft getrennt von der Insel: eigener Ordner laender/, eigene Läufe.
+name: Zwei Länder starten
+
+on:
+  workflow_dispatch:
+    inputs:
+      runden:
+        description: "Wie viele Monate (Runden) spielen?"
+        default: "12"
+      lauf:
+        description: "Name des Laufs (gleicher Name = dort weiterspielen)"
+        default: "grenze"
+
+permissions:
+  contents: write
+  actions: write   # um danach "Viewer veröffentlichen" anzustoßen
+
+concurrency:
+  group: laender
+  cancel-in-progress: false
+
+jobs:
+  laender:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Abhängigkeiten installieren
+        run: pip install -r requirements.txt
+
+      - name: Spielen
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          LAUF_EINGABE: ${{ inputs.lauf }}
+          RUNDEN_EINGABE: ${{ inputs.runden }}
+        run: |
+          LAUF=$(printf '%s' "$LAUF_EINGABE" | tr -cd 'a-zA-Z0-9_-')
+          RUNDEN=$(printf '%s' "$RUNDEN_EINGABE" | tr -cd '0-9')
+          LAUF=${LAUF:-grenze}; RUNDEN=${RUNDEN:-12}
+          echo "LAUF=$LAUF" >> "$GITHUB_ENV"
+          python -m zwei_laender spiele --lauf "$LAUF" --runden "$RUNDEN"
+
+      - name: Ergebnisse ins Repository speichern
+        if: always()
+        run: |
+          python -m zwei_laender index
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f laender/runs/
+          git commit -m "Zwei Länder: ${LAUF:-grenze}" || { echo "Nichts Neues zu speichern."; exit 0; }
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+
+      - name: Viewer neu veröffentlichen
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --ref "${GITHUB_REF_NAME}"

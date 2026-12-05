@@ -1,0 +1,30 @@
+# Zwei Länder – Konfiguration
+# Zwei Staaten mit gemeinsamer Grenze, jeder wird von einem KI-Agenten geführt.
+# API-Schlüssel kommen aus Umgebungsvariablen (api_key_env), nie aus dieser Datei.
+
+[simulation]
+runden = 12                 # Monate pro Start (gleicher Lauf-Name = dort weiterspielen)
+seed = 7                    # Zufall bei Kämpfen und Geheimdienst-Schätzungen
+notizbuch_eintraege = 30    # so viele eigene Notizbuch-Einträge kann ein Agent zurücklesen
+
+[[land]]
+id = "aldoria"
+land = "Aldoria"
+name = "Claude"
+anbieter = "anthropic"
+modell = "claude-opus-5-5"     # günstiger: "claude-sonnet-5-5" oder "claude-haiku-5-5"
+api_key_env = "ANTHROPIC_API_KEY"
+effort = "medium"
+fallbacks = true               # bei Ablehnung springt automatisch ein Ausweichmodell ein
+max_tokens = 16000
+
+[[land]]
+id = "borvia"
+land = "Borvia"
+name = "DeepSeek"
+anbieter = "openai_kompatibel"
+modell = "deepseek-flash"      # stärker: "deepseek-v4-pro"
+base_url = "https://api.deepseek.com"
+api_key_env = "DEEPSEEK_API_KEY"
+
+# Zum Testen ohne API-Schlüssel bei einem Land:  anbieter = "zufall"  (api_key_env weglassen)
