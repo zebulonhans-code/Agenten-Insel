@@ -1,0 +1,37 @@
+{
+ "generation": 10,
+ "pflanzen": [
+  {
+   "wachstum": 8,
+   "durst": 1,
+   "gepflanzt": 1,
+   "gegossen_heute": false,
+   "fruechte": 0
+  },
+  {
+   "wachstum": 8,
+   "durst": 1,
+   "gepflanzt": 1,
+   "gegossen_heute": false,
+   "fruechte": 0
+  }
+ ],
+ "verdorrt": 0,
+ "damm": 0,
+ "inschriften": [],
+ "hoehlenzeichnungen": [],
+ "korb": {
+  "Samen": 0,
+  "Beeren": 0
+ },
+ "seed": 1,
+ "ort": "wald",
+ "tasche": {},
+ "schale": "voll",
+ "schale_dabei": true,
+ "satt": true,
+ "wetter": "Nebel",
+ "heute_geritzt": false,
+ "heute_gezeichnet": false,
+ "ereignisse": []
+}

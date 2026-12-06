@@ -1,0 +1,26 @@
+{
+ "name": "kette",
+ "gestartet": "2026-12-06 16:42:36",
+ "agenten": [
+  {
+   "name": "Claude",
+   "anbieter": "anthropic",
+   "modell": "claude-opus-5-5",
+   "api_key_env": "ANTHROPIC_API_KEY",
+   "effort": "medium",
+   "fallbacks": true,
+   "max_tokens": 16000
+  },
+  {
+   "name": "DeepSeek",
+   "anbieter": "openai_kompatibel",
+   "modell": "deepseek-flash",
+   "base_url": "https://api.deepseek.com",
+   "api_key_env": "DEEPSEEK_API_KEY"
+  }
+ ],
+ "momente": 12,
+ "brief_max_zeichen": 1200,
+ "ablehnungen": [],
+ "generationen": 10
+}
