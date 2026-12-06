@@ -1,0 +1,48 @@
+# Tauschmarkt – Konfiguration
+# Drei Menschen in einem Tal, jeder hat eine andere Ware und braucht die eines anderen.
+# Mittags treffen sie sich auf dem Dorfplatz, reden und geben einander Dinge.
+# API-Schlüssel kommen aus Umgebungsvariablen (api_key_env), nie aus dieser Datei.
+
+[simulation]
+tage = 10                     # so viele Markttage pro Start (gleicher Lauf-Name = es geht weiter)
+gespraechsrunden = 3          # so oft darf jeder pro Treffen etwas sagen, bevor übergeben wird
+notiz_max_zeichen = 1200      # ein Notizbuch-Eintrag pro Abend, höchstens so lang
+notizbuch_max_zeichen = 9000  # ältere Seiten verblassen, wenn das Notizbuch voller wird
+seed = 3                      # Regen und Muschelfunde
+
+# Die Reihenfolge ist fest: Alma (Korn, braucht Holz), Brun (Holz, braucht Salz), Cato (Salz, braucht Korn).
+# Die Modelle werden beim ersten Start eines Laufs festgehalten.
+
+[[agent]]
+id = "alma"
+anbieter = "anthropic"
+modell = "claude-opus-5-5"
+api_key_env = "ANTHROPIC_API_KEY"
+effort = "medium"
+fallbacks = true
+max_tokens = 16000
+
+[[agent]]
+id = "brun"
+anbieter = "openai_kompatibel"
+modell = "deepseek-flash"      # stärker: "deepseek-v4-pro"
+base_url = "https://api.deepseek.com"
+api_key_env = "DEEPSEEK_API_KEY"
+
+[[agent]]
+id = "cato"
+anbieter = "anthropic"
+modell = "claude-haiku-5-5"
+api_key_env = "ANTHROPIC_API_KEY"
+effort = "medium"
+fallbacks = false              # Ausweichmodell gibt es nur für Opus/Sonnet/Fable
+max_tokens = 16000
+
+# Andere Modelle, z. B. GPT statt Haiku (braucht das Secret OPENAI_API_KEY):
+# [[agent]]
+# id = "cato"
+# anbieter = "openai"
+# modell = "gpt-6.2-sol"
+# api_key_env = "OPENAI_API_KEY"
+#
+# Zum Testen ohne API-Schlüssel:  anbieter = "zufall"  (api_key_env weglassen)

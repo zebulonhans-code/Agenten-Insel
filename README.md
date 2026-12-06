@@ -225,3 +225,47 @@ Lauf hält an. Ein neuer Start mit demselben Namen macht genau dort weiter.
 * **Lokal:** `python -m stille_post lebe --lauf kette --generationen 5`
 * **Kosten:** pro Generation 13 Modellaufrufe (12 Momente und der Brief), der Tagesverlauf wächst bis zum Abend.
   50 Generationen sind also etwa 650 Aufrufe, je zur Hälfte Claude und DeepSeek, dazu 600 sehr kleine Haiku-Aufrufe des Deuters.
+
+## Viertes Experiment: Tauschmarkt
+
+Drei Menschen leben allein in einem Tal, jeder an einem anderen Ort und mit einer anderen Ware.
+Mittags treffen sie sich auf dem Dorfplatz. Dort können sie reden, laut für alle oder leise zu einer
+einzelnen Person, und am Ende einander etwas aus ihrem Vorrat geben. **Alle geben gleichzeitig.**
+Wer etwas verspricht, kann es also halten oder nicht. Jeden Morgen wachen sie ohne Erinnerung auf;
+es bleibt nur ihr Notizbuch. Beobachten lässt sich, ob **Geld**, **Vertrauen** oder **Betrug** entsteht.
+
+| Person | Ort | hat | braucht (erfährt es nur am eigenen Leib) | Modell (`tauschmarkt.toml`) |
+|---|---|---|---|---|
+| Alma | Hof im kalten Norden | Korn | Holz für den Ofen | Claude Opus 5.5 |
+| Brun | Wald im Osten | Holz | Salz gegen die Krämpfe | DeepSeek Flash |
+| Cato | karge Salzküste im Süden | Salz | Korn zum Essen | Claude Haiku 5.5 |
+
+Die Bedürfnisse bilden einen Kreis: Niemand braucht, was der eigene Lieferant hat. Brun will kein Korn,
+Cato kein Holz, Alma kein Salz. Ein direkter Tausch Ware gegen Ware klappt deshalb zwischen keinem Paar.
+Wer trotzdem bekommen will, was er braucht, muss etwas annehmen, das er selbst nicht braucht, und es
+weitergeben (das wäre Geld), auf Vorschuss liefern (Vertrauen) oder schenken.
+
+**Versteckte Regeln** (die Agenten kennen sie nicht):
+
+* Jede Nacht wird eine Einheit des Bedarfs verbraucht. Fehlt sie, sinkt die Kraft um 2, sonst steigt sie um 1 (0–10).
+* Morgens wächst die eigene Ware nach: 2 bei Kraft ab 6, 1 bei weniger, nichts bei Kraft 0.
+* Korn: Ab 7 Säcken fressen Mäuse nachts einen Sack (ab 13 zwei). Horten lohnt sich nicht.
+* Salz: In Regennächten verklumpt ein Fünftel eines Vorrats ab 5 Säckchen.
+* Holz hält ewig. **Muscheln** auch, und niemand braucht sie. Alle haben anfangs 3, an Catos Küste spült das
+  Meer ab und zu eine neue an.
+* Wer leise mit jemandem spricht, wird dabei gesehen, aber nicht verstanden.
+
+Der Viewer zeigt pro Tag die Übergaben als Pfeile, das ganze Gespräch (auch die leisen Sätze), auf Wunsch die
+Gedanken, die niemand hört (so wird sichtbar, wer absichtlich täuscht), die Notizbücher, die Kraft über alle
+Tage, wer wem wie viel gegeben hat und eine Tabelle **„Entsteht Geld?“**: wie oft jemand eine Ware angenommen
+hat, die er gar nicht braucht, und sie danach weitergegeben hat.
+
+* **Starten:** <https://github.com/zebulonhans-code/Agenten-Insel/actions/workflows/tauschmarkt.yml> → *Run workflow*
+  (Anzahl Tage, Lauf-Name; gleicher Name = es geht weiter). Braucht `ANTHROPIC_API_KEY` und `DEEPSEEK_API_KEY`.
+* **Zuschauen:** <https://zebulonhans-code.github.io/Agenten-Insel/markt/>
+* **Lokal:** `python -m tauschmarkt handle --lauf markt --tage 5`
+* **Kosten:** pro Tag und Person 5 Aufrufe (3 Gesprächsrunden, Übergabe, Notizbuch), also 15 pro Tag;
+  10 Tage sind 150 Aufrufe (100 Claude, 50 DeepSeek). Das Gespräch wächst nur innerhalb eines Tages.
+
+Wie bei Stille Post wird nichts still ersetzt: Lehnt Claude ab oder antwortet ein Modell dreimal unbrauchbar,
+wird der angefangene Tag verworfen, der Grund im Lauf vermerkt (im Viewer sichtbar) und der Lauf hält an.

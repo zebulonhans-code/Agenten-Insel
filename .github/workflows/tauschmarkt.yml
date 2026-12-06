@@ -1,0 +1,68 @@
+# Startet den „Tauschmarkt“ auf GitHub – bedienbar vom Handy aus:
+# Repository > Actions > "Tauschmarkt starten" > "Run workflow".
+# Braucht die Secrets ANTHROPIC_API_KEY und DEEPSEEK_API_KEY (OPENAI_API_KEY nur, wenn in tauschmarkt.toml eingestellt).
+# Läuft getrennt von den anderen Experimenten: eigener Ordner markt/, eigene Läufe.
+name: Tauschmarkt starten
+
+on:
+  workflow_dispatch:
+    inputs:
+      tage:
+        description: "Wie viele Markttage?"
+        default: "10"
+      lauf:
+        description: "Name des Laufs (gleicher Name = es geht dort weiter)"
+        default: "markt"
+
+permissions:
+  contents: write
+  actions: write   # um danach "Viewer veröffentlichen" anzustoßen
+
+concurrency:
+  group: tauschmarkt
+  cancel-in-progress: false
+
+jobs:
+  tauschmarkt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Abhängigkeiten installieren
+        run: pip install -r requirements.txt
+
+      - name: Handeln lassen
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          LAUF_EINGABE: ${{ inputs.lauf }}
+          TAGE_EINGABE: ${{ inputs.tage }}
+        run: |
+          LAUF=$(printf '%s' "$LAUF_EINGABE" | tr -cd 'a-zA-Z0-9_-')
+          TAGE=$(printf '%s' "$TAGE_EINGABE" | tr -cd '0-9')
+          LAUF=${LAUF:-markt}; TAGE=${TAGE:-10}
+          echo "LAUF=$LAUF" >> "$GITHUB_ENV"
+          python -m tauschmarkt handle --lauf "$LAUF" --tage "$TAGE"
+
+      - name: Ergebnisse ins Repository speichern
+        if: always()
+        run: |
+          python -m tauschmarkt index
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f markt/runs/
+          git commit -m "Tauschmarkt: ${LAUF:-markt}" || { echo "Nichts Neues zu speichern."; exit 0; }
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+
+      - name: Viewer neu veröffentlichen
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --ref "${GITHUB_REF_NAME}"

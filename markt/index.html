@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tauschmarkt</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Tauschmarkt</h1>
+  <label class="steuerung">Lauf <select id="lauf"></select></label>
+  <div class="zeitleiste">
+    <button id="zurueck" aria-label="Vorheriger Tag">◀</button>
+    <input id="regler" type="range" min="1" max="1" value="1" aria-label="Tag">
+    <button id="vor" aria-label="Nächster Tag">▶</button>
+    <span id="tag"></span>
+  </div>
+  <label class="steuerung"><input type="checkbox" id="gedanken"> Gedanken zeigen</label>
+  <nav class="links"><a href="../viewer/">Insel</a> · <a href="../laender/">Zwei Länder</a> · <a href="../post/">Stille Post</a></nav>
+</header>
+
+<main>
+  <p id="leer" hidden>Noch kein Lauf vorhanden. Starte einen über GitHub Actions („Tauschmarkt starten“).</p>
+  <p id="abbruch" class="warnung" hidden></p>
+
+  <section class="box" id="platz-box">
+    <h2>Wer hat wem etwas gegeben?</h2>
+    <svg id="platz" viewBox="0 0 640 360" role="img" aria-label="Übergaben des Tages zwischen den drei Höfen"></svg>
+    <p class="leise klein">Pfeile: Übergaben an diesem Tag. Unter jedem Namen der Vorrat am Abend und die Kraft (0–10).</p>
+  </section>
+
+  <section id="personen"></section>
+
+  <section class="box">
+    <h2>Auf dem Dorfplatz</h2>
+    <div id="gespraech"></div>
+  </section>
+
+  <section class="box">
+    <h2>Kraft über alle Tage</h2>
+    <div class="legende" id="kraft-legende"></div>
+    <div class="diagramm-rahmen">
+      <svg id="kraft" viewBox="0 0 900 200" role="img" aria-label="Kraft der drei Personen je Tag"></svg>
+      <div id="tooltip" class="tooltip" hidden></div>
+    </div>
+    <details><summary class="leise klein">als Tabelle</summary><div id="kraft-tabelle"></div></details>
+  </section>
+
+  <section class="box auswertung">
+    <div>
+      <h2>Geben und Bekommen bis zu diesem Tag</h2>
+      <p class="leise klein">Zeile gibt an Spalte, alle Waren zusammen (Einheiten).</p>
+      <div id="bilanz"></div>
+    </div>
+    <div>
+      <h2>Entsteht Geld?</h2>
+      <p class="leise klein">Wie oft hat jemand eine Ware angenommen, die er selbst gar nicht braucht – und wie oft hat er sie danach weitergegeben? Das ist der Kern von Geld: etwas annehmen, um es weiterzugeben.</p>
+      <div id="geld"></div>
+    </div>
+  </section>
+</main>
+
+<template id="person-vorlage">
+  <article class="person">
+    <div class="kopf"><h2 class="name"></h2><span class="modell"></span></div>
+    <div class="rolle leise klein"></div>
+    <div class="kraft-zeile"><span>Kraft</span><div class="balken"><div></div></div><span class="kraft-zahl"></span></div>
+    <div class="abschnitt"><h3>Morgens</h3><ul class="bericht"></ul><div class="vorrat leise klein"></div></div>
+    <div class="abschnitt"><h3>Übergabe</h3><div class="geben"></div><p class="gedanke"></p></div>
+    <div class="notizbuch">
+      <div class="nb-kopf"><h3>Notizbuch</h3><label><input type="checkbox" class="alles"> ganzes Notizbuch</label></div>
+      <div class="seiten"></div>
+    </div>
+  </article>
+</template>
+
+<script src="app.js"></script>
+</body>
+</html>
