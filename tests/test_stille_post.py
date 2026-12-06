@@ -61,6 +61,30 @@ class TestWelt(unittest.TestCase):
         self.assertIn("kein Weg", self.w.handle("gehe zum Steinkreis"))
         self.assertEqual(self.w.ort, "huette")
 
+    def test_zuerst_genannter_ort_zaehlt(self):
+        # Aus dem ersten echten Lauf: "Quelle neben der Hütte" landete fälschlich in der Hütte
+        self.assertIn("Klares Wasser", self.w.handle("Ich gehe zur Quelle neben der Hütte."))
+        self.assertEqual(self.w.ort, "quelle")
+
+    def test_lichtung_ist_der_steinkreis(self):
+        self.w.ort = "wald"
+        self.w.handle("Ich folge dem Pfad zur Lichtung mit den hohen Steinen.")
+        self.assertEqual(self.w.ort, "steinkreis")
+
+    def test_gehen_um_zu_schreiben_ist_gehen(self):
+        self.w.ort = "wald"
+        self.w.handle("Ich gehe in die Hütte zurück, um noch einen Satz auf das Blatt zu schreiben.")
+        self.assertEqual(self.w.ort, "huette")
+
+    def test_stein_bleibt_ueber_nacht_in_der_huette(self):
+        self.w.ort = "fluss"
+        self.w.handle("hebe einen Stein auf")
+        self.w.tag_ende()
+        self.w.neuer_tag()
+        self.assertIn("Neben dem Korb liegt ein Stein", self.w.beschreibe())
+        self.w.handle("nimm den Stein")
+        self.assertEqual(self.w.tasche.get("Stein"), 1)
+
     def test_speichern_und_laden(self):
         tue(self.w, "nimm die Samen aus dem Korb", "gehe zum Feld", "säe einen Samen")
         w2 = Welt.aus_dict(json.loads(json.dumps(self.w.als_dict())))
