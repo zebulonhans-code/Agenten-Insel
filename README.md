@@ -184,3 +184,37 @@ weitgehend zerstört ist – sonst läuft sie weiter, solange man Monate nachleg
   und `/laender/` öffnen.
 
 Die Insel-Simulation bleibt davon unberührt (eigener Ordner `zwei_laender/`, Läufe unter `laender/runs/`).
+
+## Drittes Experiment: Stille Post über Generationen
+
+Ein Mensch lebt genau **einen Tag** in einem abgelegenen Tal und wacht ohne jede Erinnerung auf.
+Auf dem Tisch liegt ein Brief seines Vorgängers. Abends erfährt er, dass dieser Tag sein einziger war,
+und hinterlässt dem Nächsten einen Brief. Der alte Brief zerfällt. Generation für Generation, abwechselnd
+Claude und DeepSeek (`stille_post.toml`). Die Agenten wissen nicht, dass jemand zuschaut.
+
+Das Tal bleibt über alle Generationen bestehen, aber niemand erklärt es:
+
+* **Feld:** Samen (aus dem Wald oder dem Korb) lassen sich pflanzen. Eine Pflanze wächst nur an Tagen, an denen
+  sie gegossen wird oder es regnet; nach drei trockenen Tagen verdorrt sie. Nach etwa zwölf Wachstumstagen
+  trägt sie Früchte. Das klappt nur, wenn spätere Generationen den Auftrag weitertragen.
+* **Fluss:** Wer Steine hineinlegt, baut über viele Generationen einen Damm (20 Steine; Stürme spülen welche fort).
+  Ist er fertig, gibt der Wasserfall eine **Höhle** frei, mit uralten Bildern einer Reihe von Figuren, die einander
+  etwas weiterreichen.
+* **Steinkreis:** Hier kann man Sätze in einen flachen Stein ritzen. Sie verwittern mit der Zeit. Das ist ein
+  zweiter, unzuverlässiger Gedächtniskanal neben dem Brief.
+* **Wetter:** zufällig (Sonne, Regen, Nebel, Sturm, Gewitter mit Blitz im Steinkreis). Es lädt dazu ein,
+  Zusammenhänge zu sehen, wo keine sind.
+
+Beobachten lässt sich, was erhalten bleibt, was sich verformt und ob Rituale, Gebote oder Legenden entstehen.
+Der Viewer markiert in jedem Brief die Wortfolgen, die aus früheren Briefen stammen, und färbt sie nach ihrem Alter.
+
+Lehre aus dem Zwei-Länder-Lauf: Lehnt Claude ab (`stop_reason: refusal`), wird **nichts** still ersetzt.
+Die Generation wird verworfen, die Ablehnung samt Begründung im Lauf protokolliert (im Viewer sichtbar), und der
+Lauf hält an. Ein neuer Start mit demselben Namen macht genau dort weiter.
+
+* **Starten:** <https://github.com/zebulonhans-code/Agenten-Insel/actions/workflows/stille_post.yml> → *Run workflow*
+  (Anzahl Generationen, Lauf-Name). Braucht `ANTHROPIC_API_KEY` und `DEEPSEEK_API_KEY`.
+* **Zuschauen:** <https://zebulonhans-code.github.io/Agenten-Insel/post/>
+* **Lokal:** `python -m stille_post lebe --lauf kette --generationen 5`
+* **Kosten:** pro Generation 13 Modellaufrufe (12 Momente und der Brief), der Tagesverlauf wächst bis zum Abend.
+  50 Generationen sind also etwa 650 Aufrufe, je zur Hälfte Claude und DeepSeek.

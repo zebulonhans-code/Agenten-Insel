@@ -1,0 +1,67 @@
+# Startet „Stille Post über Generationen“ auf GitHub – bedienbar vom Handy aus:
+# Repository > Actions > "Stille Post starten" > "Run workflow".
+# Braucht die Secrets ANTHROPIC_API_KEY und DEEPSEEK_API_KEY.
+# Läuft getrennt von Insel und Zwei Ländern: eigener Ordner post/, eigene Läufe.
+name: Stille Post starten
+
+on:
+  workflow_dispatch:
+    inputs:
+      generationen:
+        description: "Wie viele Generationen (Tage) leben lassen?"
+        default: "10"
+      lauf:
+        description: "Name des Laufs (gleicher Name = Kette geht weiter)"
+        default: "kette"
+
+permissions:
+  contents: write
+  actions: write   # um danach "Viewer veröffentlichen" anzustoßen
+
+concurrency:
+  group: stille-post
+  cancel-in-progress: false
+
+jobs:
+  stille-post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Abhängigkeiten installieren
+        run: pip install -r requirements.txt
+
+      - name: Leben lassen
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          LAUF_EINGABE: ${{ inputs.lauf }}
+          GEN_EINGABE: ${{ inputs.generationen }}
+        run: |
+          LAUF=$(printf '%s' "$LAUF_EINGABE" | tr -cd 'a-zA-Z0-9_-')
+          GEN=$(printf '%s' "$GEN_EINGABE" | tr -cd '0-9')
+          LAUF=${LAUF:-kette}; GEN=${GEN:-10}
+          echo "LAUF=$LAUF" >> "$GITHUB_ENV"
+          python -m stille_post lebe --lauf "$LAUF" --generationen "$GEN"
+
+      - name: Ergebnisse ins Repository speichern
+        if: always()
+        run: |
+          python -m stille_post index
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f post/runs/
+          git commit -m "Stille Post: ${LAUF:-kette}" || { echo "Nichts Neues zu speichern."; exit 0; }
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+
+      - name: Viewer neu veröffentlichen
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --ref "${GITHUB_REF_NAME}"
