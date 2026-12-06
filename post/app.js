@@ -235,6 +235,11 @@ function zeigeTag(g) {
     li.append(el("div", { class: "m" }, `Moment ${s.moment} · ${s.ort}`));
     li.append(el("div", { class: "aktion" }, s.aktion));
     if (s.absicht) li.append(el("div", { class: "absicht" }, s.absicht));
+    if (s.befehl) {
+      const b = s.befehl;
+      const teile = [b.befehl, b.ort !== "keiner" ? "→ " + b.ort : "", b.ding !== "keins" ? b.ding : "", b.text ? `»${b.text}«` : ""];
+      li.append(el("div", { class: "befehl" }, "verstanden als: " + teile.filter(Boolean).join(" ")));
+    }
     const erg = el("div", { class: "ergebnis" + (/^Du versuchst es\. Nichts/.test(s.ergebnis) ? " nichts" : "") });
     const zeilen = s.ergebnis.split("\n");
     if (zeilen.length > 2) {

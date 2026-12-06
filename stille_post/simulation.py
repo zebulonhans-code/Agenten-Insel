@@ -21,6 +21,7 @@ from pathlib import Path
 from agenten_insel.modelle import Gespraech, ModellFehler, neues_gespraech
 from agenten_insel.simulation import lies_antwort
 
+from .deuter import neuer_deuter
 from .welt import ORTE, Welt
 
 # --------------------------------------------------------------------------
@@ -196,6 +197,9 @@ class Kette:
                 "brief_max_zeichen": int(self.sim.get("brief_max_zeichen", 1200)),
                 "ablehnungen": [],
             }
+        # Der Deuter kann sich zwischen Starts ändern (z. B. erst Schlagwörter, dann Haiku)
+        self.meta["deuter"] = config.get("deuter") or {"anbieter": "schluesselwoerter"}
+        self._deuter = None
         self.momente = int(self.meta["momente"])
         self.max_zeichen = int(self.meta["brief_max_zeichen"])
         self.abbruch: str | None = None
@@ -212,7 +216,32 @@ class Kette:
         return agenten[(nr - 1) % len(agenten)]
 
     def fehlende_schluessel(self) -> list[str]:
-        return [a["name"] for a in self.meta["agenten"] if a.get("api_key_env") and not os.environ.get(a["api_key_env"])]
+        alle = self.meta["agenten"] + [{"name": "Deuter", **self.meta["deuter"]}]
+        return [a["name"] for a in alle if a.get("api_key_env") and not os.environ.get(a["api_key_env"])]
+
+    @property
+    def deuter(self):
+        if self._deuter is None and self.meta["deuter"].get("anbieter") not in (None, "schluesselwoerter"):
+            self._deuter = neuer_deuter(self.meta["deuter"])
+        return self._deuter
+
+    def _verstehe(self, aktion: str, nr: int, moment: int) -> tuple[str, dict | None]:
+        """Satz des Agenten -> Ergebnis in der Welt. Ohne Deuter: Schlagwort-Parser."""
+        if not self.deuter:
+            return self.welt.handle(aktion), None
+        letzter = None
+        for versuch in range(4):
+            try:
+                befehl = self.deuter.deute(self.welt, aktion)
+                return self.welt.fuehre_aus(befehl), befehl
+            except ModellFehler as e:
+                letzter = e
+                print(f"  Generation {nr}, Moment {moment}: {e}", flush=True)
+                if getattr(e, "ablehnung", False):
+                    break
+                time.sleep(min(60, 5 * (versuch + 1)) if e.ueberlastet else 1)
+        art = "Ablehnung" if getattr(letzter, "ablehnung", False) else "Fehler"
+        raise Abbruch(f"Generation {nr}, Moment {moment}: {art} des Deuters – {letzter}")
 
     # ------------------------------------------------------------------ Eine Generation
     def _frage(self, g: Gespraech, text: str, nr: int, moment: int | str, pruefe) -> dict:
@@ -268,11 +297,11 @@ class Kette:
                 antwort = self._frage(g, text, nr, m, pruefe_aktion)
                 aktion = str(antwort["aktion"]).strip()[:400]
                 ort = self.welt.ort
-                ergebnis = self.welt.handle(aktion)
+                ergebnis, befehl = self._verstehe(aktion, nr, m)
                 if m == self.momente // 2 and not self.welt.satt:
                     ergebnis += "\nDein Magen knurrt."
                 schritte.append({"moment": m, "ort": ORTE[ort], "absicht": antwort.get("absicht"),
-                                 "aktion": aktion, "ergebnis": ergebnis, "roh": antwort.get("_roh")})
+                                 "aktion": aktion, "befehl": befehl, "ergebnis": ergebnis, "roh": antwort.get("_roh")})
                 if m < self.momente:
                     zeit = "früher Morgen" if m + 1 <= self.momente // 4 else "Mittag" if m + 1 <= self.momente // 2 \
                         else "Nachmittag" if m + 1 < self.momente else "die Sonne steht schon tief"

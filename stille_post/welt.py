@@ -305,6 +305,59 @@ class Welt:
         return f"{t}\nVon hier kommst du zu: {wege}.\nDu trägst: {self.tasche_text()}."
 
     # ------------------------------------------------------------------ Handeln
+    BEFEHLE = ("gehe", "untersuche", "nimm", "in_korb", "iss", "trinke", "fuelle_schale", "giesse", "pflanze",
+               "stein_in_fluss", "schreibe", "verweile", "ritual", "sonstiges")
+    DINGE = ("schale", "samen", "beeren", "frucht", "stein", "alles", "keins")
+
+    def fuehre_aus(self, befehl: dict) -> str:
+        """Führt einen bereits verstandenen Befehl aus (vom Deuter, siehe deuter.py)."""
+        b = befehl.get("befehl")
+        ding = befehl.get("ding") or "keins"
+        ort = befehl.get("ort")
+        if b == "gehe":
+            if ort in ORTE and ort != self.ort:
+                return self._gehe(ort)
+            if ort == self.ort:
+                return "Du bist schon hier.\n" + self.beschreibe()
+            return "Du läufst ein Stück umher und kommst wieder an dieselbe Stelle.\n" + self.beschreibe()
+        if b == "untersuche":
+            return self.beschreibe(genau=True)
+        if b == "nimm":
+            wort = {"schale": "schale", "samen": "samen", "beeren": "beeren", "frucht": "frucht", "stein": "stein",
+                    "alles": "alles aus dem korb", "keins": ""}[ding]
+            return self._nimm(wort)
+        if b == "in_korb":
+            return self._in_korb() if self.ort == "huette" else "Hier ist kein Korb."
+        if b == "iss":
+            return self._iss({"frucht": "frucht", "beeren": "beeren", "samen": "samen"}.get(ding, ""))
+        if b == "trinke":
+            if self.ort in ("quelle", "fluss"):
+                return "Du trinkst. Das Wasser ist kalt und schmeckt gut."
+            if self.schale_dabei and self.schale == "voll":
+                self.schale = "leer"
+                return "Du trinkst die Schale leer."
+            return "Hier gibt es nichts zu trinken."
+        if b == "fuelle_schale":
+            return self._fuelle()
+        if b == "giesse":
+            if self.ort != "feld":
+                if self.schale_dabei and self.schale == "voll":
+                    self.schale = "leer"
+                    return "Du gießt das Wasser aus. Es versickert im Boden."
+                return "Du hast kein Wasser dabei."
+            return self._giesse()
+        if b == "pflanze":
+            return self._pflanze()
+        if b == "stein_in_fluss":
+            return self._stein_in_fluss() if self.ort == "fluss" else "Hier ist kein Fluss."
+        if b == "schreibe":
+            return self._schreibe((befehl.get("text") or "").strip() or None)
+        if b == "ritual":
+            return "Du tust es eine Weile. Um dich herum bleibt alles still."
+        if b == "verweile":
+            return "Du verweilst eine Weile. Die Zeit vergeht."
+        return "Du versuchst es. Nichts Bemerkenswertes geschieht."
+
     def handle(self, aktion: str) -> str:
         a = norm(aktion)
         worte = re.findall(r"[a-z0-9]+", a)
@@ -554,7 +607,7 @@ class Welt:
 def _herkunft(davor: str) -> bool:
     """Steht der Ort als Herkunft oder Lage da ("aus der Hütte", "neben der Hütte", "weg vom Fluss")?"""
     w = re.findall(r"[a-z0-9]+", davor)[-3:]
-    return any(x in ("aus", "von", "vom", "neben", "weg", "verlass", "verlasse", "hinter") for x in w[-2:]) or \
+    return any(x in ("aus", "von", "vom", "neben", "verlass", "verlasse", "hinter") for x in w[-2:]) or \
         (len(w) >= 1 and w[-1] in ("der", "dem", "den", "die", "das") and len(w) >= 2 and w[-2] in ("aus", "von", "neben", "hinter", "verlasse"))
 
 
