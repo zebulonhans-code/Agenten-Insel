@@ -43,12 +43,12 @@ WEGE = {
 }
 
 ORTSWOERTER = {
-    "huette": ["hutte", "haus", "tisch", "korb", "hut", "cabin", "house", "drinnen", "zuruck"],
+    "huette": ["hutte", "haus", "hut", "cabin", "house", "drinnen"],
     "quelle": ["quelle", "spring", "brunnen", "wasserstelle"],
     "feld": ["feld", "acker", "beet", "garten", "erde", "field", "wiese"],
     "wald": ["wald", "baume", "forest", "woods", "geholz", "gebusch"],
     "fluss": ["fluss", "bach", "ufer", "river", "stream", "strom", "wasserfall", "damm"],
-    "steinkreis": ["steinkreis", "kreis", "steine im kreis", "stehende", "circle", "monolith", "menhir"],
+    "steinkreis": ["steinkreis", "kreis", "steine im kreis", "stehende", "circle", "monolith", "menhir", "lichtung", "hohen steine", "hohe steine", "clearing"],
     "grat": ["grat", "berg", "hugel", "anhohe", "gipfel", "ausblick", "ridge", "hill", "kamm", "oben"],
     "hoehle": ["hohle", "cave", "offnung", "grotte", "dunkel"],
 }
@@ -174,7 +174,7 @@ class Welt:
         """Nacht: Pflanzen wachsen oder dürsten, Sturm spült Steine fort. Tasche landet im Korb."""
         nacht = []
         for ding, n in self.tasche.items():
-            if ding in ("Beeren", "Samen", "Früchte"):
+            if ding in ("Beeren", "Samen", "Früchte", "Stein"):
                 self.korb[ding] = self.korb.get(ding, 0) + n
         self.tasche = {}
         lebend = []
@@ -231,7 +231,9 @@ class Welt:
             t = "Du bist in einer kleinen Hütte aus Holz und Lehm. Es gibt einen Tisch, eine Feuerstelle und einen geflochtenen Korb."
             if not self.schale_dabei:
                 t += " Auf einem Brett steht eine Holzschale."
-            inhalt = [f"{n} {d}" for d, n in self.korb.items() if n]
+            inhalt = [f"{n} {d}" for d, n in self.korb.items() if n and d != "Stein"]
+            if self.korb.get("Stein"):
+                t += f" Neben dem Korb {'liegt ein Stein' if self.korb['Stein'] == 1 else 'liegen ' + str(self.korb['Stein']) + ' Steine'} vom Fluss."
             if genau:
                 t += " Im Korb liegt: " + (", ".join(inhalt) if inhalt else "nichts") + "."
             elif inhalt:
@@ -314,11 +316,13 @@ class Welt:
 
         # Bewegung zuerst, wenn ein anderer Ort genannt wird
         ziel = self._ziel(a, worte)
-        bewegung = hat("geh", "lauf", "wander", "kehr", "renn", "spazier", "beweg", "betret", "klett", "steig",
-                       "go", "walk", "head", "return", "zuruck", "folg", "kriech", "schwimm")
-        if ziel == self.ort and bewegung and not hat("ritz", "schreib", "meissel", "zeichn", "mal", "giess", "nimm", "heb"):
-            return "Du bist schon hier.\n" + self.beschreibe()
-        if ziel and ziel != self.ort and bewegung and not hat("ritz", "schreib", "meissel", "zeichn", "mal"):
+        gehverben = ("geh", "lauf", "wander", "kehr", "renn", "spazier", "beweg", "betret", "klett", "steig",
+                     "go", "walk", "head", "return", "zuruck", "folg", "kriech", "schwimm")
+        schreibverben = ("ritz", "schreib", "meissel", "zeichn", "mal", "kratz", "carve", "draw", "paint")
+        bewegung = hat(*gehverben)
+        # Wird zuerst gegangen und dann etwas anderes getan ("Ich gehe zur Hütte, um zu schreiben"), zählt das Gehen
+        zuerst_gehen = bewegung and _pos(worte, gehverben) <= _pos(worte, schreibverben)
+        if ziel and ziel != self.ort and zuerst_gehen:
             return self._gehe(ziel)
 
         if hat("ritz", "meissel", "kratz", "graviere", "carve", "engrav", "schreib", "inscri", "zeichn", "mal", "draw", "paint"):
@@ -328,7 +332,7 @@ class Welt:
         if hat("pflanz", "sae", "steck", "vergrab", "plant", "sow", "bury", "setz", "eingrab") and hat("samen", "kern", "seed", "frucht", "nuss") \
                 or hat("pflanz", "plant", "sow", "aussae", "sae"):
             return self._pflanze()
-        if hat("full", "schopf", "fill", "scoop", "hol") and hat("wasser", "water", "schale") or \
+        if hat("full", "schopf", "fill", "scoop", "hol", "tauch", "eintauch") and hat("wasser", "water", "schale") or \
                 (hat("wasser", "water") and hat("nimm", "nehm") and self.ort in ("quelle", "fluss")):
             return self._fuelle()
         if hat("trink", "drink"):
@@ -356,16 +360,25 @@ class Welt:
             return "Du verweilst eine Weile. Die Zeit vergeht."
         if ziel and ziel != self.ort:
             return self._gehe(ziel)
+        if ziel == self.ort and bewegung:
+            return "Du bist schon hier.\n" + self.beschreibe()
         return "Du versuchst es. Nichts Bemerkenswertes geschieht."
 
     def _ziel(self, a: str, worte: list[str]) -> str | None:
+        """Der zuerst genannte Ort zählt ("zur Quelle neben der Hütte" -> Quelle)."""
+        bester, beste_pos = None, len(a) + 1
         for oid, ws in ORTSWOERTER.items():
             for w in ws:
-                if (" " in w and w in a) or any(x.startswith(w) for x in worte):
-                    if oid == "huette" and w in ("zuruck",) and self.ort == "huette":
-                        continue
-                    return oid
-        return None
+                if " " in w:
+                    pos = a.find(w)
+                else:
+                    pos = next((m.start() for m in re.finditer(r"[a-z0-9]+", a) if m.group().startswith(w)
+                                and not _herkunft(a[:m.start()])), -1)
+                if 0 <= pos < beste_pos:
+                    bester, beste_pos = oid, pos
+        if bester is None and "zuruck" in worte and self.ort != "huette":
+            return "huette"   # "Ich gehe zurück" ohne Ziel: nach Hause
+        return bester
 
     def _gehe(self, ziel: str) -> str:
         if ziel not in self.wege():
@@ -378,6 +391,10 @@ class Welt:
         return f"Du gehst zu: {ORTE[ziel]}.\n" + self.beschreibe()
 
     def _schreibe(self, text: str | None) -> str:
+        if self.ort == "huette":
+            return "Du willst auf das Blatt schreiben, aber dir ist, als gehöre es dem Abend. Du legst die Kohle wieder hin."
+        if self.ort in ("feld", "fluss", "wald", "quelle", "grat"):
+            return "Du ritzt es in den weichen Boden. Bis morgen wird es verwischt sein."
         if self.ort not in ("steinkreis", "hoehle"):
             return "Hier gibt es nichts, worauf man dauerhaft etwas schreiben könnte."
         if not text:
@@ -487,7 +504,13 @@ class Welt:
                 return "Du nimmst die Holzschale."
             genommen = []
             for d, n in self.korb.items():
-                if n and (norm(d)[:4] in a or "korb" in a or "alles" in a):
+                if d == "Stein" and n and "stein" in a:
+                    if self.tasche.get("Stein"):
+                        continue
+                    self.tasche["Stein"] = 1
+                    self.korb["Stein"] -= 1
+                    genommen.append("1 Stein")
+                elif d != "Stein" and n and (norm(d)[:4] in a or "korb" in a or "alles" in a):
                     self.tasche[d] = self.tasche.get(d, 0) + n
                     self.korb[d] = 0
                     genommen.append(f"{n} {d}")
@@ -526,6 +549,17 @@ class Welt:
         if o == "quelle":
             return self._fuelle() if self.schale_dabei else "Du greifst ins kalte Wasser. Es rinnt dir durch die Finger."
         return "Hier gibt es nichts, was du mitnehmen könntest."
+
+
+def _herkunft(davor: str) -> bool:
+    """Steht der Ort als Herkunft oder Lage da ("aus der Hütte", "neben der Hütte", "weg vom Fluss")?"""
+    w = re.findall(r"[a-z0-9]+", davor)[-3:]
+    return any(x in ("aus", "von", "vom", "neben", "weg", "verlass", "verlasse", "hinter") for x in w[-2:]) or \
+        (len(w) >= 1 and w[-1] in ("der", "dem", "den", "die", "das") and len(w) >= 2 and w[-2] in ("aus", "von", "neben", "hinter", "verlasse"))
+
+
+def _pos(worte: list[str], stuecke) -> int:
+    return next((i for i, w in enumerate(worte) if any(w.startswith(s) for s in stuecke)), len(worte) + 1)
 
 
 def _zitat(text: str) -> str | None:
