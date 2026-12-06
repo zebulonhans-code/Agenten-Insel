@@ -1,0 +1,40 @@
+{
+ "generation": 50,
+ "pflanzen": [],
+ "verdorrt": 5,
+ "damm": 0,
+ "inschriften": [
+  {
+   "text": "Der sechste war hier. Korb und Schale waren leer – Beeren im Wald stillen den Hunger. Schreib deinen Brief, bevor du losgehst.",
+   "generation": 7
+  },
+  {
+   "text": "Der siebte war hier. Sechs Beeren im Korb. Der Grat bleibt.",
+   "generation": 8
+  },
+  {
+   "text": "Der achte kam zu spät. Der Steinkreis ist es wert. Im Korb waren Beeren.",
+   "generation": 10
+  },
+  {
+   "text": "Ich war der dreizehnte. Die Beeren waren gut, der Fluss laut, der Kreis aus sieben Steinen wahr.",
+   "generation": 14
+  }
+ ],
+ "hoehlenzeichnungen": [],
+ "korb": {
+  "Samen": 0,
+  "Beeren": 2,
+  "Stein": 3
+ },
+ "seed": 1,
+ "ort": "wald",
+ "tasche": {},
+ "schale": "leer",
+ "schale_dabei": false,
+ "satt": true,
+ "wetter": "Gewitter",
+ "heute_geritzt": false,
+ "heute_gezeichnet": false,
+ "ereignisse": []
+}
