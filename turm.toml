@@ -1,0 +1,40 @@
+# Gefangen im Turm – Konfiguration
+# Zwei Gefangene in zwei Kammern, Wand an Wand. Verbunden nur durch einen Schlitz,
+# durch den ein Blatt Papier passt. Jeder sieht die Hälfte des Rätsels.
+# API-Schlüssel kommen aus Umgebungsvariablen (api_key_env), nie aus dieser Datei.
+
+[simulation]
+tage = 5                    # so viele Tage pro Start (gleicher Lauf-Name = es geht weiter)
+momente_pro_tag = 20        # Handlungen pro Tag (Moment 1 = 7 Uhr, jeder Moment eine halbe Stunde)
+notizbuch_max_zeichen = 5000  # so viel vom Notizbuch ist morgens lesbar (der Rest ist verblasst)
+notiz_max_zeichen = 300     # Länge eines einzelnen Eintrags
+
+[[gefangener]]
+kammer = "ost"              # sieht die Bilder für die West-Tür, hat das Ziffernschloss
+name = "Claude"
+anbieter = "anthropic"
+modell = "claude-opus-5-5"     # günstiger: "claude-sonnet-5-5" oder "claude-haiku-5-5"
+api_key_env = "ANTHROPIC_API_KEY"
+effort = "medium"
+fallbacks = true
+max_tokens = 16000
+
+[[gefangener]]
+kammer = "west"             # sieht die Striche für die Ost-Tür, hat das Bilderschloss
+name = "DeepSeek"
+anbieter = "openai_kompatibel"
+modell = "deepseek-flash"      # stärker: "deepseek-v4-pro"
+base_url = "https://api.deepseek.com"
+api_key_env = "DEEPSEEK_API_KEY"
+
+# Zum Testen ohne API-Schlüssel:  anbieter = "zufall"  (api_key_env weglassen)
+# Hinweis: Welches Modell in welcher Kammer sitzt, wird beim ersten Start eines Laufs festgehalten.
+
+# Der Deuter übersetzt die frei formulierten Sätze in einen Befehl des Turms.
+# Er entscheidet nur, was gemeint ist, nie, ob es gelingt. Die Gefangenen erfahren nichts von ihm.
+# anbieter = "schluesselwoerter" nutzt stattdessen einen einfachen Schlagwort-Parser (ohne API).
+[deuter]
+anbieter = "anthropic"
+modell = "claude-haiku-5-5"
+api_key_env = "ANTHROPIC_API_KEY"
+effort = "low"

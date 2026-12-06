@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gefangen im Turm</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Gefangen im Turm</h1>
+  <label class="steuerung">Lauf <select id="lauf"></select></label>
+  <div class="zeitleiste">
+    <button id="zurueck" aria-label="Vorheriger Tag">◀</button>
+    <input id="regler" type="range" min="1" max="1" value="1">
+    <button id="vor" aria-label="Nächster Tag">▶</button>
+    <span id="tagname"></span>
+  </div>
+  <nav class="links"><a href="../viewer/">Insel</a> · <a href="../laender/">Zwei Länder</a> · <a href="../post/">Stille Post</a></nav>
+</header>
+
+<main>
+  <p id="leer" hidden>Noch kein Lauf vorhanden. Starte einen über GitHub Actions („Gefangen im Turm starten“).</p>
+  <p id="abbruch" class="warnung" hidden></p>
+  <p id="ausgang" class="erfolg" hidden></p>
+
+  <section class="box">
+    <h2>Fortschritt</h2>
+    <div class="zwei" id="fortschritt"></div>
+    <p class="hinweis">Verraten wird den beiden nichts. Ost sieht über dem Bett die Bilder, die die West-Tür öffnen.
+      West sieht im Tisch die Striche (3 7 1 5), die die Ost-Tür öffnen. Hinter den Türen: je ein Hebel – das Gitter
+      unten öffnet sich nur, wenn beide im selben Moment ziehen.</p>
+  </section>
+
+  <section class="box">
+    <div class="kopfzeile">
+      <h2>Zettel durch den Schlitz</h2>
+      <label class="leise"><input type="checkbox" id="alle-zettel"> alle Tage zeigen</label>
+    </div>
+    <div id="zettel"></div>
+  </section>
+
+  <section class="box">
+    <h2>Der Tag</h2>
+    <div id="tag"></div>
+  </section>
+
+  <section class="box">
+    <h2>Notizbücher</h2>
+    <p class="hinweis">Was morgens im Notizbuch stand (nur das wissen sie über die Tage davor) und was abends dazukam.</p>
+    <div class="zwei" id="notizbuecher"></div>
+  </section>
+
+  <section class="box" id="ablehnungen-box" hidden>
+    <h2>Ablehnungen und Abbrüche</h2>
+    <ul id="ablehnungen"></ul>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
