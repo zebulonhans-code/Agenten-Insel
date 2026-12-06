@@ -91,7 +91,67 @@ class TestWelt(unittest.TestCase):
         self.assertEqual(w2.als_dict(), self.w.als_dict())
 
 
+class TestBefehle(unittest.TestCase):
+    def setUp(self):
+        self.w = Welt(seed=1)
+        self.w.neuer_tag()
+        self.w.wetter = "Sonne"
+
+    def befehl(self, befehl, ort="keiner", ding="keins", text=""):
+        return self.w.fuehre_aus({"befehl": befehl, "ort": ort, "ding": ding, "text": text})
+
+    def test_ganzer_kreislauf(self):
+        self.befehl("nimm", ding="schale")
+        self.befehl("nimm", ding="alles")
+        self.befehl("gehe", "quelle")
+        self.befehl("fuelle_schale")
+        self.befehl("gehe", "huette")
+        self.befehl("gehe", "feld")
+        self.befehl("pflanze")
+        self.assertIn("gießt", self.befehl("giesse"))
+        self.assertTrue(self.w.pflanzen[0].gegossen_heute)
+
+    def test_kein_weg_bleibt_kein_weg(self):
+        self.assertIn("kein Weg", self.befehl("gehe", "steinkreis"))
+        self.assertEqual(self.w.ort, "huette")
+
+    def test_schreiben_im_steinkreis(self):
+        self.w.ort = "steinkreis"
+        self.befehl("schreibe", text="Gießt die Bäume")
+        self.assertEqual(self.w.inschriften[0].text, "Gießt die Bäume")
+
+
+class FalscherDeuter:
+    def __init__(self, antworten):
+        self.antworten = list(antworten)
+
+    def deute(self, welt, aktion):
+        a = self.antworten.pop(0) if self.antworten else {"befehl": "verweile", "ort": "keiner", "ding": "keins", "text": ""}
+        if isinstance(a, Exception):
+            raise a
+        return a
+
+
 class TestKette(unittest.TestCase):
+    def test_deuter_wird_benutzt_und_protokolliert(self):
+        with tempfile.TemporaryDirectory() as d:
+            k = Kette(Path(d) / "lauf", CFG)
+            k._deuter = FalscherDeuter([{"befehl": "gehe", "ort": "wald", "ding": "keins", "text": ""}])
+            k.lebe(1)
+            s = k.generationen[0]["schritte"][0]
+            self.assertEqual(s["befehl"]["ort"], "wald")
+            self.assertTrue(s["ergebnis"].startswith("Du gehst zu: Wald"))
+
+    def test_ablehnung_des_deuters_haelt_an(self):
+        f = ModellFehler("Deuter hat abgelehnt")
+        f.ablehnung = True
+        with tempfile.TemporaryDirectory() as d:
+            k = Kette(Path(d) / "lauf", CFG)
+            k._deuter = FalscherDeuter([f])
+            k.lebe(2)
+            self.assertIn("Ablehnung des Deuters", k.abbruch)
+            self.assertEqual(k.generationen, [])
+
     def test_briefe_werden_weitergegeben_und_kette_geht_weiter(self):
         with tempfile.TemporaryDirectory() as d:
             ordner = Path(d) / "lauf"

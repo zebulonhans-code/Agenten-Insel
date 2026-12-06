@@ -208,6 +208,13 @@ Das Tal bleibt über alle Generationen bestehen, aber niemand erklärt es:
 Beobachten lässt sich, was erhalten bleibt, was sich verformt und ob Rituale, Gebote oder Legenden entstehen.
 Der Viewer markiert in jedem Brief die Wortfolgen, die aus früheren Briefen stammen, und färbt sie nach ihrem Alter.
 
+Was die Agenten in eigenen Worten schreiben, übersetzt ein **Deuter** (Claude Haiku 5.5, `[deuter]` in
+`stille_post.toml`) in genau einen Befehl aus einer festen Liste (gehen, nehmen, gießen, ritzen, …). Er entscheidet
+nur, was gemeint ist, nie, ob es gelingt; das bestimmen die Regeln in `stille_post/welt.py`. Vorher hat ein
+Schlagwort-Parser lange Sätze oft falsch verstanden, und jedes Missverständnis wurde in den Briefen zur Legende.
+Jeder Start prüft den Deuter zuerst mit 14 Sätzen aus dem ersten Lauf und bricht ab, wenn mehr als zwei falsch
+verstanden werden. Im Viewer steht unter jeder Handlung, wie sie verstanden wurde.
+
 Lehre aus dem Zwei-Länder-Lauf: Lehnt Claude ab (`stop_reason: refusal`), wird **nichts** still ersetzt.
 Die Generation wird verworfen, die Ablehnung samt Begründung im Lauf protokolliert (im Viewer sichtbar), und der
 Lauf hält an. Ein neuer Start mit demselben Namen macht genau dort weiter.
@@ -217,4 +224,4 @@ Lauf hält an. Ein neuer Start mit demselben Namen macht genau dort weiter.
 * **Zuschauen:** <https://zebulonhans-code.github.io/Agenten-Insel/post/>
 * **Lokal:** `python -m stille_post lebe --lauf kette --generationen 5`
 * **Kosten:** pro Generation 13 Modellaufrufe (12 Momente und der Brief), der Tagesverlauf wächst bis zum Abend.
-  50 Generationen sind also etwa 650 Aufrufe, je zur Hälfte Claude und DeepSeek.
+  50 Generationen sind also etwa 650 Aufrufe, je zur Hälfte Claude und DeepSeek, dazu 600 sehr kleine Haiku-Aufrufe des Deuters.

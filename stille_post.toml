@@ -27,3 +27,12 @@ api_key_env = "DEEPSEEK_API_KEY"
 
 # Zum Testen ohne API-Schlüssel:  anbieter = "zufall"  (api_key_env weglassen)
 # Hinweis: Die Reihenfolge der Agenten wird beim ersten Start eines Laufs festgehalten.
+
+# Der Deuter übersetzt die frei formulierten Sätze der Agenten in einen Befehl der Welt.
+# Er entscheidet nur, was gemeint ist, nie, ob es gelingt. Die Agenten erfahren nichts von ihm.
+# anbieter = "schluesselwoerter" nutzt stattdessen den alten Schlagwort-Parser (ohne API).
+[deuter]
+anbieter = "anthropic"
+modell = "claude-haiku-5-5"
+api_key_env = "ANTHROPIC_API_KEY"
+effort = "low"

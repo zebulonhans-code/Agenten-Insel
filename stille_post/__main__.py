@@ -27,6 +27,8 @@ def main() -> None:
     s.add_argument("--generationen", type=int, default=None)
     s.add_argument("--config", default=str(WURZEL / "stille_post.toml"))
     sub.add_parser("index", help="post/runs/index.json neu schreiben")
+    t = sub.add_parser("pruefe-deuter", help="Deuter mit Sätzen aus dem ersten Lauf testen")
+    t.add_argument("--config", default=str(WURZEL / "stille_post.toml"))
     a = p.parse_args()
 
     RUNS.mkdir(parents=True, exist_ok=True)
@@ -36,6 +38,14 @@ def main() -> None:
 
     with open(a.config, "rb") as f:
         config = tomllib.load(f)
+    if a.befehl == "pruefe-deuter":
+        from .deuter import neuer_deuter, pruefe
+        d = neuer_deuter(config.get("deuter"))
+        if not d:
+            sys.exit("Kein Modell-Deuter eingestellt.")
+        falsch = pruefe(d)
+        # Mehr als zwei Fehldeutungen: lieber nicht loslaufen
+        sys.exit(1 if falsch > 2 else 0)
     kette = Kette(RUNS / a.lauf, config)
     fehlend = kette.fehlende_schluessel()
     if fehlend:

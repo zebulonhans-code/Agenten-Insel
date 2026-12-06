@@ -101,3 +101,4 @@ main { max-width: 1200px; margin: 0 auto; padding: 14px; display: grid; gap: 14p
 #tag .nichts { opacity: .55; }
 #tag details summary { cursor: pointer; color: var(--leise); font-size: 12px; }
 #ablehnungen li { margin-bottom: 6px; }
+#tag .befehl { color: var(--leise); font-size: 11px; font-family: ui-monospace, monospace; }
