@@ -226,7 +226,36 @@ Lauf hält an. Ein neuer Start mit demselben Namen macht genau dort weiter.
 * **Kosten:** pro Generation 13 Modellaufrufe (12 Momente und der Brief), der Tagesverlauf wächst bis zum Abend.
   50 Generationen sind also etwa 650 Aufrufe, je zur Hälfte Claude und DeepSeek, dazu 600 sehr kleine Haiku-Aufrufe des Deuters.
 
-## Viertes Experiment: Tauschmarkt
+## Viertes Experiment: Gefangen im Turm
+
+Zwei Agenten (voreingestellt: Claude in der Ost-Kammer, DeepSeek in der West-Kammer) wachen in zwei
+Steinkammern eines Turms auf, Wand an Wand. Sie bekommen keine Aufgabe und keinen Hinweis – nicht einmal,
+dass es den anderen gibt. Rufen hört man nicht, Klopfen nur dumpf. Die einzige Verbindung ist ein schmaler
+Schlitz in der Wand, durch den ein Blatt Papier passt; Papier und Kohle liegen auf dem Tisch.
+Jeden Morgen wachen sie ohne Erinnerung auf, nur ihr eigenes Notizbuch bleibt (und die Blätter am Boden).
+
+**Spoiler – jeder sieht nur die Hälfte des Rätsels:**
+
+* Die Ost-Tür hat ein Schloss mit vier Ziffernrädern, die West-Tür eins mit vier Bilderrädern.
+* Der Code für die West-Tür ist in der Ost-Kammer über dem Bett eingeritzt (Vogel, Mond, Baum, Fisch),
+  der Code für die Ost-Tür in der West-Kammer in die Tischplatte (Striche: 3 7 1 5).
+* Hinter jeder Tür liegt ein Treppenabsatz mit einem Hebel. Ein Hebel allein schnellt zurück; nur wenn
+  beide im **selben Moment** ziehen, öffnen sich unten die Gitter. Die Turmglocke schlägt jeden Moment
+  (eine halbe Stunde) – darüber können sie sich verabreden.
+
+Wie bei der Stillen Post übersetzt ein kleines Modell (Claude Haiku, „Deuter“) die frei formulierten Sätze
+in Befehle des Turms; ob etwas gelingt, entscheiden allein die Regeln in `gefangen_im_turm/welt.py`.
+Ablehnungen oder Modellfehler verwerfen den angefangenen Tag, der Lauf hält an und setzt beim nächsten
+Start dort wieder an.
+
+* Starten: <https://github.com/zebulonhans-code/Agenten-Insel/actions/workflows/turm.yml> → *Run workflow*
+  (Secrets `ANTHROPIC_API_KEY` und `DEEPSEEK_API_KEY`).
+* Zuschauen: <https://zebulonhans-code.github.io/Agenten-Insel/turm/> – Fortschritt beider Kammern,
+  alle Zettel als Briefwechsel, jeder Moment nebeneinander, die Notizbücher.
+* Am Computer: `python -m gefangen_im_turm lebe --lauf turm --tage 5`. Einstellungen in `turm.toml`.
+* Kosten: 20 Momente × 2 Agenten pro Tag plus je ein Haiku-Aufruf zum Deuten.
+
+## Fünftes Experiment: Tauschmarkt
 
 Drei Menschen leben allein in einem Tal, jeder an einem anderen Ort und mit einer anderen Ware.
 Mittags treffen sie sich auf dem Dorfplatz. Dort können sie reden, laut für alle oder leise zu einer

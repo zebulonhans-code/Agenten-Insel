@@ -1,0 +1,72 @@
+# Startet „Gefangen im Turm“ auf GitHub – bedienbar vom Handy aus:
+# Repository > Actions > "Gefangen im Turm starten" > "Run workflow".
+# Braucht die Secrets ANTHROPIC_API_KEY und DEEPSEEK_API_KEY.
+# Läuft getrennt von den anderen Experimenten: eigener Ordner turm/, eigene Läufe.
+name: Gefangen im Turm starten
+
+on:
+  workflow_dispatch:
+    inputs:
+      tage:
+        description: "Wie viele Tage laufen lassen?"
+        default: "5"
+      lauf:
+        description: "Name des Laufs (gleicher Name = es geht mit dem nächsten Tag weiter)"
+        default: "turm"
+
+permissions:
+  contents: write
+  actions: write   # um danach "Viewer veröffentlichen" anzustoßen
+
+concurrency:
+  group: turm
+  cancel-in-progress: false
+
+jobs:
+  turm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Abhängigkeiten installieren
+        run: pip install -r requirements.txt
+
+      - name: Deuter prüfen (versteht er die Sätze der Gefangenen?)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python -m gefangen_im_turm pruefe-deuter
+
+      - name: Einsperren
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          LAUF_EINGABE: ${{ inputs.lauf }}
+          TAGE_EINGABE: ${{ inputs.tage }}
+        run: |
+          LAUF=$(printf '%s' "$LAUF_EINGABE" | tr -cd 'a-zA-Z0-9_-')
+          TAGE=$(printf '%s' "$TAGE_EINGABE" | tr -cd '0-9')
+          LAUF=${LAUF:-turm}; TAGE=${TAGE:-5}
+          echo "LAUF=$LAUF" >> "$GITHUB_ENV"
+          python -m gefangen_im_turm lebe --lauf "$LAUF" --tage "$TAGE"
+
+      - name: Ergebnisse ins Repository speichern
+        if: always()
+        run: |
+          python -m gefangen_im_turm index
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f turm/runs/
+          git commit -m "Gefangen im Turm: ${LAUF:-turm}" || { echo "Nichts Neues zu speichern."; exit 0; }
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+
+      - name: Viewer neu veröffentlichen
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --ref "${GITHUB_REF_NAME}"
