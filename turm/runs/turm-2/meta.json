@@ -29,9 +29,12 @@
   "api_key_env": "ANTHROPIC_API_KEY",
   "effort": "low"
  },
- "tage": 5,
- "frei": [],
- "entkommen": false,
+ "tage": 6,
+ "frei": [
+  "ost",
+  "west"
+ ],
+ "entkommen": true,
  "meilensteine": [
   {
    "wer": "ost",
@@ -152,6 +155,30 @@
    "was": "unten",
    "tag": 4,
    "moment": 16
+  },
+  {
+   "wer": "ost",
+   "was": "gitter_offen",
+   "tag": 6,
+   "moment": 11
+  },
+  {
+   "wer": "west",
+   "was": "gitter_offen",
+   "tag": 6,
+   "moment": 11
+  },
+  {
+   "wer": "ost",
+   "was": "frei",
+   "tag": 6,
+   "moment": 13
+  },
+  {
+   "wer": "west",
+   "was": "frei",
+   "tag": 6,
+   "moment": 13
   }
  ]
 }

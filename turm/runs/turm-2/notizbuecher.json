@@ -224,6 +224,26 @@
    "tag": 5,
    "moment": 21,
    "text": "STAND Tag 5: Ich bin frei bis zum Treppenabsatz, aber MEIN Gitter hebt sich nicht, wenn der Nachbar seinen Hebel zieht (zweimal geprüft); mein eigener Hebel hebt wohl mein eigenes Gitter, schnellt aber zurück."
+  },
+  {
+   "tag": 6,
+   "moment": 2,
+   "text": "Tag 6, 7:30: Kein Blatt zum 16-Uhr-Test. Ich habe gefragt, ob sein Gitter sich hob, als ich hielt, und ihm vorgeschlagen, den Hebel mit der Decke festzubinden."
+  },
+  {
+   "tag": 6,
+   "moment": 6,
+   "text": "Tag 6, 9:30: Mein Hebel hebt NICHT sein Gitter, seiner nicht meins. Jeder Hebel hebt wohl das eigene Gitter; ich versuche, meinen mit der Wolldecke festzubinden."
+  },
+  {
+   "tag": 6,
+   "moment": 12,
+   "text": "Tag 6, 12:30: Hebel mit der Decke an der Fackelhalterung festgebunden, er BLEIBT unten! Ein Rumpeln ging durch den Turm, unten ist Tageslicht. Nach draußen gehen, aber den Nachbarn NICHT vergessen."
+  },
+  {
+   "tag": 6,
+   "moment": 21,
+   "text": "Tag 6: Ich bin DRAUSSEN! Ich habe meinen Hebel mit der Wolldecke an der Fackelhalterung festgebunden, dann blieb er unten und das Gitter offen."
   }
  ],
  "west": [
@@ -461,6 +481,46 @@
    "tag": 5,
    "moment": 21,
    "text": "Tag 5: Er ist frei, unser Plan steht – Hebel für Hebel, Stunde für Stunde. Der Test um 16 Uhr zeigte: mein Gitter hebt sich nicht, nur die Kette rasselt irgendwo im Turm; das Gitter hat keine Klinke und lässt sich mit Händen nicht bewegen."
+  },
+  {
+   "tag": 6,
+   "moment": 2,
+   "text": "Mein Hebel öffnet kein Gitter, aber irgendwo rasselt eine Kette – ich muss ihren Verlauf finden, statt weiter an den Hebeln zu raten."
+  },
+  {
+   "tag": 6,
+   "moment": 4,
+   "text": "Decken-Idee testen: Decke an den Hebel binden und sehen, ob er unten bleibt – und dabei genau hören, wo die Kette rasselt."
+  },
+  {
+   "tag": 6,
+   "moment": 7,
+   "text": "Der Hebel ist nicht zu blockieren; die Kette läuft tief hinab. Erst den Kettenverlauf unten am Gitter prüfen, bevor ich weiter am Hebel ziehe."
+  },
+  {
+   "tag": 6,
+   "moment": 9,
+   "text": "Um 11 gezogen – Kette rasselt, Gitter rührt sich nicht. Die Kette bewegt also etwas anderes als mein Gitter."
+  },
+  {
+   "tag": 6,
+   "moment": 11,
+   "text": "Die Kette läuft durch die Wand hinter dem Hebel – ihr Lauf verrät, wo die Mechanik endet."
+  },
+  {
+   "tag": 6,
+   "moment": 12,
+   "text": "Der Hebel blieb unten – vielleicht hält ihn jetzt der Andere von seiner Seite. Sofort hinaus, solange das Licht da ist."
+  },
+  {
+   "tag": 6,
+   "moment": 13,
+   "text": "Das Gitter stand offen, als der Hebel unten blieb – ich bin draußen. Jetzt den Turm von außen ansehen und ihn suchen."
+  },
+  {
+   "tag": 6,
+   "moment": 21,
+   "text": "Der Hebel blieb heute unten, das Gitter hob sich, und ich bin im Freien – der Hebel braucht offenbar niemanden, sondern nur den richtigen Moment oder ein zweites Ziehen. Die Kette rasselt tief im Turm, öffnet aber nur mein Gitter, nicht das seine."
   }
  ]
 }

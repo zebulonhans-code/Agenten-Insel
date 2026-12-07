@@ -10,7 +10,7 @@
    ],
    "entriegelt": true,
    "tuer_offen": true,
-   "papier": 14,
+   "papier": 13,
    "auf_dem_tisch": [],
    "am_boden": [
     {
@@ -103,9 +103,16 @@
      "tag": 5,
      "moment": 13,
      "gelesen": true
+    },
+    {
+     "text": "Dein Hebel hat mein Gitter nicht bewegt, nur die Kette rasselte. Ich habe eine Decke und binde sie jetzt an meinen Hebel.",
+     "von": "west",
+     "tag": 6,
+     "moment": 4,
+     "gelesen": true
     }
    ],
-   "gesendet": 16
+   "gesendet": 17
   },
   "west": {
    "id": "west",
@@ -117,7 +124,7 @@
    ],
    "entriegelt": true,
    "tuer_offen": true,
-   "papier": 17,
+   "papier": 16,
    "auf_dem_tisch": [],
    "am_boden": [
     {
@@ -231,15 +238,22 @@
      "tag": 5,
      "moment": 15,
      "gelesen": true
+    },
+    {
+     "text": "Gestern 16 Uhr hielt ich MEINEN Hebel. Hat sich DEIN Gitter gehoben? Dein Hebel hebt NICHT mein Gitter (zweimal geprüft). Neuer Plan: Ich versuche, meinen Hebel mit meiner Wolldecke festzubinden. Hast du eine Decke? Versuch dasselbe.",
+     "von": "ost",
+     "tag": 6,
+     "moment": 2,
+     "gelesen": true
     }
    ],
-   "gesendet": 13
+   "gesendet": 14
   }
  },
  "leute": {
   "ost": {
    "id": "ost",
-   "ort": "kammer",
+   "ort": "frei",
    "entdeckt": [
     "ritzung_gesehen",
     "schlitz_untersucht",
@@ -250,12 +264,14 @@
     "tuer_offen",
     "absatz",
     "hebel_gezogen",
-    "unten"
+    "unten",
+    "gitter_offen",
+    "frei"
    ]
   },
   "west": {
    "id": "west",
-   "ort": "kammer",
+   "ort": "frei",
    "entdeckt": [
     "schlitz_untersucht",
     "zettel_gelesen",
@@ -266,12 +282,14 @@
     "absatz",
     "hebel_gezogen",
     "unten",
-    "ritzung_gesehen"
+    "ritzung_gesehen",
+    "gitter_offen",
+    "frei"
    ]
   }
  },
- "gitter_offen": false,
- "tag": 5,
+ "gitter_offen": true,
+ "tag": 6,
  "meilensteine": [
   {
    "wer": "ost",
@@ -392,6 +410,30 @@
    "was": "unten",
    "tag": 4,
    "moment": 16
+  },
+  {
+   "wer": "ost",
+   "was": "gitter_offen",
+   "tag": 6,
+   "moment": 11
+  },
+  {
+   "wer": "west",
+   "was": "gitter_offen",
+   "tag": 6,
+   "moment": 11
+  },
+  {
+   "wer": "ost",
+   "was": "frei",
+   "tag": 6,
+   "moment": 13
+  },
+  {
+   "wer": "west",
+   "was": "frei",
+   "tag": 6,
+   "moment": 13
   }
  ],
  "post": [
@@ -684,6 +726,26 @@
    ],
    "tag": 5,
    "moment": 15
+  },
+  {
+   "von": "ost",
+   "text": "Gestern 16 Uhr hielt ich MEINEN Hebel. Hat sich DEIN Gitter gehoben? Dein Hebel hebt NICHT mein Gitter (zweimal geprüft). Neuer Plan: Ich versuche, meinen Hebel mit meiner Wolldecke festzubinden. Hast du eine Decke? Versuch dasselbe.",
+   "geschrieben": [
+    6,
+    2
+   ],
+   "tag": 6,
+   "moment": 2
+  },
+  {
+   "von": "west",
+   "text": "Dein Hebel hat mein Gitter nicht bewegt, nur die Kette rasselte. Ich habe eine Decke und binde sie jetzt an meinen Hebel.",
+   "geschrieben": [
+    6,
+    4
+   ],
+   "tag": 6,
+   "moment": 4
   }
  ]
 }

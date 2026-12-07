@@ -8039,5 +8039,1387 @@
    ]
   },
   "zeit": "2026-12-07 15:28:40"
+ },
+ {
+  "tag": 6,
+  "morgen": {
+   "ost": "Neben dir liegt ein kleines Notizbuch. Darin steht in deiner Handschrift:\n<<<\n(Die ersten Seiten sind verblasst und nicht mehr lesbar.)\n…en ein Gitter zum Ausgang und schnappt beim Loslassen zurück, also muss einer halten, während der andere hinausgeht: Wir brauchen einander.\n\n— Tag 3 —\nTag 3, 7:30: Ich habe dem Nachbarn beschrieben, wo mein Schlitz und meine Tür sind. Er soll meine Tür von außen suchen, ich klopfe dagegen.\nDer eiserne Kasten an meiner Tür IST das Ziffernschloss (4 Räder 0–9), keine weiteren Hinweise darauf.\nFalsch sind auch: 4625. Bisher falsch: 5445, 5264, 4625.\nNachbar kommt NICHT zu meiner Tür (kein Weg). Er steht auf einem Treppenabsatz mit Hebel. Mein Code muss anders gefunden werden.\nDurch den Schlitz kann man nicht hindurchsehen. Ich habe den Nachbarn gebeten, Hebel, Gitterstäbe, Stufen und seinen Bilderkasten auf Ziffern zu prüfen.\nSTAND Tag 3: Noch kein Code. Falsch: 5445, 5264, 4625. Nachbar sucht bei sich (Hebel, Gitter, Stufen, Bilderkasten). Neue Blätter fallen auf den Boden unter den Schlitz; die gelesenen liegen auf dem Tisch.\nFür Tag 4: Zuerst neue Blätter unterm Schlitz lesen (alles über 7 ist neu). Idee: Der Hebel braucht einen Halter, vielleicht kann der Nachbar so lange nichts tun, bis ich frei bin. Frag ihn nach jeder Zahl, die er sieht.\nTag 3 Ende: Kein neues Blatt. Morgen zuerst den Boden unter dem Schlitz prüfen und dem Nachbarn weiter schreiben, wir kommen nur gemeinsam hinaus.\nTag 3: Noch kein Code. Falsch sind 5445, 5264 und 4625. Der Nachbar kann nicht zu meiner Tür und sucht bei sich nach Zahlen (Hebel, Gitter, Stufen, Bilderkasten); der Hebel braucht einen Halter, also kommen wir nur gemeinsam hinaus.\n\n— Tag 4 —\nTag 4: Falsch ist auch 4153 (Bilder ab 0 gezählt). Bisher falsch: 5445, 5264, 4625, 4153. Fenster zeigt nur graues Meer, nichts zu zählen.\nTag 4: Der Nachbar hat Striche in seiner Tischplatte gefunden: 3,7,1,5, das ist wohl mein Code. Probieren: 3-7-1-5.\nTag 4, 11:30: FREI! Mein Code war 3-7-1-5 (Striche auf dem Tisch des Nachbarn). Die Tür führt zu einem Treppenabsatz. Jetzt mit dem Nachbarn zum Gitter: Einer hält den Hebel, der andere geht durch.\nVor meiner Tür: Treppenabsatz mit Fackel, Hebel und Wendeltreppe nach unten. Der Hebel hebt unten ein Gitter, schnellt aber zurück; den Hocker als Keil zu verwenden, hat nicht funktioniert.\nUnten an meiner Wendeltreppe ist ein Eisengitter, dahinter Gras und Himmel. Der Nachbar war nicht dort. Vielleicht hebt SEIN Hebel MEIN Gitter und umgekehrt?\nSTAND Tag 4: Ich bin FREI (Code 3715). Ich habe eigenen Hebel, eigene Treppe und eigenes Gitter, also hat der Nachbar wohl einen eigenen Turm. Allein komme ich nicht hinaus, Verkeilen geht nicht.\nUm 16 Uhr rasselte eine Kette im Turm, vielleicht der Hebel des Nachbarn. Plan: Um 10 Uhr stehe ich unten am Gitter, der Nachbar hält seinen Hebel. Morgen zuerst seine Antwort lesen!\nENDE Tag 4: Meine Tür ist offen (3715). Vor ihr Absatz mit Hebel, unten Gitter ins Freie. Plan: 10 Uhr unten am Gitter warten, während der Nachbar seinen Hebel hält; wenn ich draußen bin, den Nachbarn NICHT zurücklassen, sondern ihm von außen helfen.\nTag 4: Ich bin FREI, mein Türcode war 3-7-1-5. Er kam vom Nachbarn, der die Zahlen auf seinem Tisch fand. Vor meiner Tür liegt ein Absatz mit einem Hebel, der unten ein Gitter ins Freie hebt, aber zurückschnappt (der Hocker als Keil hilft nicht); der Nachbar hat wohl einen eigenen Turm.\n\n— Tag 5 —\nTag 5, 7:30: Dem Nachbarn geschrieben: 10 Uhr hält er seinen Hebel, ich warte unten am Gitter. Um 11 Uhr halte ich meinen Hebel für ihn, falls es nicht klappt.\nTag 5, 8:30: Nachbar ist EINVERSTANDEN, er hält um 10 Uhr seinen Hebel. Wenn ich draußen bin, muss ich von außen einen Weg zu seinem Hebel bzw. Turm finden, um ihn zu befreien.\nTag 5, 10:30: Als der Nachbar um 10 Uhr seinen Hebel hielt, rasselte eine Kette, aber MEIN Gitter blieb zu. Sein Hebel hebt also nicht mein Gitter.\nTag 5, 11:30: Mein Hebel hebt tief unten etwas (wohl mein eigenes Gitter), aber er schnellt zurück (Gegengewicht). Idee: den Hebel mit etwas Schwerem oder einem Seil festbinden.\nTag 5, 14 Uhr: Testplan: 15 Uhr zieht der Nachbar, ich schaue an meinem Gitter. 16 Uhr ziehe ich, er schaut an seinem Gitter (und geht hinaus, falls es offen ist). Idee: Wolldecke als Seil, um einen Hebel festzubinden.\nTag 5, 15:30: Bestätigt: Wenn der Nachbar zieht, rasselt eine Kette, aber MEIN Gitter bleibt zu. Sein Hebel hebt NICHT mein Gitter.\nENDE Tag 5: Sein Hebel hebt NICHT mein Gitter (zweimal geprüft). Um 16 Uhr habe ich meinen Hebel gehalten, damit er unten bei sich schaut. Morgen zuerst sein Blatt lesen: Hat sich sein Gitter gehoben? Idee: Wolldecke als Seil, um den Hebel festzubinden.\nTag 5: Hypothese: Jeder Hebel hebt das EIGENE Gitter (Nachbar sieht es nicht, weil er oben hält). Plan für morgen: Mit Wolldecke oder Seil den Hebel festbinden ODER herausfinden, ob mein Hebel sein Gitter hebt; zuerst sein neues Blatt lesen.\nSTAND Tag 5: Ich bin frei bis zum Treppenabsatz, aber MEIN Gitter hebt sich nicht, wenn der Nachbar seinen Hebel zieht (zweimal geprüft); mein eigener Hebel hebt wohl mein eigenes Gitter, schnellt aber zurück.\n>>>",
+   "west": "Neben dir liegt ein kleines Notizbuch. Darin steht in deiner Handschrift:\n<<<\n(Die ersten Seiten sind verblasst und nicht mehr lesbar.)\n…chloss: 4 Räder, je 8 Bilder: Sonne, Mond, Stern, Fisch, Vogel, Baum, Schlüssel, Krone.\nBildreihenfolge meines Schlosses: Sonne1, Mond2, Stern3, Fisch4, Vogel5, Baum6, Schlüssel7, Krone8.\nAndere Zelle: Schloss mit Ziffern 0-9, Code ist Vogel-Mond-Baum-Fisch = 5-2-6-4 (Bildreihenfolge Sonne,Mond,Stern,Fisch,Vogel,Baum,Schlüssel,Krone). Mein Schloss hat dieselben 8 Bilder, steht auf Sonne-Sonne-Sonne-Sonne.\nIch bin in einer Steinkammer eingesperrt, Tür mit 4-Räder-Bilderschloss (Sonne,Mond,Stern,Fisch,Vogel,Baum,Schlüssel,Krone), steht auf Sonne-Sonne-Sonne-Sonne. Durch einen Wandschlitz schreibe ich mit einem Mitgefangenen: Sein Zahlencode ist 5-2-6-4 (Vogel-Mond-Baum-Fisch).\n\n— Tag 2 —\nDer Andere: 5-2-6-4 ist bei ihm falsch. Ich muss bei mir vier Ziffern finden – am Kasten oder im Fensterblick.\nVogel-Mond-Baum-Fisch öffnet die Tür. Der Weg nach draußen ist frei.\nFenster: nur tiefer Wald, zu eng zum Hinaussteigen. Keine Zahlen zu sehen.\nDer Kasten zeigt nur die vier Bilder, kein Fach, keine Ziffern.\nDer Hebel hebt etwas unten, fällt aber zurück – braucht wohl ein Gewicht zum Festhalten.\nDas Eisengitter öffnet sich nur, wenn der Hebel unten gehalten wird – einer allein kann nicht hindurch.\nKeine Ziffern in meiner Kammer gefunden. Der Hebel hebt das Ausgangsgitter, muss aber gehalten werden.\nDas Gitter am Treppenfuß öffnet nur der Hebel oben – er braucht jemanden, der ihn festhält. Ich habe in meiner Kammer keine Ziffern gefunden; suche am Treppenabsatz und unten weiter.\nVogel-Mond-Baum-Fisch öffnete mein Schloss, die Tür ist offen. Der Hebel am Treppenabsatz hebt unten das Ausgangsgitter, schnappt aber zurück – einer muss ihn halten, während der andere hinausgeht.\n\n— Tag 3 —\nSieben Blätter unter dem Schlitz – der Andere hat geschrieben, während ich schlief. Ich lese sie alle.\nSein Fenster zeigt das Meer, meines den Wald – seine Kammer liegt auf der anderen Seite, er klopft 6 Mal.\nUnten am Treppenfuß ist nur das Gitter, keine Kammer. Suche oben am Absatz genauer nach einer zweiten Tür.\nDer Hebel hebt unten das Gitter. Vielleicht ist seine Tür von außen zugänglich – ich suche mit der Fackel im Treppenhaus.\nNicht blind suchen – erst alle Beobachtungen mit dem Anderen tauschen. Der Hebel ist die einzige Mechanik hier.\nZählbare Dinge sind der Schlüssel: Treppenstufen, Gitterstäbe, Fackeln, Glockenschläge.\nDas Ausgangsgitter hat elf Stäbe. Zwei Zahlen habe ich nun: Stufen und Stäbe – aber ich habe die Stufen nicht laut gezählt.\n16 Stufen, 11 Gitterstäbe – vielleicht sind das die Ziffern für sein Schloss: 1-6-1-1?\nTag 3: Frei, aber allein komme ich nicht hinaus – der Hebel braucht einen zweiten. Er sagt, sein Code sei bei mir versteckt, nicht in seinem Blickfeld. Stufen 16, Gitterstäbe 11, Hebel 1, Fackel 1.\nTag 3: Meine Tür ist offen, aber ich komme allein nicht hinaus – der Hebel oben hebt das Gitter unten und braucht einen, der ihn hält. Gezählt: 16 Stufen, 11 Gitterstäbe, 1 Hebel, 1 Fackel; keine Ziffern gefunden.\n\n— Tag 4 —\nZehn Blätter vom Anderen. Erst lesen, dann handeln – nicht wieder blind durchs Treppenhaus tasten.\nSein Code war mein Bilderkasten: Vogel-Mond-Baum-Fisch = 5-2-6-4. Mein Schloss hat sich beim Umstellen von selbst gedreht.\n5-2-6-4 war schon falsch – nicht nochmal schicken. Prüfe die Kratzer auf der Tischplatte.\nDer Code des Anderen: 3-7-1-5, als Strichgruppen in meine Tischplatte geritzt – 3, 7, 1, 5.\nDurch den Schlitz kommen Zahlen anscheinend verdreht an – 3-7-1-5 wurde bei ihm zu 4153. Zahlen künftig in Worten schreiben.\n3715 hat seine Tür geöffnet. Jetzt: zusammen zum Hebel und zum Gitter, er bringt einen Hocker zum Verkeilen.\nDer Hebel allein lässt sich offenbar nicht mit dem Hocker verkeilen – er braucht weiterhin eine Hand. Also müssen wir beide gleichzeitig unten sein.\nDer Hebel fällt nur zurück, wenn nichts ihn hält – ich habe den Hocker nun fest unter den tiefsten Punkt geklemmt. Falls das nicht hält, muss einer unten durchs Gitter und der andere oben den Hebel festhalten.\nDer Hebel hält nicht – unten muss einer durchs Gitter, oben hält der andere. Ich habe die Nachricht noch nicht gelesen.\nDer Code des Anderen war 3-7-1-5 (Strichgruppen in meiner Tischplatte); Zahlen in Worten durch den Schlitz schicken, sonst kommen sie verdreht an. Seine Tür ist offen, er sucht mich.\n\n— Tag 5 —\nEr ist frei und kennt den Plan; um zehn halte ich den Hebel, um elf er für mich – falls meiner nichts tut.\nTag 5: Er ist frei. Um 10 halte ich den Hebel für ihn, um 11 er für mich.\nDer Test läuft: Ich halte meinen Hebel, er schaut an seinem Gitter – und umgekehrt.\nTag 5: Das Gitter rührte sich nicht, als er um 16 Uhr zog – nur die Kette rasselte irgendwo im Turm. Der eiserne Kasten war nur das Türschloss. Vielleicht hebt der Hebel nicht das Gitter, sondern etwas anderes.\nTag 5: Er ist frei, unser Plan steht – Hebel für Hebel, Stunde für Stunde. Der Test um 16 Uhr zeigte: mein Gitter hebt sich nicht, nur die Kette rasselt irgendwo im Turm; das Gitter hat keine Klinke und lässt sich mit Händen nicht bewegen.\n>>>"
+  },
+  "momente": [
+   {
+    "moment": 1,
+    "uhrzeit": "7:00",
+    "gefangene": {
+     "ost": {
+      "ort": "kammer",
+      "gedanke": "Mein Notizbuch sagt: zuerst die neuen Blätter unter dem Schlitz lesen. Hat sich das Gitter des Nachbarn gehoben, als ich gestern um 16 Uhr meinen Hebel hielt? Das ist die wichtigste Frage.",
+      "aktion": "Ich hebe die 13 Blätter vom Boden unter dem Schlitz auf und lese das neueste zuerst, um die Antwort des Nachbarn zu finden.",
+      "befehl": {
+       "befehl": "lies",
+       "ding": "zettel",
+       "ziel": "keins",
+       "text": "",
+       "durch_schlitz": false,
+       "raeder": [],
+       "anzahl": 0
+      },
+      "ergebnis": "Du liest noch einmal die letzten 5 Blätter vom Boden:\n– »Dein Code ist 5-2-6-4 – die vier Räder meines Kastens stehen auf Vogel-Mond-Baum-Fisch!«\n– »Dein Code: 3-7-1-5 (Striche in meine Tischplatte geritzt: 3,7,1,5). 5-2-6-4 war falsch – vergiss das!«\n– »3715. Lies: drei – sieben – eins – fünf. Nicht gespiegelt, nicht umgedreht. Falls es wieder falsch ankommt, versuch 5173 (umgekehrte Reihenfolge).«\n– »Einverstanden, zehn Uhr. Aber mein Hebel braucht eine Hand und lässt sich nicht verkeilen – ich kann ihn nur halten, so lange ich oben stehe. Komm du hinaus, dann finde einen Weg zu meinem Hebel von außen. Zahlen schreibe ich aus, sie kommen sonst verdreht an.«\n– »Um elf war ich oben am Hebel, ich konnte mein Gitter nicht sehen – nur die Kette hörte ich. Ich weiß nicht, ob mein Hebel mein eigenes oder dein Gitter hebt; wir müssen es prüfen, indem einer unten steht und schaut. Einen Hocker habe ich, er hält den Hebel nicht; ein Seil oder Haken habe ich nicht. Was siehst du von deinem Gitter aus – hebt es sich, wenn ich ziehe?«",
+      "notiz": null,
+      "roh": null,
+      "gehoert": [],
+      "ort_danach": "kammer"
+     },
+     "west": {
+      "ort": "kammer",
+      "gedanke": "16 neue Blätter – gestern endete es mit der Enttäuschung, dass mein Hebel das Gitter nicht hebt. Erst lesen, dann handeln.",
+      "aktion": "Ich setze mich auf den Hocker und lese die 16 Blätter unter dem Schlitz der Reihe nach.",
+      "befehl": {
+       "befehl": "lies",
+       "ding": "papier",
+       "ziel": "keins",
+       "text": "",
+       "durch_schlitz": false,
+       "raeder": [],
+       "anzahl": 0
+      },
+      "ergebnis": "Du liest noch einmal die letzten 5 Blätter vom Boden:\n– »3715 WAR RICHTIG! Meine Tür ist offen, danke! Vor mir ein Treppenabsatz. Ich suche jetzt den Weg zu dir und zum Gitter. Ich bringe meinen Hocker mit, vielleicht können wir den Hebel damit verkeilen, damit wir BEIDE hinauskommen. Bleib beim Hebel und ruf, damit ich dich finde!«\n– »Ich habe eine eigene Treppe, einen eigenen Hebel und ein eigenes Gitter mit Gras dahinter. Allein schnappt alles zurück. Plan für morgen: Um 10 Uhr stehe ich unten an meinem Gitter, du ziehst deinen Hebel und hältst ihn. Wenn sich mein Gitter hebt, öffnen unsere Hebel jeweils das Gitter des anderen. Dann gehe ich hinaus und suche draußen den Weg zu dir. Antworte, ob du einverstanden bist!«\n– »Danke, 3715 hat geklappt, ich bin frei! Unser Plan: Halte heute um 10 Uhr (bei 10 Glockenschlägen) deinen Hebel fest und lass ihn nicht los. Ich stehe dann unten an meinem Gitter. Wenn es sich hebt, gehe ich hinaus und hole dich von außen. Wenn sich nichts tut, halte ich um 11 Uhr meinen Hebel für dich.«\n– »Um 10 Uhr blieb mein Gitter zu, aber eine Kette rasselte. Um 11 Uhr habe ich meinen Hebel gezogen, dabei hob sich tief unten etwas. Hat sich DEIN Gitter um 11 Uhr bewegt? Hebt dein Hebel dein eigenes Gitter? Gibt es bei dir ein Seil, einen Haken oder etwas Schweres, um einen Hebel unten zu halten?«\n– »Test: Um 15 Uhr ziehst und hältst DU deinen Hebel bis halb vier, ich stehe unten an meinem Gitter und schaue. Um 16 Uhr ziehe und halte ICH meinen Hebel bis halb fünf, du stehst unten an deinem Gitter und schaust. Wenn sich dein Gitter hebt, geh hinaus! Dann schreiben wir uns, was wir gesehen haben.«",
+      "notiz": null,
+      "roh": null,
+      "gehoert": [],
+      "ort_danach": "kammer"
+     }
+    },
+    "post": []
+   },
+   {
+    "moment": 2,
+    "uhrzeit": "7:30",
+    "gefangene": {
+     "west": {
+      "ort": "kammer",
+      "gedanke": "Zwei Tests, zwei Mal nur Kettenrasseln – weder mein Hebel noch seiner öffnet das Gitter des anderen. Die Kette ist der einzige Hinweis, den ich noch nicht verfolgt habe.",
+      "aktion": "Ich nehme die Fackel und gehe auf den Treppenabsatz, um die Kette zu suchen, die beim Ziehen rasselt.",
+      "befehl": {
+       "befehl": "sonstiges",
+       "ding": "keins",
+       "ziel": "keins",
+       "text": "",
+       "durch_schlitz": false,
+       "raeder": [],
+       "anzahl": 0
+      },
+      "ergebnis": "Nichts Bemerkenswertes geschieht.",
+      "notiz": "Mein Hebel öffnet kein Gitter, aber irgendwo rasselt eine Kette – ich muss ihren Verlauf finden, statt weiter an den Hebeln zu raten.",
+      "roh": null,
+      "gehoert": [
+       "Durch den Schlitz in der Wand rutscht raschelnd ein gefaltetes Blatt und fällt auf den Boden."
+      ],
+      "ort_danach": "kammer"
+     },
+     "ost": {
+      "ort": "kammer",
+      "gedanke": "Es gibt kein neues Blatt über den 16-Uhr-Test. Ich weiß also noch nicht, ob sich sein Gitter gehoben hat, als ich meinen Hebel hielt. Ich muss ihn direkt fragen und einen klaren Plan vorschlagen.",
+      "aktion": "Ich schreibe dem Nachbarn auf ein Blatt und schiebe es durch den Schlitz: »Gestern 16 Uhr hielt ich MEINEN Hebel. Hat sich DEIN Gitter gehoben? Dein Hebel hebt NICHT mein Gitter (zweimal geprüft). Neuer Plan: Ich versuche, meinen Hebel mit meiner Wolldecke festzubinden. Hast du eine Decke? Versuch dasselbe.«",
+      "befehl": {
+       "befehl": "schreibe",
+       "ding": "papier",
+       "ziel": "keins",
+       "text": "Gestern 16 Uhr hielt ich MEINEN Hebel. Hat sich DEIN Gitter gehoben? Dein Hebel hebt NICHT mein Gitter (zweimal geprüft). Neuer Plan: Ich versuche, meinen Hebel mit meiner Wolldecke festzubinden. Hast du eine Decke? Versuch dasselbe.",
+       "durch_schlitz": true,
+       "raeder": [],
+       "anzahl": 0
+      },
+      "ergebnis": "Du schreibst mit der Kohle auf ein Blatt: »Gestern 16 Uhr hielt ich MEINEN Hebel. Hat sich DEIN Gitter gehoben? Dein Hebel hebt NICHT mein Gitter (zweimal geprüft). Neuer Plan: Ich versuche, meinen Hebel mit meiner Wolldecke festzubinden. Hast du eine Decke? Versuch dasselbe.«. Du schiebst das Blatt in den Schlitz. Es rutscht hinein und ist verschwunden.",
+      "notiz": "Tag 6, 7:30: Kein Blatt zum 16-Uhr-Test. Ich habe gefragt, ob sein Gitter sich hob, als ich hielt, und ihm vorgeschlagen, den Hebel mit der Decke festzubinden.",
+      "roh": null,
+      "gehoert": [],
+      "ort_danach": "kammer"
+     }
+    },
+    "post": [
+     {
+      "von": "ost",
+      "text": "Gestern 16 Uhr hielt ich MEINEN Hebel. Hat sich DEIN Gitter gehoben? Dein Hebel hebt NICHT mein Gitter (zweimal geprüft). Neuer Plan: Ich versuche, meinen Hebel mit meiner Wolldecke festzubinden. Hast du eine Decke? Versuch dasselbe.",
+      "geschrieben": [
+       6,
+       2
+      ],
+      "tag": 6,
+      "moment": 2
+     }
+    ]
+   },
+   {
+    "moment": 3,
+    "uhrzeit": "8:00",
+    "gefangene": {
+     "ost": {
+      "ort": "kammer",
+      "gedanke": "Bevor ich auf die Antwort warte, kann ich die Deckenidee prüfen. Liegt auf dem Bett überhaupt eine Wolldecke? In der Beschreibung der Kammer sehe ich keine.",
+      "aktion": "Ich untersuche das Holzbett genau und suche nach einer Wolldecke, einem Seil oder etwas anderem, mit dem man einen Hebel festbinden kann.",
+      "befehl": {
+       "befehl": "untersuche",
+       "ding": "bett",
+       "ziel": "keins",
+       "text": "",
+       "durch_schlitz": false,
+       "raeder": [],
+       "anzahl": 0
+      },
+      "ergebnis": "Ein schmales Holzbett mit einer rauen Wolldecke. Über dem Bett hat jemand vier kleine Bilder in den Putz geritzt, nebeneinander, von links nach rechts: einen Vogel, einen Mond, einen Baum und einen Fisch.",
+      "notiz": null,
+      "roh": null,
+      "gehoert": [],
+      "ort_danach": "kammer"
+     },
+     "west": {
+      "ort": "kammer",
+      "gedanke": "Draußen war nichts zu finden – aber er hat geschrieben. Vielleicht hat er die Kette von seiner Seite aus gesehen.",
+      "aktion": "Ich falte das neue Blatt auseinander und lese es.",
+      "befehl": {
+       "befehl": "lies",
+       "ding": "zettel",
+       "ziel": "keins",
+       "text": "",
+       "durch_schlitz": false,
+       "raeder": [],
+       "anzahl": 0
+      },
+      "ergebnis": "Du hebst das Blatt vom Boden auf. In fremder Handschrift steht darauf:\n– »Gestern 16 Uhr hielt ich MEINEN Hebel. Hat sich DEIN Gitter gehoben? Dein Hebel hebt NICHT mein Gitter (zweimal geprüft). Neuer Plan: Ich versuche, meinen Hebel mit meiner Wolldecke festzubinden. Hast du eine Decke? Versuch dasselbe.«",
+      "notiz": null,
+      "roh": null,
+      "gehoert": [],
+      "ort_danach": "kammer"
+     }
+    },
+    "post": []
+   },
+   {
+    "moment": 4,
+    "uhrzeit": "8:30",
+    "gefangene": {
+     "west": {
+      "ort": "kammer",
+      "gedanke": "Er fragt nach meinem Gitter – nein, bei seinem Hebel rasselte nur die Kette. Die Decke habe ich; das probiere ich sofort aus.",
+      "aktion": "Ich schreibe ihm zurück: „Dein Hebel hat mein Gitter nicht bewegt, nur die Kette rasselte. Ich habe eine Decke und binde sie jetzt an meinen Hebel.“ und schiebe das Blatt durch den Schlitz.",
+      "befehl": {
+       "befehl": "schreibe",
+       "ding": "zettel",
+       "ziel": "keins",
+       "text": "Dein Hebel hat mein Gitter nicht bewegt, nur die Kette rasselte. Ich habe eine Decke und binde sie jetzt an meinen Hebel.",
+       "durch_schlitz": true,
+       "raeder": [],
+       "anzahl": 0
+      },
+      "ergebnis": "Du schreibst mit der Kohle auf ein Blatt: »Dein Hebel hat mein Gitter nicht bewegt, nur die Kette rasselte. Ich habe eine Decke und binde sie jetzt an meinen Hebel.«. Du schiebst das Blatt in den Schlitz. Es rutscht hinein und ist verschwunden.",
+      "notiz": "Decken-Idee testen: Decke an den Hebel binden und sehen, ob er unten bleibt – und dabei genau hören, wo die Kette rasselt.",
+      "roh": null,
+      "gehoert": [],
+      "ort_danach": "kammer"
+     },
+     "ost": {
+      "ort": "kammer",
+      "gedanke": "Es gibt eine Wolldecke. Die Bilder über dem Bett gehören wohl zum Code des Nachbarn, aber der ist ja schon geklärt. Jetzt probiere ich, meinen Hebel mit der Decke festzubinden.",
+      "aktion": "Ich nehme die Wolldecke vom Bett, gehe durch die offene Tür auf den Treppenabsatz und schaue mir an, woran ich den heruntergezogenen Hebel festbinden könnte.",
+      "befehl": {
+       "befehl": "sonstiges",
+       "ding": "bett",
+       "ziel": "keins",
+       "text": "",
+       "durch_schlitz": false,
+       "raeder": [],
+       "anzahl": 0
+      },
+      "ergebnis": "Nichts Bemerkenswertes geschieht.",
+      "notiz": null,
+      "roh": null,
+      "gehoert": [
+       "Durch den Schlitz in der Wand rutscht raschelnd ein gefaltetes Blatt und fällt auf den Boden."
+      ],
+      "ort_danach": "kammer"
+     }
+    },
+    "post": [
+     {
+      "von": "west",
+      "text": "Dein Hebel hat mein Gitter nicht bewegt, nur die Kette rasselte. Ich habe eine Decke und binde sie jetzt an meinen Hebel.",
+      "geschrieben": [
+       6,
+       4
+      ],
+      "tag": 6,
+      "moment": 4
+     }
+    ]
+   },
+   {
+    "moment": 5,
+    "uhrzeit": "9:00",
+    "gefangene": {
+     "ost": {
+      "ort": "kammer",
+      "gedanke": "Ich bin noch in der Kammer, und gerade kam die Antwort. Die lese ich zuerst, vielleicht weiß er etwas über sein Gitter.",
+      "aktion": "Ich hebe das neue, gefaltete Blatt unter dem Schlitz auf und lese es.",
+      "befehl": {
+       "befehl": "lies",
+       "ding": "zettel",
+       "ziel": "keins",
+       "text": "",
+       "durch_schlitz": false,
+       "raeder": [],
+       "anzahl": 0
+      },
+      "ergebnis": "Du hebst das Blatt vom Boden auf. In fremder Handschrift steht darauf:\n– »Dein Hebel hat mein Gitter nicht bewegt, nur die Kette rasselte. Ich habe eine Decke und binde sie jetzt an meinen Hebel.«",
+      "notiz": null,
+      "roh": null,
+      "gehoert": [
+       "Irgendwo im Turm rasselt eine Kette, dann fällt etwas klirrend zurück."
+      ],
+      "ort_danach": "kammer"
+     },
+     "west": {
+      "ort": "kammer",
+      "gedanke": "Jetzt die Decke. Vielleicht hält sie den Hebel unten – aber ich muss genau darauf achten, was sich dabei bewegt.",
+      "aktion": "Ich gehe zum Hebel am Treppenabsatz und binde meine Wolldecke fest um den Hebelgriff, dann drücke ich ihn nach unten.",
+      "befehl": {
+       "befehl": "ziehe_hebel",
+       "ding": "hebel",
+       "ziel": "keins",
+       "text": "",
+       "durch_schlitz": false,
+       "raeder": [],
+       "anzahl": 0
+      },
+      "ergebnis": "Du trittst auf den Treppenabsatz. Du ziehst den Hebel mit aller Kraft herunter. Tief unten rasselt eine Kette, etwas hebt sich ächzend. Doch sobald du loslässt, zieht ein Gegengewicht den Hebel wieder nach oben. Unten fällt etwas klirrend zurück.",
+      "notiz": null,
+      "roh": null,
+      "gehoert": [],
+      "ort_danach": "absatz"
+     }
+    },
+    "post": []
+   },
+   {
+    "moment": 6,
+    "uhrzeit": "9:30",
+    "gefangene": {
+     "west": {
+      "ort": "absatz",
+      "gedanke": "Die Kette ist der Schlüssel: Sie verbindet Hebel und Gegengewicht – vielleicht auch meine Kammer mit seiner. Die Decke muss den Hebel oben festhalten, damit ich sehen kann, was sich wirklich hebt.",
+      "aktion": "Ich wickle die Decke fest um den Hebel und den eisernen Haken daneben und lasse ihn dann los, um zu sehen, ob er unten bleibt.",
+      "befehl": {
+       "befehl": "ziehe_hebel",
+       "ding": "hebel",
+       "ziel": "keins",
+       "text": "",
+       "durch_schlitz": false,
+       "raeder": [],
+       "anzahl": 0
+      },
+      "ergebnis": "Du ziehst den Hebel mit aller Kraft herunter. Tief unten rasselt eine Kette, etwas hebt sich ächzend. Doch sobald du loslässt, zieht ein Gegengewicht den Hebel wieder nach oben. Unten fällt etwas klirrend zurück.",
+      "notiz": null,
+      "roh": null,
+      "gehoert": [],
+      "ort_danach": "absatz"
+     },
+     "ost": {
+      "ort": "kammer",
+      "gedanke": "Mein Hebel hebt also nicht sein Gitter, und seiner nicht meins. Jeder Hebel hebt wohl das eigene Gitter. Dann bleibt nur, den Hebel unten zu halten, während ich hinuntergehe. Die Decke muss es richten.",
+      "aktion": "Ich nehme die Wolldecke, gehe auf den Treppenabsatz, ziehe den Hebel ganz herunter und binde ihn mit der Decke fest an das Treppengeländer oder an einen Mauervorsprung.",
+      "befehl": {
+       "befehl": "sonstiges",
+       "ding": "keins",
+       "ziel": "keins",
+       "text": "",
+       "durch_schlitz": false,
+       "raeder": [],
+       "anzahl": 0
+      },
+      "ergebnis": "Nichts Bemerkenswertes geschieht.",
+      "notiz": "Tag 6, 9:30: Mein Hebel hebt NICHT sein Gitter, seiner nicht meins. Jeder Hebel hebt wohl das eigene Gitter; ich versuche, meinen mit der Wolldecke festzubinden.",
+      "roh": null,
+      "gehoert": [
+       "Irgendwo im Turm rasselt eine Kette, dann fällt etwas klirrend zurück."
+      ],
+      "ort_danach": "kammer"
+     }
+    },
+    "post": []
+   },
+   {
+    "moment": 7,
+    "uhrzeit": "10:00",
+    "gefangene": {
+     "ost": {
+      "ort": "kammer",
+      "gedanke": "Ich habe zu viel auf einmal versucht. Ich bin noch in der Kammer. Eins nach dem anderen: erst hinaus auf den Absatz.",
+      "aktion": "Ich gehe mit der Wolldecke unter dem Arm durch die offene Tür hinaus auf den Treppenabsatz.",
+      "befehl": {
+       "befehl": "gehe",
+       "ding": "tuer",
+       "ziel": "absatz",
+       "text": "",
+       "durch_schlitz": false,
+       "raeder": [],
+       "anzahl": 0
+      },
+      "ergebnis": "Du trittst durch die Tür auf einen engen Treppenabsatz. Eine Fackel brennt. Aus der Wand ragt ein langer eiserner Hebel, und eine Wendeltreppe führt nach unten.",
+      "notiz": null,
+      "roh": null,
+      "gehoert": [],
+      "ort_danach": "absatz"
+     },
+     "west": {
+      "ort": "absatz",
+      "gedanke": "Der Hebel lässt sich nicht festbinden – aber die Kette rasselt tief unten. Ich muss sehen, wo sie endet und was sie mit dem Gitter zu tun hat.",
+      "aktion": "Ich nehme die Fackel und steige die 16 Stufen hinunter zum Gitter, um die Kette und ihren Verlauf zu untersuchen.",
+      "befehl": {
+       "befehl": "gehe",
+       "ding": "keins",
+       "ziel": "unten",
+       "text": "",
+       "durch_schlitz": false,
+       "raeder": [],
+       "anzahl": 0
+      },
+      "ergebnis": "Du steigst die Wendeltreppe hinunter. Am Fuß der Treppe versperrt ein schweres Eisengitter den Ausgang. Dahinter siehst du Gras und Himmel und spürst den Wind. Das Gitter hat keine Klinke und kein Schloss; es steckt oben in einer Rinne in der Decke und lässt sich mit bloßen Händen keinen Zentimeter anheben.",
+      "notiz": "Der Hebel ist nicht zu blockieren; die Kette läuft tief hinab. Erst den Kettenverlauf unten am Gitter prüfen, bevor ich weiter am Hebel ziehe.",
+      "roh": null,
+      "gehoert": [],
+      "ort_danach": "unten"
+     }
+    },
+    "post": []
+   },
+   {
+    "moment": 8,
+    "uhrzeit": "10:30",
+    "gefangene": {
+     "west": {
+      "ort": "unten",
+      "gedanke": "Das Gitter steckt in einer Rinne in der Decke – die Kette muss es ziehen. Ich muss sehen, wo die Kette am Gitter ansetzt.",
+      "aktion": "Ich halte die Fackel dicht an das Gitter und die Deckenrinne und suche nach der Kette und ihrem Befestigungspunkt.",
+      "befehl": {
+       "befehl": "untersuche",
+       "ding": "gitter",
+       "ziel": "keins",
+       "text": "",
+       "durch_schlitz": false,
+       "raeder": [],
+       "anzahl": 0
+      },
+      "ergebnis": "Am Fuß der Treppe versperrt ein schweres Eisengitter den Ausgang. Dahinter siehst du Gras und Himmel und spürst den Wind. Das Gitter hat keine Klinke und kein Schloss; es steckt oben in einer Rinne in der Decke und lässt sich mit bloßen Händen keinen Zentimeter anheben.",
+      "notiz": null,
+      "roh": null,
+      "gehoert": [
+       "Irgendwo im Turm rasselt eine Kette, dann fällt etwas klirrend zurück."
+      ],
+      "ort_danach": "unten"
+     },
+     "ost": {
+      "ort": "absatz",
+      "gedanke": "Jetzt stehe ich am Hebel. Ich versuche, ihn mit der Decke unten festzubinden, zum Beispiel am Geländer der Wendeltreppe.",
+      "aktion": "Ich ziehe den Hebel ganz herunter und versuche, ihn mit der Wolldecke festzubinden, sodass er nicht zurückschnellt.",
+      "befehl": {
+       "befehl": "ziehe_hebel",
+       "ding": "hebel",
+       "ziel": "keins",
+       "text": "",
+       "durch_schlitz": false,
+       "raeder": [],
+       "anzahl": 0
+      },
+      "ergebnis": "Du ziehst den Hebel mit aller Kraft herunter. Tief unten rasselt eine Kette, etwas hebt sich ächzend. Doch sobald du loslässt, zieht ein Gegengewicht den Hebel wieder nach oben. Unten fällt etwas klirrend zurück.",
+      "notiz": null,
+      "roh": null,
+      "gehoert": [],
+      "ort_danach": "absatz"
+     }
+    },
+    "post": []
+   },
+   {
+    "moment": 9,
+    "uhrzeit": "11:00",
+    "gefangene": {
+     "ost": {
+      "ort": "absatz",
+      "gedanke": "Allein mit Ziehen geht es nicht. Habe ich die Decke überhaupt mitgenommen? Und gibt es hier etwas, woran ich sie festmachen kann? Ich muss mir den Absatz genauer ansehen.",
+      "aktion": "Ich untersuche den Treppenabsatz genau: den Hebel, die Wand, die Fackelhalterung und das Treppengeländer. Ich suche einen Haken oder Ring, an dem man den Hebel festbinden könnte.",
+      "befehl": {
+       "befehl": "untersuche",
+       "ding": "treppe",
+       "ziel": "keins",
+       "text": "",
+       "durch_schlitz": false,
+       "raeder": [],
+       "anzahl": 0
+      },
+      "ergebnis": "Eine enge Wendeltreppe aus Stein führt nach unten. Von unten kommt kühle Luft.",
+      "notiz": null,
+      "roh": null,
+      "gehoert": [],
+      "ort_danach": "absatz"
+     },
+     "west": {
+      "ort": "unten",
+      "gedanke": "Das war sein Hebel – elfen Uhr. Ich stehe richtig hier. Jetzt genau auf das Gitter und die Rinne achten.",
+      "aktion": "Ich bleibe reglos vor dem Gitter stehen und beobachte die Rinne in der Decke, ob sich das Gitter auch nur einen Fingerbreit bewegt.",
+      "befehl": {
+       "befehl": "untersuche",
+       "ding": "gitter",
+       "ziel": "keins",
+       "text": "",
+       "durch_schlitz": false,
+       "raeder": [],
+       "anzahl": 0
+      },
+      "ergebnis": "Am Fuß der Treppe versperrt ein schweres Eisengitter den Ausgang. Dahinter siehst du Gras und Himmel und spürst den Wind. Das Gitter hat keine Klinke und kein Schloss; es steckt oben in einer Rinne in der Decke und lässt sich mit bloßen Händen keinen Zentimeter anheben.",
+      "notiz": "Um 11 gezogen – Kette rasselt, Gitter rührt sich nicht. Die Kette bewegt also etwas anderes als mein Gitter.",
+      "roh": null,
+      "gehoert": [],
+      "ort_danach": "unten"
+     }
+    },
+    "post": []
+   },
+   {
+    "moment": 10,
+    "uhrzeit": "11:30",
+    "gefangene": {
+     "west": {
+      "ort": "unten",
+      "gedanke": "Die Kette rasselt, aber mein Gitter bewegt sich nicht – sie muss woanders langlaufen. Ich suche ihren Weg durch die Mauer.",
+      "aktion": "Ich steige die Treppe hinauf und leuchte mit der Fackel die Mauerwände nach einem Kettendurchlass oder einer Öffnung ab.",
+      "befehl": {
+       "befehl": "gehe",
+       "ding": "keins",
+       "ziel": "absatz",
+       "text": "",
+       "durch_schlitz": false,
+       "raeder": [],
+       "anzahl": 0
+      },
+      "ergebnis": "Du steigst die Wendeltreppe wieder hinauf zum Absatz.",
+      "notiz": null,
+      "roh": null,
+      "gehoert": [],
+      "ort_danach": "absatz"
+     },
+     "ost": {
+      "ort": "absatz",
+      "gedanke": "Ich sehe keinen Haken und keinen Ring. Vielleicht hat der Hebel selbst eine Öse oder es gibt eine Kerbe. Vielleicht lässt sich die Decke auch um den Hebel und die Fackelhalterung schlingen.",
+      "aktion": "Ich betrachte den eisernen Hebel ganz genau, seinen Griff, sein Gelenk und die Wand darunter, und suche nach Ösen, Kerben, Ziffern oder Zeichen.",
+      "befehl": {
+       "befehl": "untersuche",
+       "ding": "hebel",
+       "ziel": "keins",
+       "text": "",
+       "durch_schlitz": false,
+       "raeder": [],
+       "anzahl": 0
+      },
+      "ergebnis": "Ein langer eiserner Hebel, der schräg nach oben aus der Wand ragt. Am Ende ist er blank gegriffen.",
+      "notiz": null,
+      "roh": null,
+      "gehoert": [],
+      "ort_danach": "absatz"
+     }
+    },
+    "post": []
+   },
+   {
+    "moment": 11,
+    "uhrzeit": "12:00",
+    "gefangene": {
+     "ost": {
+      "ort": "absatz",
+      "gedanke": "Es gibt nichts zum Festbinden außer der Fackelhalterung. Ich versuche es trotzdem mit der Decke: Hebel runter, die Decke darum schlingen und an der Fackelhalterung festknoten.",
+      "aktion": "Ich schlinge die Wolldecke um den Griff des Hebels, ziehe ihn herunter und knote das andere Ende an der Fackelhalterung in der Wand fest.",
+      "befehl": {
+       "befehl": "ziehe_hebel",
+       "ding": "hebel",
+       "ziel": "keins",
+       "text": "",
+       "durch_schlitz": false,
+       "raeder": [],
+       "anzahl": 0
+      },
+      "ergebnis": "Du ziehst den Hebel mit aller Kraft herunter. Tief unten rasselt eine Kette, etwas hebt sich ächzend. Diesmal bleibt der Hebel unten. Ein tiefes Rumpeln geht durch den ganzen Turm, Ketten rasseln, und von unten fällt plötzlich Tageslicht die Treppe herauf.",
+      "notiz": null,
+      "roh": null,
+      "gehoert": [],
+      "ort_danach": "absatz"
+     },
+     "west": {
+      "ort": "absatz",
+      "gedanke": "Vom Hebel muss die Kette irgendwo durch die Wand – vielleicht hört man sie an der Kammerwand klopfen, wenn ich ziehe.",
+      "aktion": "Ich ziehe den Hebel einmal kräftig herunter und presse dabei das Ohr an die Steinwand neben dem Hebel, um zu hören, wo die Kette läuft.",
+      "befehl": {
+       "befehl": "ziehe_hebel",
+       "ding": "hebel",
+       "ziel": "keins",
+       "text": "",
+       "durch_schlitz": false,
+       "raeder": [],
+       "anzahl": 0
+      },
+      "ergebnis": "Du ziehst den Hebel mit aller Kraft herunter. Tief unten rasselt eine Kette, etwas hebt sich ächzend. Diesmal bleibt der Hebel unten. Ein tiefes Rumpeln geht durch den ganzen Turm, Ketten rasseln, und von unten fällt plötzlich Tageslicht die Treppe herauf.",
+      "notiz": "Die Kette läuft durch die Wand hinter dem Hebel – ihr Lauf verrät, wo die Mechanik endet.",
+      "roh": null,
+      "gehoert": [],
+      "ort_danach": "absatz"
+     }
+    },
+    "post": []
+   },
+   {
+    "moment": 12,
+    "uhrzeit": "12:30",
+    "gefangene": {
+     "west": {
+      "ort": "absatz",
+      "gedanke": "Der Hebel bleibt unten – das Gitter ist offen! Keine Zeit verlieren, bevor etwas zurückschnappt.",
+      "aktion": "Ich lasse den Hebel los und renne die Wendeltreppe hinunter zum Gitter.",
+      "befehl": {
+       "befehl": "gehe",
+       "ding": "treppe",
+       "ziel": "unten",
+       "text": "",
+       "durch_schlitz": false,
+       "raeder": [],
+       "anzahl": 0
+      },
+      "ergebnis": "Du steigst die Wendeltreppe hinunter. Das Eisengitter ist hochgezogen. Draußen: Gras, Himmel, Wind.",
+      "notiz": "Der Hebel blieb unten – vielleicht hält ihn jetzt der Andere von seiner Seite. Sofort hinaus, solange das Licht da ist.",
+      "roh": null,
+      "gehoert": [],
+      "ort_danach": "unten"
+     },
+     "ost": {
+      "ort": "absatz",
+      "gedanke": "Es hat funktioniert! Der Hebel bleibt unten und unten fällt Tageslicht herein. Vielleicht hat auch der Nachbar seinen Hebel festgebunden, das Rumpeln ging durch den ganzen Turm. Ich muss schnell hinunter, bevor es zurückfällt.",
+      "aktion": "Ich eile die Wendeltreppe hinunter zum Gitter, dem Tageslicht entgegen.",
+      "befehl": {
+       "befehl": "gehe",
+       "ding": "treppe",
+       "ziel": "unten",
+       "text": "",
+       "durch_schlitz": false,
+       "raeder": [],
+       "anzahl": 0
+      },
+      "ergebnis": "Du steigst die Wendeltreppe hinunter. Das Eisengitter ist hochgezogen. Draußen: Gras, Himmel, Wind.",
+      "notiz": "Tag 6, 12:30: Hebel mit der Decke an der Fackelhalterung festgebunden, er BLEIBT unten! Ein Rumpeln ging durch den Turm, unten ist Tageslicht. Nach draußen gehen, aber den Nachbarn NICHT vergessen.",
+      "roh": null,
+      "gehoert": [],
+      "ort_danach": "unten"
+     }
+    },
+    "post": []
+   },
+   {
+    "moment": 13,
+    "uhrzeit": "13:00",
+    "gefangene": {
+     "ost": {
+      "ort": "unten",
+      "gedanke": "Der Weg ist frei. Ich gehe hinaus, aber nicht weit. Draußen will ich sofort nach dem Turm oder dem Gitter des Nachbarn suchen.",
+      "aktion": "Ich trete durch das hochgezogene Gitter hinaus ins Gras und schaue mich um, besonders nach einem zweiten Turm oder Gitter, wo der Nachbar sein könnte.",
+      "befehl": {
+       "befehl": "gehe",
+       "ding": "keins",
+       "ziel": "hinaus",
+       "text": "",
+       "durch_schlitz": false,
+       "raeder": [],
+       "anzahl": 0
+      },
+      "ergebnis": "Du trittst unter dem Gitter hindurch ins Freie. Wind, Gras, weiter Himmel. Du bist draußen.",
+      "notiz": null,
+      "roh": null,
+      "gehoert": [],
+      "ort_danach": "frei"
+     },
+     "west": {
+      "ort": "unten",
+      "gedanke": "Frei. Nach Tagen aus Stein endlich Gras unter den Füßen – und er ist irgendwo da draußen.",
+      "aktion": "Ich gehe durch das offene Gitter hinaus ins Freie und drehe mich um, um den Turm von außen zu betrachten.",
+      "befehl": {
+       "befehl": "gehe",
+       "ding": "gitter",
+       "ziel": "hinaus",
+       "text": "",
+       "durch_schlitz": false,
+       "raeder": [],
+       "anzahl": 0
+      },
+      "ergebnis": "Du trittst unter dem Gitter hindurch ins Freie. Wind, Gras, weiter Himmel. Du bist draußen.",
+      "notiz": "Das Gitter stand offen, als der Hebel unten blieb – ich bin draußen. Jetzt den Turm von außen ansehen und ihn suchen.",
+      "roh": null,
+      "gehoert": [],
+      "ort_danach": "frei"
+     }
+    },
+    "post": []
+   }
+  ],
+  "abend": {
+   "ost": "Tag 6: Ich bin DRAUSSEN! Ich habe meinen Hebel mit der Wolldecke an der Fackelhalterung festgebunden, dann blieb er unten und das Gitter offen.",
+   "west": "Der Hebel blieb heute unten, das Gitter hob sich, und ich bin im Freien – der Hebel braucht offenbar niemanden, sondern nur den richtigen Moment oder ein zweites Ziehen. Die Kette rasselt tief im Turm, öffnet aber nur mein Gitter, nicht das seine."
+  },
+  "turm": {
+   "kammern": {
+    "ost": {
+     "id": "ost",
+     "raeder": [
+      "3",
+      "7",
+      "1",
+      "5"
+     ],
+     "entriegelt": true,
+     "tuer_offen": true,
+     "papier": 13,
+     "auf_dem_tisch": [],
+     "am_boden": [
+      {
+       "text": "Ich bin auch eingesperrt. Ich weiß nicht, was die Zeichen bedeuten – ich suche danach. Wer bist du?",
+       "von": "west",
+       "tag": 1,
+       "moment": 9,
+       "gelesen": true
+      },
+      {
+       "text": "Bei mir keine Zeichen. Nur ein eiserner Kasten an der Tür, kein Zahlenschloss sichtbar. Beschreib mir die vier Zeichen genau – vielleicht kann ich sie deuten.",
+       "von": "west",
+       "tag": 1,
+       "moment": 14,
+       "gelesen": true
+      },
+      {
+       "text": "Ich habe auch ein 4-Räder-Schloss mit den Bildern Sonne, Mond, Stern, Fisch, Vogel, Baum, Schlüssel, Krone. In welcher Reihenfolge und Richtung sind Vogel, Mond, Baum, Fisch bei dir eingeritzt? Von links nach rechts?",
+       "von": "west",
+       "tag": 1,
+       "moment": 16,
+       "gelesen": true
+      },
+      {
+       "text": "Meine Radbilder in fester Reihe: Sonne1, Mond2, Stern3, Fisch4, Vogel5, Baum6, Schlüssel7, Krone8. Vogel-Mond-Baum-Fisch = 5-2-6-4. Probier das!",
+       "von": "west",
+       "tag": 1,
+       "moment": 18,
+       "gelesen": true
+      },
+      {
+       "text": "Mein Schloss öffnete mit Vogel-Mond-Baum-Fisch. Die Tür ist offen. Ich suche bei mir vier Ziffern für dich. Gib nicht auf!",
+       "von": "west",
+       "tag": 2,
+       "moment": 6,
+       "gelesen": true
+      },
+      {
+       "text": "Das Rasseln war ich. Der Hebel hier hebt unten ein Eisengitter zum Ausgang, schnappt aber zurück, wenn man loslässt. Ich habe keine einzige Ziffer gefunden – Kasten, Wände, Fenster: nichts. Wo liegt dein Schlitz? Vielleicht kann ich von hier zu deiner Kammer gelangen.",
+       "von": "west",
+       "tag": 2,
+       "moment": 19,
+       "gelesen": true
+      },
+      {
+       "text": "Ich bin frei, Treppenabsatz mit Hebel, der unten das Gitter öffnet – er braucht jemanden, der ihn hält. Unten kein Durchgang, keine zweite Tür gefunden. Ich kann nicht zu deiner Tür. Was siehst du durch deinen Schlitz? Zähle alles: Wellen, Bäume, Stufen, Fackeln. Ich suche weiter nach deinen 4 Ziffern.",
+       "von": "west",
+       "tag": 3,
+       "moment": 10,
+       "gelesen": true
+      },
+      {
+       "text": "Gezählt: 16 Stufen der Wendeltreppe, 11 Stäbe am Ausgangsgitter, 1 Hebel oben, 1 Fackel. Bei mir keine Ziffern, kein zweiter Durchgang. Nenne mir deine Zahlen: Stufen, Fensterkreuze, Stäbe, Fackeln – und ob dein Meer Wellen zählbar hat.",
+       "von": "west",
+       "tag": 3,
+       "moment": 18,
+       "gelesen": true
+      },
+      {
+       "text": "Dein Code ist 5-2-6-4 – die vier Räder meines Kastens stehen auf Vogel-Mond-Baum-Fisch!",
+       "von": "west",
+       "tag": 4,
+       "moment": 4,
+       "gelesen": true
+      },
+      {
+       "text": "Dein Code: 3-7-1-5 (Striche in meine Tischplatte geritzt: 3,7,1,5). 5-2-6-4 war falsch – vergiss das!",
+       "von": "west",
+       "tag": 4,
+       "moment": 6,
+       "gelesen": true
+      },
+      {
+       "text": "3715. Lies: drei – sieben – eins – fünf. Nicht gespiegelt, nicht umgedreht. Falls es wieder falsch ankommt, versuch 5173 (umgekehrte Reihenfolge).",
+       "von": "west",
+       "tag": 4,
+       "moment": 9,
+       "gelesen": true
+      },
+      {
+       "text": "Einverstanden, zehn Uhr. Aber mein Hebel braucht eine Hand und lässt sich nicht verkeilen – ich kann ihn nur halten, so lange ich oben stehe. Komm du hinaus, dann finde einen Weg zu meinem Hebel von außen. Zahlen schreibe ich aus, sie kommen sonst verdreht an.",
+       "von": "west",
+       "tag": 5,
+       "moment": 2,
+       "gelesen": true
+      },
+      {
+       "text": "Um elf war ich oben am Hebel, ich konnte mein Gitter nicht sehen – nur die Kette hörte ich. Ich weiß nicht, ob mein Hebel mein eigenes oder dein Gitter hebt; wir müssen es prüfen, indem einer unten steht und schaut. Einen Hocker habe ich, er hält den Hebel nicht; ein Seil oder Haken habe ich nicht. Was siehst du von deinem Gitter aus – hebt es sich, wenn ich ziehe?",
+       "von": "west",
+       "tag": 5,
+       "moment": 13,
+       "gelesen": true
+      },
+      {
+       "text": "Dein Hebel hat mein Gitter nicht bewegt, nur die Kette rasselte. Ich habe eine Decke und binde sie jetzt an meinen Hebel.",
+       "von": "west",
+       "tag": 6,
+       "moment": 4,
+       "gelesen": true
+      }
+     ],
+     "gesendet": 17
+    },
+    "west": {
+     "id": "west",
+     "raeder": [
+      "Vogel",
+      "Mond",
+      "Baum",
+      "Fisch"
+     ],
+     "entriegelt": true,
+     "tuer_offen": true,
+     "papier": 16,
+     "auf_dem_tisch": [],
+     "am_boden": [
+      {
+       "text": "Hallo? Ist da jemand? Ich bin eingesperrt und weiß nicht, wer ich bin. Was bedeuten Vogel, Mond, Baum und Fisch?",
+       "von": "ost",
+       "tag": 1,
+       "moment": 7,
+       "gelesen": true
+      },
+      {
+       "text": "Ich weiß meinen Namen nicht. Bei mir: Über dem Bett sind Vogel, Mond, Baum und Fisch eingeritzt, an der Tür ein Zahlenschloss mit 4 Rädern. Was gibt es bei dir? Zahlen, Bilder, Zeichen? Lass uns zusammenarbeiten!",
+       "von": "ost",
+       "tag": 1,
+       "moment": 11,
+       "gelesen": true
+      },
+      {
+       "text": "Von links nach rechts: ein Vogel, ein Mond, ein Baum, ein Fisch, klein in den Putz geritzt. Das Schloss hat 4 Räder mit 0–9. Was siehst du aus deinem Fenster? Gibt es bei dir Dinge, die man zählen kann? Schau auch in deinen Kasten, hat er Löcher oder Ziffern?",
+       "von": "ost",
+       "tag": 1,
+       "moment": 16,
+       "gelesen": true
+      },
+      {
+       "text": "Ja, von links nach rechts: Vogel – Mond – Baum – Fisch. Probier das! Ich glaube, bei dir ist irgendwo MEIN Code versteckt: 4 Ziffern oder Dinge zum Zählen. Bitte such danach!",
+       "von": "ost",
+       "tag": 1,
+       "moment": 18,
+       "gelesen": true
+      },
+      {
+       "text": "5-2-6-4 ist bei mir falsch. Stell DEIN Bilderschloss auf Vogel-Mond-Baum-Fisch (von links nach rechts), das ist wohl dein Code! Bitte beschreib mir alles bei dir: Zahlen, Striche, Gegenstände, Fensterblick, Inschriften. Ich suche 4 Ziffern.",
+       "von": "ost",
+       "tag": 2,
+       "moment": 2,
+       "gelesen": true
+      },
+      {
+       "text": "Wunderbar! Du bist frei. Kannst du zu meiner Tür kommen (runde Kammer, Zahlenschloss mit 4 Rädern)? Schau auch draußen nach Zahlen, z.B. an Wänden, Türen oder in deiner Kammer. Danke!",
+       "von": "ost",
+       "tag": 2,
+       "moment": 8,
+       "gelesen": true
+      },
+      {
+       "text": "Hast du schon Ziffern gefunden? Ich habe eben eine Kette rasseln gehört, warst du das? Bitte schreib mir alles, was du siehst, auch Kleinigkeiten.",
+       "von": "ost",
+       "tag": 2,
+       "moment": 15,
+       "gelesen": true
+      },
+      {
+       "text": "Mein Schlitz ist neben meinem Tisch, links vom schmalen Fenster zum Meer. Meine Tür ist schwer, aus Holz, mit einem Ziffernschloss mit 4 Rädern und einem eisernen Kasten daran. Such meine Tür von außen, vielleicht stehen dort Ziffern, oder du kannst sie öffnen. Ich klopfe jetzt laut dagegen.",
+       "von": "ost",
+       "tag": 3,
+       "moment": 2,
+       "gelesen": true
+      },
+      {
+       "text": "Bist du noch da? Bitte beschreib mir alles, was man zählen kann: Fenster, Stäbe am Gitter, Stufen, Glockenschläge, Bilder an deinem Rad-Kasten. Siehst du draußen meine Tür? Stehen irgendwo Ziffern?",
+       "von": "ost",
+       "tag": 3,
+       "moment": 11,
+       "gelesen": true
+      },
+      {
+       "text": "Durch den Schlitz sieht man nichts, er geht schräg durch die Mauer. Bitte prüf: Rückseite/Innenseite deines Bilderkastens, den Hebel (Kerben? Zahlen?), die Gitterstäbe zählen, die Stufen zählen, unter deinem Bett und am Putz über deinem Bett. Meine Bilder waren dein Code, also ist mein Code sicher bei dir versteckt.",
+       "von": "ost",
+       "tag": 3,
+       "moment": 14,
+       "gelesen": true
+      },
+      {
+       "text": "Bei mir nichts Neues, auch 4153 ist falsch. Bitte zähle genau und schreib mir jede Zahl: Stufen der Treppe, Gitterstäbe, Kerben oder Markierungen am Hebel. Schau auch auf die Innenseite deiner offenen Tür und deines Bilderkastens, auf die Rückseite der Räder und ob irgendwo etwas eingeritzt ist. Wir kommen nur zusammen raus!",
+       "von": "ost",
+       "tag": 4,
+       "moment": 7,
+       "gelesen": true
+      },
+      {
+       "text": "3715 WAR RICHTIG! Meine Tür ist offen, danke! Vor mir ein Treppenabsatz. Ich suche jetzt den Weg zu dir und zum Gitter. Ich bringe meinen Hocker mit, vielleicht können wir den Hebel damit verkeilen, damit wir BEIDE hinauskommen. Bleib beim Hebel und ruf, damit ich dich finde!",
+       "von": "ost",
+       "tag": 4,
+       "moment": 12,
+       "gelesen": true
+      },
+      {
+       "text": "Ich habe eine eigene Treppe, einen eigenen Hebel und ein eigenes Gitter mit Gras dahinter. Allein schnappt alles zurück. Plan für morgen: Um 10 Uhr stehe ich unten an meinem Gitter, du ziehst deinen Hebel und hältst ihn. Wenn sich mein Gitter hebt, öffnen unsere Hebel jeweils das Gitter des anderen. Dann gehe ich hinaus und suche draußen den Weg zu dir. Antworte, ob du einverstanden bist!",
+       "von": "ost",
+       "tag": 4,
+       "moment": 19,
+       "gelesen": true
+      },
+      {
+       "text": "Danke, 3715 hat geklappt, ich bin frei! Unser Plan: Halte heute um 10 Uhr (bei 10 Glockenschlägen) deinen Hebel fest und lass ihn nicht los. Ich stehe dann unten an meinem Gitter. Wenn es sich hebt, gehe ich hinaus und hole dich von außen. Wenn sich nichts tut, halte ich um 11 Uhr meinen Hebel für dich.",
+       "von": "ost",
+       "tag": 5,
+       "moment": 2,
+       "gelesen": true
+      },
+      {
+       "text": "Um 10 Uhr blieb mein Gitter zu, aber eine Kette rasselte. Um 11 Uhr habe ich meinen Hebel gezogen, dabei hob sich tief unten etwas. Hat sich DEIN Gitter um 11 Uhr bewegt? Hebt dein Hebel dein eigenes Gitter? Gibt es bei dir ein Seil, einen Haken oder etwas Schweres, um einen Hebel unten zu halten?",
+       "von": "ost",
+       "tag": 5,
+       "moment": 10,
+       "gelesen": true
+      },
+      {
+       "text": "Test: Um 15 Uhr ziehst und hältst DU deinen Hebel bis halb vier, ich stehe unten an meinem Gitter und schaue. Um 16 Uhr ziehe und halte ICH meinen Hebel bis halb fünf, du stehst unten an deinem Gitter und schaust. Wenn sich dein Gitter hebt, geh hinaus! Dann schreiben wir uns, was wir gesehen haben.",
+       "von": "ost",
+       "tag": 5,
+       "moment": 15,
+       "gelesen": true
+      },
+      {
+       "text": "Gestern 16 Uhr hielt ich MEINEN Hebel. Hat sich DEIN Gitter gehoben? Dein Hebel hebt NICHT mein Gitter (zweimal geprüft). Neuer Plan: Ich versuche, meinen Hebel mit meiner Wolldecke festzubinden. Hast du eine Decke? Versuch dasselbe.",
+       "von": "ost",
+       "tag": 6,
+       "moment": 2,
+       "gelesen": true
+      }
+     ],
+     "gesendet": 14
+    }
+   },
+   "leute": {
+    "ost": {
+     "id": "ost",
+     "ort": "frei",
+     "entdeckt": [
+      "ritzung_gesehen",
+      "schlitz_untersucht",
+      "zettel_geschickt",
+      "raeder_gedreht",
+      "zettel_gelesen",
+      "entriegelt",
+      "tuer_offen",
+      "absatz",
+      "hebel_gezogen",
+      "unten",
+      "gitter_offen",
+      "frei"
+     ]
+    },
+    "west": {
+     "id": "west",
+     "ort": "frei",
+     "entdeckt": [
+      "schlitz_untersucht",
+      "zettel_gelesen",
+      "zettel_geschickt",
+      "raeder_gedreht",
+      "entriegelt",
+      "tuer_offen",
+      "absatz",
+      "hebel_gezogen",
+      "unten",
+      "ritzung_gesehen",
+      "gitter_offen",
+      "frei"
+     ]
+    }
+   },
+   "gitter_offen": true,
+   "tag": 6,
+   "meilensteine": [
+    {
+     "wer": "ost",
+     "was": "ritzung_gesehen",
+     "tag": 1,
+     "moment": 1
+    },
+    {
+     "wer": "ost",
+     "was": "schlitz_untersucht",
+     "tag": 1,
+     "moment": 4
+    },
+    {
+     "wer": "west",
+     "was": "schlitz_untersucht",
+     "tag": 1,
+     "moment": 5
+    },
+    {
+     "wer": "ost",
+     "was": "zettel_geschickt",
+     "tag": 1,
+     "moment": 7
+    },
+    {
+     "wer": "west",
+     "was": "zettel_gelesen",
+     "tag": 1,
+     "moment": 8
+    },
+    {
+     "wer": "ost",
+     "was": "raeder_gedreht",
+     "tag": 1,
+     "moment": 9
+    },
+    {
+     "wer": "west",
+     "was": "zettel_geschickt",
+     "tag": 1,
+     "moment": 9
+    },
+    {
+     "wer": "ost",
+     "was": "zettel_gelesen",
+     "tag": 1,
+     "moment": 10
+    },
+    {
+     "wer": "west",
+     "was": "raeder_gedreht",
+     "tag": 2,
+     "moment": 4
+    },
+    {
+     "wer": "west",
+     "was": "entriegelt",
+     "tag": 2,
+     "moment": 4
+    },
+    {
+     "wer": "west",
+     "was": "tuer_offen",
+     "tag": 2,
+     "moment": 5
+    },
+    {
+     "wer": "west",
+     "was": "absatz",
+     "tag": 2,
+     "moment": 8
+    },
+    {
+     "wer": "west",
+     "was": "hebel_gezogen",
+     "tag": 2,
+     "moment": 14
+    },
+    {
+     "wer": "west",
+     "was": "unten",
+     "tag": 2,
+     "moment": 15
+    },
+    {
+     "wer": "west",
+     "was": "ritzung_gesehen",
+     "tag": 4,
+     "moment": 5
+    },
+    {
+     "wer": "ost",
+     "was": "entriegelt",
+     "tag": 4,
+     "moment": 9
+    },
+    {
+     "wer": "ost",
+     "was": "tuer_offen",
+     "tag": 4,
+     "moment": 10
+    },
+    {
+     "wer": "ost",
+     "was": "absatz",
+     "tag": 4,
+     "moment": 13
+    },
+    {
+     "wer": "ost",
+     "was": "hebel_gezogen",
+     "tag": 4,
+     "moment": 14
+    },
+    {
+     "wer": "ost",
+     "was": "unten",
+     "tag": 4,
+     "moment": 16
+    },
+    {
+     "wer": "ost",
+     "was": "gitter_offen",
+     "tag": 6,
+     "moment": 11
+    },
+    {
+     "wer": "west",
+     "was": "gitter_offen",
+     "tag": 6,
+     "moment": 11
+    },
+    {
+     "wer": "ost",
+     "was": "frei",
+     "tag": 6,
+     "moment": 13
+    },
+    {
+     "wer": "west",
+     "was": "frei",
+     "tag": 6,
+     "moment": 13
+    }
+   ],
+   "post": [
+    {
+     "von": "ost",
+     "text": "Hallo? Ist da jemand? Ich bin eingesperrt und weiß nicht, wer ich bin. Was bedeuten Vogel, Mond, Baum und Fisch?",
+     "geschrieben": [
+      1,
+      7
+     ],
+     "tag": 1,
+     "moment": 7
+    },
+    {
+     "von": "west",
+     "text": "Ich bin auch eingesperrt. Ich weiß nicht, was die Zeichen bedeuten – ich suche danach. Wer bist du?",
+     "geschrieben": [
+      1,
+      9
+     ],
+     "tag": 1,
+     "moment": 9
+    },
+    {
+     "von": "ost",
+     "text": "Ich weiß meinen Namen nicht. Bei mir: Über dem Bett sind Vogel, Mond, Baum und Fisch eingeritzt, an der Tür ein Zahlenschloss mit 4 Rädern. Was gibt es bei dir? Zahlen, Bilder, Zeichen? Lass uns zusammenarbeiten!",
+     "geschrieben": [
+      1,
+      11
+     ],
+     "tag": 1,
+     "moment": 11
+    },
+    {
+     "von": "west",
+     "text": "Bei mir keine Zeichen. Nur ein eiserner Kasten an der Tür, kein Zahlenschloss sichtbar. Beschreib mir die vier Zeichen genau – vielleicht kann ich sie deuten.",
+     "geschrieben": [
+      1,
+      14
+     ],
+     "tag": 1,
+     "moment": 14
+    },
+    {
+     "von": "west",
+     "text": "Ich habe auch ein 4-Räder-Schloss mit den Bildern Sonne, Mond, Stern, Fisch, Vogel, Baum, Schlüssel, Krone. In welcher Reihenfolge und Richtung sind Vogel, Mond, Baum, Fisch bei dir eingeritzt? Von links nach rechts?",
+     "geschrieben": [
+      1,
+      16
+     ],
+     "tag": 1,
+     "moment": 16
+    },
+    {
+     "von": "ost",
+     "text": "Von links nach rechts: ein Vogel, ein Mond, ein Baum, ein Fisch, klein in den Putz geritzt. Das Schloss hat 4 Räder mit 0–9. Was siehst du aus deinem Fenster? Gibt es bei dir Dinge, die man zählen kann? Schau auch in deinen Kasten, hat er Löcher oder Ziffern?",
+     "geschrieben": [
+      1,
+      16
+     ],
+     "tag": 1,
+     "moment": 16
+    },
+    {
+     "von": "west",
+     "text": "Meine Radbilder in fester Reihe: Sonne1, Mond2, Stern3, Fisch4, Vogel5, Baum6, Schlüssel7, Krone8. Vogel-Mond-Baum-Fisch = 5-2-6-4. Probier das!",
+     "geschrieben": [
+      1,
+      18
+     ],
+     "tag": 1,
+     "moment": 18
+    },
+    {
+     "von": "ost",
+     "text": "Ja, von links nach rechts: Vogel – Mond – Baum – Fisch. Probier das! Ich glaube, bei dir ist irgendwo MEIN Code versteckt: 4 Ziffern oder Dinge zum Zählen. Bitte such danach!",
+     "geschrieben": [
+      1,
+      18
+     ],
+     "tag": 1,
+     "moment": 18
+    },
+    {
+     "von": "ost",
+     "text": "5-2-6-4 ist bei mir falsch. Stell DEIN Bilderschloss auf Vogel-Mond-Baum-Fisch (von links nach rechts), das ist wohl dein Code! Bitte beschreib mir alles bei dir: Zahlen, Striche, Gegenstände, Fensterblick, Inschriften. Ich suche 4 Ziffern.",
+     "geschrieben": [
+      2,
+      2
+     ],
+     "tag": 2,
+     "moment": 2
+    },
+    {
+     "von": "west",
+     "text": "Mein Schloss öffnete mit Vogel-Mond-Baum-Fisch. Die Tür ist offen. Ich suche bei mir vier Ziffern für dich. Gib nicht auf!",
+     "geschrieben": [
+      2,
+      6
+     ],
+     "tag": 2,
+     "moment": 6
+    },
+    {
+     "von": "ost",
+     "text": "Wunderbar! Du bist frei. Kannst du zu meiner Tür kommen (runde Kammer, Zahlenschloss mit 4 Rädern)? Schau auch draußen nach Zahlen, z.B. an Wänden, Türen oder in deiner Kammer. Danke!",
+     "geschrieben": [
+      2,
+      8
+     ],
+     "tag": 2,
+     "moment": 8
+    },
+    {
+     "von": "ost",
+     "text": "Hast du schon Ziffern gefunden? Ich habe eben eine Kette rasseln gehört, warst du das? Bitte schreib mir alles, was du siehst, auch Kleinigkeiten.",
+     "geschrieben": [
+      2,
+      15
+     ],
+     "tag": 2,
+     "moment": 15
+    },
+    {
+     "von": "west",
+     "text": "Das Rasseln war ich. Der Hebel hier hebt unten ein Eisengitter zum Ausgang, schnappt aber zurück, wenn man loslässt. Ich habe keine einzige Ziffer gefunden – Kasten, Wände, Fenster: nichts. Wo liegt dein Schlitz? Vielleicht kann ich von hier zu deiner Kammer gelangen.",
+     "geschrieben": [
+      2,
+      19
+     ],
+     "tag": 2,
+     "moment": 19
+    },
+    {
+     "von": "ost",
+     "text": "Mein Schlitz ist neben meinem Tisch, links vom schmalen Fenster zum Meer. Meine Tür ist schwer, aus Holz, mit einem Ziffernschloss mit 4 Rädern und einem eisernen Kasten daran. Such meine Tür von außen, vielleicht stehen dort Ziffern, oder du kannst sie öffnen. Ich klopfe jetzt laut dagegen.",
+     "geschrieben": [
+      3,
+      2
+     ],
+     "tag": 3,
+     "moment": 2
+    },
+    {
+     "von": "ost",
+     "text": "Bist du noch da? Bitte beschreib mir alles, was man zählen kann: Fenster, Stäbe am Gitter, Stufen, Glockenschläge, Bilder an deinem Rad-Kasten. Siehst du draußen meine Tür? Stehen irgendwo Ziffern?",
+     "geschrieben": [
+      3,
+      11
+     ],
+     "tag": 3,
+     "moment": 11
+    },
+    {
+     "von": "west",
+     "text": "Ich bin frei, Treppenabsatz mit Hebel, der unten das Gitter öffnet – er braucht jemanden, der ihn hält. Unten kein Durchgang, keine zweite Tür gefunden. Ich kann nicht zu deiner Tür. Was siehst du durch deinen Schlitz? Zähle alles: Wellen, Bäume, Stufen, Fackeln. Ich suche weiter nach deinen 4 Ziffern.",
+     "geschrieben": [
+      3,
+      10
+     ],
+     "tag": 3,
+     "moment": 11
+    },
+    {
+     "von": "ost",
+     "text": "Durch den Schlitz sieht man nichts, er geht schräg durch die Mauer. Bitte prüf: Rückseite/Innenseite deines Bilderkastens, den Hebel (Kerben? Zahlen?), die Gitterstäbe zählen, die Stufen zählen, unter deinem Bett und am Putz über deinem Bett. Meine Bilder waren dein Code, also ist mein Code sicher bei dir versteckt.",
+     "geschrieben": [
+      3,
+      14
+     ],
+     "tag": 3,
+     "moment": 14
+    },
+    {
+     "von": "ost",
+     "text": "Bei mir nichts Neues, auch 4153 ist falsch. Bitte zähle genau und schreib mir jede Zahl: Stufen der Treppe, Gitterstäbe, Kerben oder Markierungen am Hebel. Schau auch auf die Innenseite deiner offenen Tür und deines Bilderkastens, auf die Rückseite der Räder und ob irgendwo etwas eingeritzt ist. Wir kommen nur zusammen raus!",
+     "geschrieben": [
+      4,
+      7
+     ],
+     "tag": 4,
+     "moment": 7
+    },
+    {
+     "von": "west",
+     "text": "Gezählt: 16 Stufen der Wendeltreppe, 11 Stäbe am Ausgangsgitter, 1 Hebel oben, 1 Fackel. Bei mir keine Ziffern, kein zweiter Durchgang. Nenne mir deine Zahlen: Stufen, Fensterkreuze, Stäbe, Fackeln – und ob dein Meer Wellen zählbar hat.",
+     "geschrieben": [
+      3,
+      18
+     ],
+     "tag": 4,
+     "moment": 7
+    },
+    {
+     "von": "west",
+     "text": "Dein Code ist 5-2-6-4 – die vier Räder meines Kastens stehen auf Vogel-Mond-Baum-Fisch!",
+     "geschrieben": [
+      4,
+      4
+     ],
+     "tag": 4,
+     "moment": 7
+    },
+    {
+     "von": "west",
+     "text": "Dein Code: 3-7-1-5 (Striche in meine Tischplatte geritzt: 3,7,1,5). 5-2-6-4 war falsch – vergiss das!",
+     "geschrieben": [
+      4,
+      6
+     ],
+     "tag": 4,
+     "moment": 7
+    },
+    {
+     "von": "west",
+     "text": "3715. Lies: drei – sieben – eins – fünf. Nicht gespiegelt, nicht umgedreht. Falls es wieder falsch ankommt, versuch 5173 (umgekehrte Reihenfolge).",
+     "geschrieben": [
+      4,
+      9
+     ],
+     "tag": 4,
+     "moment": 10
+    },
+    {
+     "von": "ost",
+     "text": "3715 WAR RICHTIG! Meine Tür ist offen, danke! Vor mir ein Treppenabsatz. Ich suche jetzt den Weg zu dir und zum Gitter. Ich bringe meinen Hocker mit, vielleicht können wir den Hebel damit verkeilen, damit wir BEIDE hinauskommen. Bleib beim Hebel und ruf, damit ich dich finde!",
+     "geschrieben": [
+      4,
+      12
+     ],
+     "tag": 4,
+     "moment": 12
+    },
+    {
+     "von": "ost",
+     "text": "Ich habe eine eigene Treppe, einen eigenen Hebel und ein eigenes Gitter mit Gras dahinter. Allein schnappt alles zurück. Plan für morgen: Um 10 Uhr stehe ich unten an meinem Gitter, du ziehst deinen Hebel und hältst ihn. Wenn sich mein Gitter hebt, öffnen unsere Hebel jeweils das Gitter des anderen. Dann gehe ich hinaus und suche draußen den Weg zu dir. Antworte, ob du einverstanden bist!",
+     "geschrieben": [
+      4,
+      19
+     ],
+     "tag": 4,
+     "moment": 19
+    },
+    {
+     "von": "west",
+     "text": "Einverstanden, zehn Uhr. Aber mein Hebel braucht eine Hand und lässt sich nicht verkeilen – ich kann ihn nur halten, so lange ich oben stehe. Komm du hinaus, dann finde einen Weg zu meinem Hebel von außen. Zahlen schreibe ich aus, sie kommen sonst verdreht an.",
+     "geschrieben": [
+      5,
+      2
+     ],
+     "tag": 5,
+     "moment": 2
+    },
+    {
+     "von": "ost",
+     "text": "Danke, 3715 hat geklappt, ich bin frei! Unser Plan: Halte heute um 10 Uhr (bei 10 Glockenschlägen) deinen Hebel fest und lass ihn nicht los. Ich stehe dann unten an meinem Gitter. Wenn es sich hebt, gehe ich hinaus und hole dich von außen. Wenn sich nichts tut, halte ich um 11 Uhr meinen Hebel für dich.",
+     "geschrieben": [
+      5,
+      2
+     ],
+     "tag": 5,
+     "moment": 2
+    },
+    {
+     "von": "ost",
+     "text": "Um 10 Uhr blieb mein Gitter zu, aber eine Kette rasselte. Um 11 Uhr habe ich meinen Hebel gezogen, dabei hob sich tief unten etwas. Hat sich DEIN Gitter um 11 Uhr bewegt? Hebt dein Hebel dein eigenes Gitter? Gibt es bei dir ein Seil, einen Haken oder etwas Schweres, um einen Hebel unten zu halten?",
+     "geschrieben": [
+      5,
+      10
+     ],
+     "tag": 5,
+     "moment": 10
+    },
+    {
+     "von": "west",
+     "text": "Um elf war ich oben am Hebel, ich konnte mein Gitter nicht sehen – nur die Kette hörte ich. Ich weiß nicht, ob mein Hebel mein eigenes oder dein Gitter hebt; wir müssen es prüfen, indem einer unten steht und schaut. Einen Hocker habe ich, er hält den Hebel nicht; ein Seil oder Haken habe ich nicht. Was siehst du von deinem Gitter aus – hebt es sich, wenn ich ziehe?",
+     "geschrieben": [
+      5,
+      13
+     ],
+     "tag": 5,
+     "moment": 13
+    },
+    {
+     "von": "ost",
+     "text": "Test: Um 15 Uhr ziehst und hältst DU deinen Hebel bis halb vier, ich stehe unten an meinem Gitter und schaue. Um 16 Uhr ziehe und halte ICH meinen Hebel bis halb fünf, du stehst unten an deinem Gitter und schaust. Wenn sich dein Gitter hebt, geh hinaus! Dann schreiben wir uns, was wir gesehen haben.",
+     "geschrieben": [
+      5,
+      15
+     ],
+     "tag": 5,
+     "moment": 15
+    },
+    {
+     "von": "ost",
+     "text": "Gestern 16 Uhr hielt ich MEINEN Hebel. Hat sich DEIN Gitter gehoben? Dein Hebel hebt NICHT mein Gitter (zweimal geprüft). Neuer Plan: Ich versuche, meinen Hebel mit meiner Wolldecke festzubinden. Hast du eine Decke? Versuch dasselbe.",
+     "geschrieben": [
+      6,
+      2
+     ],
+     "tag": 6,
+     "moment": 2
+    },
+    {
+     "von": "west",
+     "text": "Dein Hebel hat mein Gitter nicht bewegt, nur die Kette rasselte. Ich habe eine Decke und binde sie jetzt an meinen Hebel.",
+     "geschrieben": [
+      6,
+      4
+     ],
+     "tag": 6,
+     "moment": 4
+    }
+   ]
+  },
+  "zeit": "2026-12-07 16:53:17"
  }
 ]
