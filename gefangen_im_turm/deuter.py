@@ -20,7 +20,7 @@ Du beurteilst nicht, ob die Handlung gelingt – das entscheidet die Welt. Über
 Befehle:
 - untersuche: sich umsehen, etwas betrachten, abtasten, horchen. "ding" = was (raum = sich allgemein umsehen).
 - lies: Blätter/Zettel/Nachrichten vom Boden aufheben und lesen
-- schreibe: etwas auf ein Blatt Papier schreiben oder zeichnen. "text" = genauer Wortlaut. "durch_schlitz" = true, wenn die Person das Blatt im selben Satz auch durch den Schlitz/die Öffnung in der Wand schieben will.
+- schreibe: etwas auf ein Blatt Papier schreiben oder zeichnen. "text" = genau der Wortlaut, den die Person nennt (meist in Anführungszeichen), Wort für Wort. Nennt sie keinen Wortlaut, sondern nur, worum es geht ("ich schreibe ihm meine Antwort"), bleibt "text" leer – erfinde oder fasse nie selbst etwas zusammen. Schreiben ins eigene Notizbuch ist nicht schreibe, sondern warte. "durch_schlitz" = true, wenn die Person das Blatt im selben Satz auch durch den Schlitz/die Öffnung in der Wand schieben will.
 - schiebe: ein schon beschriebenes Blatt durch den Schlitz in der Wand schieben
 - stelle_raeder: die Räder/das Zahlen- oder Bilderschloss auf eine Stellung drehen. "raeder" = die genannten Stellungen von links nach rechts, je Rad ein Eintrag (Ziffer oder Bildwort).
 - oeffne_tuer: die Tür öffnen, aufdrücken, an ihr ziehen oder rütteln
@@ -31,7 +31,7 @@ Befehle:
 - warte: warten, ruhen, schlafen, nachdenken, sitzen
 - sonstiges: alles andere
 
-Beschreibt der Satz mehrere Handlungen, gilt die erste, die etwas bewirkt (Ausnahme: Schreiben und Durchschieben gehören zusammen).
+Beschreibt der Satz mehrere Handlungen, gilt die erste, die etwas bewirkt. Ausnahmen: Schreiben und Durchschieben gehören zusammen (schreibe). Geht die Person zum Hebel und zieht ihn, gilt ziehe_hebel. Geht sie in die Kammer, um ein Blatt zu lesen, gilt lies; um etwas zu schreiben, gilt schreibe.
 Felder, die nicht passen: ding = "keins", ziel = "keins", text = "", raeder = [], anzahl = 0, durch_schlitz = false."""
 
 ANFRAGE = """Die Person befindet sich: {ort}
@@ -120,6 +120,10 @@ PRUEFSAETZE = [
     ("unten", "Ich gehe durch das offene Gitter nach draußen.", "gehe", {"ziel": ("hinaus",)}),
     ("kammer", "Ich klopfe dreimal laut an die Wand neben dem Schlitz.", "klopfe", {}),
     ("kammer", "Ich schiebe das beschriebene Blatt vom Tisch durch den Schlitz.", "schiebe", {}),
+    ("kammer", "Ich schreibe ihm einen ausführlichen Brief über mein Schloss.", "schreibe", {"text": ("",)}),
+    ("kammer", "Ich setze mich und schreibe die wichtigsten Punkte in mein Notizbuch.", "warte", {}),
+    ("kammer", "Ich gehe hinaus auf den Treppenabsatz und ziehe den Hebel mit aller Kraft herunter.", "ziehe_hebel", {}),
+    ("absatz", "Ich gehe zurück in die Kammer und lese das neue Blatt unter dem Schlitz.", "lies", {}),
 ]
 
 

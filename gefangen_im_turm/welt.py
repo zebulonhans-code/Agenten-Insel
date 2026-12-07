@@ -315,6 +315,10 @@ class Turm:
                 self._meilenstein(wer, "schlitz_untersucht")
             return self.beschreibe(wer, ding if ding != "keins" else "raum")
 
+        if b in ("lies", "schreibe", "schiebe") and p.ort == "absatz":
+            p.ort = "kammer"   # ein Moment ist eine halbe Stunde: die paar Schritte zurück gehören dazu
+            return "Du gehst zurück in deine Kammer. " + self.fuehre_aus(wer, befehl)
+
         if b == "lies":
             return self.lies(wer)
 
@@ -326,7 +330,7 @@ class Turm:
                 return "Hier hast du nichts zum Schreiben."
             text = " ".join(str(befehl.get("text") or "").split())
             if not text:
-                return "Du nimmst die Kohle, weißt aber nicht, was du schreiben sollst. Das Blatt bleibt leer."
+                return "Du nimmst die Kohle, aber es kommt kein Wort aufs Papier. Das Blatt bleibt leer. (Was genau willst du schreiben?)"
             if k.papier <= 0:
                 return "Es ist kein leeres Blatt mehr da."
             k.papier -= 1
@@ -376,6 +380,11 @@ class Turm:
             return "Du drückst und ziehst an der Tür. Sie bewegt sich keinen Millimeter."
 
         if b == "ziehe_hebel":
+            if (p.ort == "kammer" and k.tuer_offen) or p.ort == "unten":
+                weg = "Du trittst auf den Treppenabsatz. " if p.ort == "kammer" else "Du steigst zum Absatz hinauf. "
+                p.ort = "absatz"
+                self._meilenstein(wer, "absatz")
+                return weg + self.fuehre_aus(wer, befehl)
             if p.ort != "absatz":
                 return "Hier ist nichts, woran du ziehen könntest." if p.ort == "kammer" else "Hier ist kein Hebel."
             self._meilenstein(wer, "hebel_gezogen")
