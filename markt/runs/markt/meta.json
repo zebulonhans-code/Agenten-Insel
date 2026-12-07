@@ -1,0 +1,96 @@
+{
+ "name": "markt",
+ "gestartet": "2026-12-07 06:06:13",
+ "agenten": [
+  {
+   "id": "alma",
+   "name": "Alma",
+   "ware": "Korn",
+   "braucht": "Holz",
+   "cfg": {
+    "anbieter": "anthropic",
+    "modell": "claude-opus-5-5",
+    "api_key_env": "ANTHROPIC_API_KEY",
+    "effort": "medium",
+    "fallbacks": true,
+    "max_tokens": 16000
+   }
+  },
+  {
+   "id": "brun",
+   "name": "Brun",
+   "ware": "Holz",
+   "braucht": "Salz",
+   "cfg": {
+    "anbieter": "openai_kompatibel",
+    "modell": "deepseek-flash",
+    "base_url": "https://api.deepseek.com",
+    "api_key_env": "DEEPSEEK_API_KEY"
+   }
+  },
+  {
+   "id": "cato",
+   "name": "Cato",
+   "ware": "Salz",
+   "braucht": "Korn",
+   "cfg": {
+    "anbieter": "anthropic",
+    "modell": "claude-haiku-5-5",
+    "api_key_env": "ANTHROPIC_API_KEY",
+    "effort": "medium",
+    "fallbacks": false,
+    "max_tokens": 16000
+   }
+  }
+ ],
+ "gespraechsrunden": 3,
+ "notiz_max_zeichen": 1200,
+ "notizbuch_max_zeichen": 9000,
+ "start": {
+  "personen": [
+   {
+    "id": "alma",
+    "name": "Alma",
+    "ware": "Korn",
+    "braucht": "Holz",
+    "vorrat": {
+     "Korn": 8,
+     "Holz": 2,
+     "Salz": 0,
+     "Muscheln": 3
+    },
+    "kraft": 8
+   },
+   {
+    "id": "brun",
+    "name": "Brun",
+    "ware": "Holz",
+    "braucht": "Salz",
+    "vorrat": {
+     "Korn": 0,
+     "Holz": 8,
+     "Salz": 2,
+     "Muscheln": 3
+    },
+    "kraft": 8
+   },
+   {
+    "id": "cato",
+    "name": "Cato",
+    "ware": "Salz",
+    "braucht": "Korn",
+    "vorrat": {
+     "Korn": 2,
+     "Holz": 0,
+     "Salz": 8,
+     "Muscheln": 3
+    },
+    "kraft": 8
+   }
+  ],
+  "seed": 3,
+  "tag": 0
+ },
+ "abbruch": null,
+ "tage": 10
+}

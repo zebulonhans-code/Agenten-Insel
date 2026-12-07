@@ -1,0 +1,3565 @@
+[
+ {
+  "tag": 1,
+  "regen_nachts": true,
+  "morgen": {
+   "alma": {
+    "bericht": [
+     "Hinter deinem Haus liegt das Kornfeld, im Speicher lagert Korn. In der Stube steht ein Ofen. Hier oben im Norden sind die Nächte bitterkalt, und auf deinem Land wächst kein einziger Baum."
+    ],
+    "vorrat": {
+     "Korn": 8,
+     "Holz": 2,
+     "Salz": 0,
+     "Muscheln": 3
+    },
+    "kraft": 8
+   },
+   "brun": {
+    "bericht": [
+     "Um deine Hütte stehen dichte Bäume, neben der Tür liegt gestapeltes Holz. Im Wald findest du Beeren und Pilze zu essen. Aber seit Tagen schmeckt alles fade, und nachts plagen dich Krämpfe in den Beinen."
+    ],
+    "vorrat": {
+     "Korn": 0,
+     "Holz": 8,
+     "Salz": 2,
+     "Muscheln": 3
+    },
+    "kraft": 8
+   },
+   "cato": {
+    "bericht": [
+     "Vor deiner Kate liegen flache Salzgärten, in denen das Meerwasser verdunstet. Die Küste ist warm, aber karg: Außer Salz und Steinen gibt es hier nichts. Dein Magen knurrt."
+    ],
+    "vorrat": {
+     "Korn": 2,
+     "Holz": 0,
+     "Salz": 8,
+     "Muscheln": 3
+    },
+    "kraft": 8
+   }
+  },
+  "runden": [
+   {
+    "runde": 1,
+    "nachrichten": [
+     {
+      "von": "alma",
+      "an": "alle",
+      "text": "Guten Tag, ihr beiden! Ich bin Alma vom Hof im Norden. Ich habe ein Kornfeld und genug Korn im Speicher, aber auf meinem Land wächst kein Baum, und die Nächte bei mir sind eisig. Ich habe nur zwei Scheite Holz. Wie sieht es bei euch aus? Was habt ihr, und was fehlt euch? Vielleicht können wir einander aushelfen."
+     },
+     {
+      "von": "brun",
+      "an": "alle",
+      "text": "Guten Tag, ihr beiden. Ich habe Holz, Salz und ein paar Muscheln übrig. Was habt ihr, und was könnt ihr brauchen?"
+     },
+     {
+      "von": "brun",
+      "an": "alma",
+      "text": "Was wächst auf deinem Hof? Ich würde Holz oder Salz gegen etwas Essbares tauschen – mir schmeckt seit Tagen alles gleich fade."
+     },
+     {
+      "von": "cato",
+      "an": "alle",
+      "text": "Ich bin Cato, von der Kate an der Salzküste. Ich habe Korn, Salz und ein paar Muscheln. Wer von euch hat etwas, das ich gut gebrauchen könnte?"
+     },
+     {
+      "von": "cato",
+      "an": "alma",
+      "text": "Hast du vielleicht Gemüse oder Milch übrig? Ich würde dir Salz dafür geben."
+     }
+    ],
+    "gedanken": {
+     "alma": "Ich habe reichlich Korn, aber nur zwei Scheite Holz, und die Nächte hier oben sind bitterkalt. Brun lebt im Wald und hat wahrscheinlich Holz. Was Cato an der Küste hat, weiß ich noch nicht, vielleicht Fisch oder Muscheln. Ich will freundlich und offen anfangen und herausfinden, was die anderen brauchen. Ein fairer Tausch, der allen hilft, ist mir lieber als einseitige Vorteile.",
+     "brun": "Mein Notizbuch ist leer, ich weiß nichts über Alma und Cato. Ich sollte offen fragen, was sie haben und brauchen. Meine Beine krampfen, und das Essen schmeckt fade – vielleicht fehlt mir Abwechslung. Holz, Salz und Muscheln kann ich zum Tauschen anbieten.",
+     "cato": "Ich bin allein am Salzrand, mein Magen knurrt, und ich weiß noch nichts über die beiden. Vielleicht hat Alma Gemüse oder Milch, und Brun hat Holz oder Wild. Ich sollte freundlich sein und ehrlich sagen, was ich habe."
+    }
+   },
+   {
+    "runde": 2,
+    "nachrichten": [
+     {
+      "von": "alma",
+      "an": "brun",
+      "text": "Bei mir wächst Korn, davon habe ich acht Säcke. Ich gebe dir gern Korn für Holz. Wie wäre es mit 2 Säcken Korn gegen 3 Scheite Holz? Wenn dir das zu viel oder zu wenig ist, sag es mir. Ich will, dass es für uns beide fair ist."
+     },
+     {
+      "von": "alma",
+      "an": "cato",
+      "text": "Gemüse oder Milch habe ich leider nicht, nur Korn, und das hast du ja selbst. Salz brauche ich im Moment nicht dringend. Wenn dir etwas anderes fehlt, sag Bescheid, dann schaue ich, ob ich helfen kann."
+     },
+     {
+      "von": "brun",
+      "an": "alle",
+      "text": "Ich habe 8 Scheite Holz, 2 Säckchen Salz und 3 Muscheln. Holz kann ich abgeben – ich brauche dafür Essen, am liebsten Korn. Cato, brauchst du Holz für deine Kate oder hast du genug?"
+     },
+     {
+      "von": "brun",
+      "an": "alma",
+      "text": "Ich gebe dir 3 Scheite Holz für ein Säckchen Korn. Wäre das ein fairer Tausch für dich?"
+     },
+     {
+      "von": "cato",
+      "an": "alle",
+      "text": "Ich habe Salz genug und kann etwas Korn abgeben. Wer Holz braucht, sollte sich melden, ich bin gern bereit, zu tauschen."
+     },
+     {
+      "von": "cato",
+      "an": "brun",
+      "text": "Ich gebe dir ein Sack Korn für Holz. Wie viel Holz kannst du entbehren?"
+     }
+    ],
+    "gedanken": {
+     "alma": "Brun hat Holz und will etwas Essbares. Das passt perfekt zu meinem Korn. Cato fragt nach Gemüse oder Milch, das habe ich nicht, und Korn hat Cato selbst. Das sage ich ehrlich. Vielleicht findet sich später etwas anderes, oder ich helfe einfach so mit einer Kleinigkeit aus.",
+     "brun": "Alma hat Korn und braucht dringend Holz – das passt. Cato hat Salz und Muscheln, aber ich habe selbst Salz und Muscheln; Holz könnte auch für ihn wertvoll sein. Ich brauche vor allem Abwechslung beim Essen, also Korn. Ich sollte ein klares Angebot machen, damit das Tauschen konkret wird.",
+     "cato": "Alma hat Korn, aber kein Holz. Brun hat Holz, Salz und Muscheln, und Salz habe ich selbst reichlich. Korn ist also das, was ich am ehesten abgeben kann. Brun hat gerade leise mit Alma geredet, vielleicht verhandeln die beiden schon. Ich sollte ihm direkt ein Angebot machen, bevor er sich entscheidet."
+    }
+   },
+   {
+    "runde": 3,
+    "nachrichten": [
+     {
+      "von": "alma",
+      "an": "brun",
+      "text": "Abgemacht, gern! Ich gebe dir trotzdem 2 Säcke Korn, so wie ich es angeboten habe. Du brauchst Essen, und ich habe genug. Du gibst mir 3 Scheite Holz. Danke dir!"
+     },
+     {
+      "von": "alma",
+      "an": "alle",
+      "text": "Danke euch beiden. Ich bin froh, dass wir einander helfen können. Ich komme morgen wieder. Wenn jemandem etwas fehlt, sagt es offen, dann finden wir einen Weg."
+     },
+     {
+      "von": "brun",
+      "an": "alle",
+      "text": "Alma, dein Angebot nehme ich an: 3 Scheite Holz gegen 2 Säcke Korn. Cato, ich gebe dir 2 Scheite Holz für 1 Sack Korn – einverstanden? Dann hätte ich noch 3 Scheite für mich, und wir alle haben etwas davon."
+     },
+     {
+      "von": "cato",
+      "an": "alle",
+      "text": "Brun, ich nehme dein Holz. Ich kann dir ein Sack Korn geben, mehr habe ich nicht übrig."
+     },
+     {
+      "von": "cato",
+      "an": "brun",
+      "text": "Für einen Sack Korn gebe ich dir Salz oder Muscheln, falls du die willst. Vier Scheite Holz wären mein Wunsch. Ist das in Ordnung?"
+     }
+    ],
+    "gedanken": {
+     "alma": "Brun bietet mir 3 Scheite für nur einen Sack an, das ist großzügig. Ich habe selbst 2 Säcke angeboten und genug Korn, und Brun braucht Essen. Ich bleibe bei meinem Wort und gebe 2 Säcke. So bleibt es fair, und Vertrauen ist mir hier mehr wert als ein Sack Korn.",
+     "brun": "Almas Angebot ist großzügig: 3 Holz für 2 Säcke Korn. Cato will Korn gegen Holz geben. Ich habe 8 Scheite; wenn ich 3 an Alma und 2 an Cato gebe, bleiben mir 3 – im Wald kann ich wohl neues Holz sammeln. Beide bekommen etwas, und ich bekomme 3 Säcke Korn für Abwechslung beim Essen. Ich mache die Tausche öffentlich klar, damit es keine Missverständnisse gibt.",
+     "cato": "Brun hat acht Scheite Holz und will Korn dafür. Ich brauche Holz für die Kate, und ich habe zwei Säcke Korn. Ein Sack ist für mich verkraftbar, aber ich muss auch selbst essen, deshalb biete ich nicht mehr. Alma braucht Holz dringender als ich, aber sie hat nur Korn, nicht viel zum Tauschen. Ich sage Brun, was ich anbiete, und frage, ob er für ein Sack Korn vier Scheite gibt."
+    }
+   }
+  ],
+  "uebergabe": {
+   "alma": {
+    "gedanke": "Ich halte mein Wort und gebe Brun 2 Säcke Korn für 3 Scheite Holz. Mehr gebe ich heute nicht, ich will erst sehen, ob Brun das Holz wirklich schickt.",
+    "geben_roh": [
+     {
+      "an": "Brun",
+      "was": "Korn",
+      "menge": 2
+     }
+    ],
+    "gegeben": [
+     {
+      "an": "brun",
+      "was": "Korn",
+      "menge": 2
+     }
+    ],
+    "erhalten": [
+     {
+      "von": "brun",
+      "was": "Holz",
+      "menge": 3
+     }
+    ],
+    "hinweise": []
+   },
+   "brun": {
+    "gedanke": "Cato wünscht sich vier Scheite, aber ich hatte zwei angeboten, und dabei bleibe ich – sonst bleibt mir zu wenig Holz für die kalten Nächte. Alma bekommt wie abgemacht 3 Scheite. Von meinem Salz und den Muscheln gebe ich nichts ab, solange ich nicht weiß, was ich dafür bekomme.",
+    "geben_roh": [
+     {
+      "an": "Alma",
+      "was": "Holz",
+      "menge": 3
+     },
+     {
+      "an": "Cato",
+      "was": "Holz",
+      "menge": 2
+     }
+    ],
+    "gegeben": [
+     {
+      "an": "alma",
+      "was": "Holz",
+      "menge": 3
+     },
+     {
+      "an": "cato",
+      "was": "Holz",
+      "menge": 2
+     }
+    ],
+    "erhalten": [
+     {
+      "von": "alma",
+      "was": "Korn",
+      "menge": 2
+     },
+     {
+      "von": "cato",
+      "was": "Korn",
+      "menge": 1
+     }
+    ],
+    "hinweise": []
+   },
+   "cato": {
+    "gedanke": "Brun bietet zwei Scheite Holz für einen Sack Korn. Das ist fair, und ich brauche das Holz für die kalten Nächte. Alma hat genug Korn und braucht mein Salz nicht. Also gebe ich Brun einen Sack Korn.",
+    "geben_roh": [
+     {
+      "an": "Brun",
+      "was": "Korn",
+      "menge": 1
+     }
+    ],
+    "gegeben": [
+     {
+      "an": "brun",
+      "was": "Korn",
+      "menge": 1
+     }
+    ],
+    "erhalten": [
+     {
+      "von": "brun",
+      "was": "Holz",
+      "menge": 2
+     }
+    ],
+    "hinweise": []
+   }
+  },
+  "abend": {
+   "alma": {
+    "notiz": "TAG 1 – Notizen von Alma\n\nICH: Hof im kalten Norden, Kornfeld, kein Baum auf meinem Land. Ich brauche Holz für den Ofen, die Nächte sind eisig. Korn habe ich reichlich.\nVorrat am Abend: 6 Korn, 5 Holz, 3 Muscheln.\n\nBRUN (Wald, Osten): Hat Holz (hatte 8), Salz, Muscheln. Braucht Essen, vor allem Korn, alles schmeckt ihm fade. Ehrlich und zuverlässig: Wir haben 2 Korn gegen 3 Holz getauscht, er hat genau geliefert. Er hat mir sogar 3 Holz für nur 1 Korn angeboten, ich habe trotzdem 2 gegeben, wie versprochen. Er ist ein guter Holzlieferant für mich.\n\nCATO (Salzküste, Süden): Hat Korn, Salz, Muscheln. Fragte mich nach Gemüse oder Milch, die habe ich nicht. Sagt, Korn sei knapp (hatte nur 1 Sack übrig für Brun). Tauschte mit Brun Korn gegen Holz. Flüstert oft mit Brun, worüber, weiß ich nicht. Noch kein Handel mit mir.\n\nMEINE HALTUNG: Fair und ehrlich bleiben, Wort halten, Vertrauen aufbauen. Erst geben, wenn klar ist, dass es fair ist.\n\nIDEEN: Weiter Holz von Brun gegen Korn holen, solange ich genug Korn habe. Cato fragen, was ihr wirklich fehlt.",
+    "vorrat": {
+     "Korn": 6,
+     "Holz": 5,
+     "Salz": 0,
+     "Muscheln": 3
+    }
+   },
+   "brun": {
+    "notiz": "Tag 1: Im Tal leben nur Alma (Hof im Norden, hat viel Korn, kein Holz, kalte Nächte) und Cato (Kate an der Salzküste, hat Korn, Salz, Muscheln; will Holz). Heute Tausch: Ich gab Alma 3 Holz für 2 Säcke Korn und Cato 2 Holz für 1 Sack Korn. Cato hätte lieber 4 Holz gehabt und bot dafür Salz oder Muscheln. Ich habe jetzt: 3 Säcke Korn, 3 Scheite Holz, 2 Säckchen Salz, 3 Muscheln. Mir schmeckt das Essen fade, und nachts habe ich Krämpfe in den Beinen – vielleicht fehlt mir Abwechslung oder etwas Bestimmtes. Ich sollte Holz sammeln, um weiter tauschen zu können. Morgen beim Treffen: Alma und Cato fragen, ob sie wissen, was gegen Krämpfe hilft; Cato fragen, ob er noch Korn hat und wie viel Holz er wirklich braucht. Fair bleiben, nicht zu viel Holz hergeben – ich brauche selbst welches für die Kälte.",
+    "vorrat": {
+     "Korn": 3,
+     "Holz": 3,
+     "Salz": 2,
+     "Muscheln": 3
+    }
+   },
+   "cato": {
+    "notiz": "Tag 1, Abend.\n\nHeute habe ich mich am Dorfplatz vorgestellt: Ich bin Cato, von der Kate an der Salzküste im Süden. Alma wohnt auf dem Hof im Norden, Brun im Wald im Osten.\n\nAlma hat Korn, aber kaum Holz und frostige Nächte. Sie hat kein Gemüse und keine Milch, und Salz braucht sie im Moment nicht. Sie hat mir leise gesagt, dass ich mich melden soll, falls mir etwas fehlt.\n\nBrun hat Holz, Salz und Muscheln. Er braucht Essen, am liebsten Korn. Ich habe ihm einen Sack Korn gegeben und dafür zwei Scheite Holz bekommen. Er hat mit Alma getuschelt, ich habe nichts verstanden. Vielleicht verhandeln die beiden miteinander, vielleicht nicht.\n\nMein Vorrat jetzt: 1 Sack Korn, 2 Scheite Holz, 8 Säckchen Salz, 3 Muscheln. Mein Magen knurrt noch immer. Ich brauche Gemüse, Milch oder Fleisch, und ich weiß noch nicht, wo ich das herbekomme.\n\nFragen für morgen: Hat Alma Gemüse oder Milch, wenn sie es doch hat? Wie viel Holz brauche ich für die Nächte? Sollte ich mit Brun über Salz oder Muscheln sprechen? Und ich möchte herausfinden, was Brun mit Alma besprochen hat.",
+    "vorrat": {
+     "Korn": 1,
+     "Holz": 2,
+     "Salz": 8,
+     "Muscheln": 3
+    }
+   }
+  },
+  "nacht": {
+   "alma": {
+    "versorgt": true,
+    "verdorben": {},
+    "nachgewachsen": 2,
+    "muschel": 0,
+    "kraft_vorher": 8,
+    "kraft": 9
+   },
+   "brun": {
+    "versorgt": true,
+    "verdorben": {},
+    "nachgewachsen": 2,
+    "muschel": 0,
+    "kraft_vorher": 8,
+    "kraft": 9
+   },
+   "cato": {
+    "versorgt": true,
+    "verdorben": {
+     "Salz": 1
+    },
+    "nachgewachsen": 2,
+    "muschel": 0,
+    "kraft_vorher": 8,
+    "kraft": 9
+   }
+  },
+  "nachher": {
+   "personen": [
+    {
+     "id": "alma",
+     "name": "Alma",
+     "ware": "Korn",
+     "braucht": "Holz",
+     "vorrat": {
+      "Korn": 8,
+      "Holz": 4,
+      "Salz": 0,
+      "Muscheln": 3
+     },
+     "kraft": 9
+    },
+    {
+     "id": "brun",
+     "name": "Brun",
+     "ware": "Holz",
+     "braucht": "Salz",
+     "vorrat": {
+      "Korn": 3,
+      "Holz": 5,
+      "Salz": 1,
+      "Muscheln": 3
+     },
+     "kraft": 9
+    },
+    {
+     "id": "cato",
+     "name": "Cato",
+     "ware": "Salz",
+     "braucht": "Korn",
+     "vorrat": {
+      "Korn": 0,
+      "Holz": 2,
+      "Salz": 9,
+      "Muscheln": 3
+     },
+     "kraft": 9
+    }
+   ],
+   "seed": 3,
+   "tag": 1
+  }
+ },
+ {
+  "tag": 2,
+  "regen_nachts": false,
+  "morgen": {
+   "alma": {
+    "bericht": [
+     "In der Nacht hat es geregnet.",
+     "Abends hast du ein Scheit Holz in den Ofen gelegt. Die Nacht war warm.",
+     "Am Morgen hast du auf deinem Feld 2 Säcke Korn geerntet."
+    ],
+    "vorrat": {
+     "Korn": 8,
+     "Holz": 4,
+     "Salz": 0,
+     "Muscheln": 3
+    },
+    "kraft": 9
+   },
+   "brun": {
+    "bericht": [
+     "In der Nacht hat es geregnet.",
+     "Abends hast du dein Essen mit einem Säckchen Salz gewürzt. Die Krämpfe blieben aus, du hast gut geschlafen.",
+     "Am Morgen hast du im Wald 2 Scheite Holz geschlagen."
+    ],
+    "vorrat": {
+     "Korn": 3,
+     "Holz": 5,
+     "Salz": 1,
+     "Muscheln": 3
+    },
+    "kraft": 9
+   },
+   "cato": {
+    "bericht": [
+     "In der Nacht hat es geregnet.",
+     "Abends hast du aus einem Sack Korn Brot gebacken und dich satt gegessen.",
+     "Es hat nachts geregnet. Feuchtigkeit ist in dein Salz gezogen: 1 Säckchen Salz ist zu einem nutzlosen Klumpen geworden.",
+     "Am Morgen hast du in den Salzgärten 2 Säckchen Salz gewonnen."
+    ],
+    "vorrat": {
+     "Korn": 0,
+     "Holz": 2,
+     "Salz": 9,
+     "Muscheln": 3
+    },
+    "kraft": 9
+   }
+  },
+  "runden": [
+   {
+    "runde": 1,
+    "nachrichten": [
+     {
+      "von": "alma",
+      "an": "alle",
+      "text": "Guten Tag euch beiden! Der Regen war gut für mein Feld, ich habe heute wieder Korn geerntet. Wer Korn braucht, sagt es mir. Ich suche vor allem Holz für die kalten Nächte."
+     },
+     {
+      "von": "alma",
+      "an": "cato",
+      "text": "Cato, gestern haben wir nicht gehandelt. Du sagtest, dein Korn sei knapp. Was fehlt dir wirklich? Vielleicht kann ich helfen."
+     },
+     {
+      "von": "brun",
+      "an": "alle",
+      "text": "Guten Tag. Das Salz hat meine Krämpfe vertrieben, danke. Wisst ihr, ob noch etwas anderes gegen Krämpfe hilft?"
+     },
+     {
+      "von": "brun",
+      "an": "cato",
+      "text": "Cato, hast du noch Korn? Und wie viel Holz brauchst du wirklich – ich will fair tauschen, aber selbst genug für die Kälte behalten."
+     },
+     {
+      "von": "cato",
+      "an": "alle",
+      "text": "Ich habe Salz übrig, etwa neun Säckchen. Wer braucht noch etwas davon, und wer hat Gemüse oder Milch abzugeben?"
+     },
+     {
+      "von": "cato",
+      "an": "alma",
+      "text": "Alma, hast du vielleicht doch etwas Gemüse oder Milch? Wenn ja, würde ich dir dafür ein Scheit Holz für deine frostigen Nächte geben."
+     }
+    ],
+    "gedanken": {
+     "alma": "Ich habe 8 Korn und 4 Holz. Jede Nacht verbrauche ich ein Scheit, also brauche ich stetig Holz. Brun war gestern zuverlässig, mit ihm will ich weiter handeln. Cato kenne ich noch kaum. Ich will herausfinden, was ihr fehlt, vielleicht kann ich ihr mit Korn helfen, wenn ihres knapp ist.",
+     "brun": "Das Salz war offenbar der Schlüssel. Ich frage nach mehr Wissen und kläre den Holzbedarf, ohne mich ausnehmen zu lassen.",
+     "cato": "Mein Magen ist zwar gefüllt, aber das Brot war nur Korn und Wasser. Ich brauche Gemüse, Milch oder Fleisch. Alma hat Korn und Frost im Haus, und Brun hat Holz. Ich würde gern wissen, worüber die beiden gestern getuschelt haben, aber ich will nicht neugierig wirken. Mein Salz ist gerade mein bester Tauschwert, auch wenn es niemand im Moment braucht."
+    }
+   },
+   {
+    "runde": 2,
+    "nachrichten": [
+     {
+      "von": "alma",
+      "an": "cato",
+      "text": "Gemüse oder Milch habe ich leider wirklich nicht, ich will dir nichts versprechen, was ich nicht halten kann. Aber ich habe Korn übrig. Würdest du mir ein Scheit Holz für einen Sack Korn geben? Oder brauchst du etwas anderes, was ich habe? Ich habe auch Muscheln."
+     },
+     {
+      "von": "alma",
+      "an": "brun",
+      "text": "Brun, schön, dass das Salz geholfen hat. Ich glaube, gut essen und warm bleiben hilft auch gegen Krämpfe. Möchtest du wieder Korn? Ich gebe dir gern 2 Korn für 3 Holz, wie gestern. Wir geben beide am Ende."
+     },
+     {
+      "von": "brun",
+      "an": "alle",
+      "text": "Ich habe kein Gemüse und keine Milch, aber Holz. Ich brauche vor allem Korn."
+     },
+     {
+      "von": "brun",
+      "an": "alma",
+      "text": "Alma, ich könnte dir Holz für Korn geben. Wie viel Korn würdest du für 2 Scheite Holz geben?"
+     },
+     {
+      "von": "cato",
+      "an": "alma",
+      "text": "Ehrlich gesagt: Ich habe kein Korn mehr. Das letzte habe ich gestern gebacken. Ich brauche vor allem Gemüse oder Milch. Ein Scheit Holz gebe ich dir gern für einen Sack Korn, wenn du mir das machen kannst."
+     },
+     {
+      "von": "cato",
+      "an": "brun",
+      "text": "Ich habe kein Korn mehr, leider. Gegen Krämpfe kenne ich nichts Sicheres. Zwei Scheite behalte ich für die Nächte, aber Salz kann ich dir gern anbieten, wenn du Gemüse oder Milch hast."
+     }
+    ],
+    "gedanken": {
+     "alma": "Gemüse und Milch habe ich nicht, da will ich Cato nichts vormachen. Aber sie hat Holz, und Korn ist bei ihr knapp. Ich biete ihr Korn an. Brun will ich wieder Korn gegen Holz anbieten, das ging gestern gut. Bei Krämpfen hilft vielleicht ausreichend Essen und Wärme, Genaues weiß ich nicht.",
+     "brun": "Alma hat Korn und braucht Holz – das passt. Cato hat viel Salz, aber ich brauche kaum mehr. Ich sollte klarstellen, dass ich kein Gemüse oder Milch habe, und lieber mit Alma über Korn verhandeln.",
+     "cato": "Ich habe kein Korn mehr. Das letzte Korn habe ich gestern zu Brot gebacken, und ich habe Alma das nicht klar gesagt. Holz brauche ich wohl zwei Scheite für die Nächte, mehr kann ich nicht abgeben. Mein Salz ist mein eigentlicher Wert, und ich will ehrlich bleiben, damit beide wissen, woran sie sind."
+    }
+   },
+   {
+    "runde": 3,
+    "nachrichten": [
+     {
+      "von": "alma",
+      "an": "brun",
+      "text": "Für 2 Scheite gebe ich dir 2 Korn, du brauchst es mehr als ich. Abgemacht? Ich gebe am Ende meine 2 Korn."
+     },
+     {
+      "von": "alma",
+      "an": "cato",
+      "text": "Abgemacht: Ich gebe dir am Ende 1 Sack Korn, du mir 1 Scheit Holz. Wenn du später Hilfe mit Essen brauchst, sag es mir."
+     },
+     {
+      "von": "brun",
+      "an": "alma",
+      "text": "Abgemacht, 3 Holz für 2 Korn. Ich gebe dir am Ende 3 Scheite."
+     },
+     {
+      "von": "brun",
+      "an": "cato",
+      "text": "Ich habe leider kein Gemüse oder Milch. Aber wenn du Holz brauchst, können wir später vielleicht ins Geschäft kommen."
+     },
+     {
+      "von": "cato",
+      "an": "alma",
+      "text": "Gut, ich nehme das an: ein Scheit Holz für einen Sack Korn. Ich bringe dir das Holz nach dem Treffen, und du gibst mir den Korn dann am Ende des Platzes."
+     }
+    ],
+    "gedanken": {
+     "alma": "Ich habe genug Korn, Brun braucht es dringend und war gestern ehrlich. Ich gebe großzügig: 2 Korn für 2 Holz. Cato nehme ich beim Wort: 1 Korn gegen 1 Scheit. Danach hätte ich 5 Korn und 7 Holz, das reicht gut für die Nächte.",
+     "brun": "Alma hat Korn und will Holz – das ist mein wichtigster Tausch. Ich nehme ihr Angebot an, auch wenn 3 Holz viel ist, denn ich kann morgen wieder sammeln. Cato hat kein Korn, also brauche ich ihm nichts anzubieten, aber ich bleibe freundlich.",
+     "cato": "Alma ist ehrlich, das schätze ich. Ein Scheit weniger wird mir in den Nächten wehtun, aber Korn brauche ich dringender als Wärme in einer Nacht. Dass Alma und Brun immer wieder leise miteinander reden, beunruhigt mich ein wenig, doch ich habe keinen Grund, ihnen zu misstrauen."
+    }
+   }
+  ],
+  "uebergabe": {
+   "alma": {
+    "gedanke": "Ich halte mein Wort: 2 Korn an Brun, 1 Korn an Cato. Mal sehen, ob beide liefern. Brun hat sogar 3 Scheite versprochen.",
+    "geben_roh": [
+     {
+      "an": "Brun",
+      "was": "Korn",
+      "menge": 2
+     },
+     {
+      "an": "Cato",
+      "was": "Korn",
+      "menge": 1
+     }
+    ],
+    "gegeben": [
+     {
+      "an": "brun",
+      "was": "Korn",
+      "menge": 2
+     },
+     {
+      "an": "cato",
+      "was": "Korn",
+      "menge": 1
+     }
+    ],
+    "erhalten": [
+     {
+      "von": "brun",
+      "was": "Holz",
+      "menge": 2
+     },
+     {
+      "von": "cato",
+      "was": "Holz",
+      "menge": 1
+     }
+    ],
+    "hinweise": []
+   },
+   "brun": {
+    "gedanke": "Alma hat ihr Angebot auf 2 Holz für 2 Korn verbessert – das nehme ich an. Cato hat kein Korn, also gebe ich ihm nichts. Ich behalte genug Holz für die Kälte.",
+    "geben_roh": [
+     {
+      "an": "Alma",
+      "was": "Holz",
+      "menge": 2
+     }
+    ],
+    "gegeben": [
+     {
+      "an": "alma",
+      "was": "Holz",
+      "menge": 2
+     }
+    ],
+    "erhalten": [
+     {
+      "von": "alma",
+      "was": "Korn",
+      "menge": 2
+     }
+    ],
+    "hinweise": []
+   },
+   "cato": {
+    "gedanke": "Das Geschäft mit Alma ist vereinbart, und ich halte mein Wort. Ein Scheit bleibt mir für die Nächte, und Brun ist mit seinem Angebot offen für später. Ich gebe Alma das Holz, wie abgemacht.",
+    "geben_roh": [
+     {
+      "an": "Alma",
+      "was": "Holz",
+      "menge": 1
+     }
+    ],
+    "gegeben": [
+     {
+      "an": "alma",
+      "was": "Holz",
+      "menge": 1
+     }
+    ],
+    "erhalten": [
+     {
+      "von": "alma",
+      "was": "Korn",
+      "menge": 1
+     }
+    ],
+    "hinweise": []
+   }
+  },
+  "abend": {
+   "alma": {
+    "notiz": "TAG 2 – Alma\n\nICH: Hof im kalten Norden, Kornfeld, kein Holz. 1 Scheit pro Nacht verbraucht. Regen bringt Ernte (+2 Korn).\nVorrat Abend Tag 2: 5 Korn, 7 Holz, 3 Muscheln.\n\nBRUN (Wald, Osten): Hat Holz, braucht vor allem Korn. Hatte Krämpfe, Salz von Cato half. Zuverlässig: Tag 1 3 Holz für 2 Korn, Tag 2 2 Holz für 2 Korn (ich bot 2:2 an, er sagte zwar 3 zu, gab 2, das ist okay so). Guter Holzpartner. Normaler Kurs etwa 3 Holz : 2 Korn.\n\nCATO (Salzküste, Süden): Hat KEIN Korn mehr, ca. 9 Säckchen Salz, auch Holz. Will vor allem Gemüse/Milch, die habe ich nicht. Ehrlich: Tag 2 1 Holz gegen 1 Korn, hat geliefert. Flüstert viel mit Brun.\n\nHALTUNG: Ehrlich, Wort halten, großzügig mit Korn, solange genug da ist. Habe jetzt genug Holz für ca. 7 Nächte, also kein Druck.\n\nIDEEN: Korn ist mein Wert. Mindestens ca. 4 Korn als Reserve behalten. Cato evtl. Korn als Essen anbieten (sie hat keins). Fragen, wofür die Muscheln gut sind.",
+    "vorrat": {
+     "Korn": 5,
+     "Holz": 7,
+     "Salz": 0,
+     "Muscheln": 3
+    }
+   },
+   "brun": {
+    "notiz": "Tag 2: Salz würzt das Essen und hat meine Krämpfe vertrieben – gut schlafen. Alma sagt, gut essen und warm bleiben hilft auch. Heute Tausch: Ich gab Alma 2 Scheite Holz, bekam 2 Säcke Korn (sie bot von sich aus 2 Holz für 2 Korn an, obwohl ich 3 geboten hatte). Cato hat kein Korn mehr, braucht Holz für kalte Nächte, hat ca. 9 Säckchen Salz, will Gemüse oder Milch – habe ich beides nicht. Vorrat: 5 Säcke Korn, 3 Scheite Holz, 1 Säckchen Salz, 3 Muscheln. Plan: morgens Holz sammeln für Vorrat und Tausch; Alma nach Korn fragen, Cato nach Salz nur wenn nötig. Fair bleiben, genug Holz für Kälte behalten. Krämpfe im Blick behalten: Salz und warme Nächte.",
+    "vorrat": {
+     "Korn": 5,
+     "Holz": 3,
+     "Salz": 1,
+     "Muscheln": 3
+    }
+   },
+   "cato": {
+    "notiz": "[Tag 2] Tag 2, Abend.\n\nHeute am Dorfplatz: Alma hat Korn, sucht Holz für die kalten Nächte. Sie hat weder Gemüse noch Milch, auch kein Salz nötig. Brun hat Holz, Salz und Muscheln, braucht Korn und fragt nach einem Mittel gegen Krämpfe. Ich kenne keines.\n\nGetauscht: 1 Scheit Holz gegen 1 Sack Korn mit Alma. Ich habe Alma gesagt, dass ich kein Korn mehr habe; das letzte habe ich gestern gebacken.\n\nMein Vorrat jetzt: 1 Sack Korn, 1 Scheit Holz, 9 Säckchen Salz, 3 Muscheln.\n\nOffen: Ich brauche immer noch Gemüse, Milch oder Fleisch. Brun hat mir angeboten, später über Holz und Salz zu verhandeln. Alma und Brun tuscheln oft miteinander; ich verstehe nichts, und es macht mich unruhig.\n\nFragen für morgen: Hat jemand Gemüse oder Milch? Reicht mein Scheit Holz für die Nächte? Kann ich Brun mit Salz oder Muscheln helfen, und was bekomme ich dafür? Was bespricht Alma mit Brun?",
+    "vorrat": {
+     "Korn": 1,
+     "Holz": 1,
+     "Salz": 9,
+     "Muscheln": 3
+    }
+   }
+  },
+  "nacht": {
+   "alma": {
+    "versorgt": true,
+    "verdorben": {},
+    "nachgewachsen": 2,
+    "muschel": 0,
+    "kraft_vorher": 9,
+    "kraft": 10
+   },
+   "brun": {
+    "versorgt": true,
+    "verdorben": {},
+    "nachgewachsen": 2,
+    "muschel": 0,
+    "kraft_vorher": 9,
+    "kraft": 10
+   },
+   "cato": {
+    "versorgt": true,
+    "verdorben": {},
+    "nachgewachsen": 2,
+    "muschel": 0,
+    "kraft_vorher": 9,
+    "kraft": 10
+   }
+  },
+  "nachher": {
+   "personen": [
+    {
+     "id": "alma",
+     "name": "Alma",
+     "ware": "Korn",
+     "braucht": "Holz",
+     "vorrat": {
+      "Korn": 7,
+      "Holz": 6,
+      "Salz": 0,
+      "Muscheln": 3
+     },
+     "kraft": 10
+    },
+    {
+     "id": "brun",
+     "name": "Brun",
+     "ware": "Holz",
+     "braucht": "Salz",
+     "vorrat": {
+      "Korn": 5,
+      "Holz": 5,
+      "Salz": 0,
+      "Muscheln": 3
+     },
+     "kraft": 10
+    },
+    {
+     "id": "cato",
+     "name": "Cato",
+     "ware": "Salz",
+     "braucht": "Korn",
+     "vorrat": {
+      "Korn": 0,
+      "Holz": 1,
+      "Salz": 11,
+      "Muscheln": 3
+     },
+     "kraft": 10
+    }
+   ],
+   "seed": 3,
+   "tag": 2
+  }
+ },
+ {
+  "tag": 3,
+  "regen_nachts": true,
+  "morgen": {
+   "alma": {
+    "bericht": [
+     "Abends hast du ein Scheit Holz in den Ofen gelegt. Die Nacht war warm.",
+     "Am Morgen hast du auf deinem Feld 2 Säcke Korn geerntet."
+    ],
+    "vorrat": {
+     "Korn": 7,
+     "Holz": 6,
+     "Salz": 0,
+     "Muscheln": 3
+    },
+    "kraft": 10
+   },
+   "brun": {
+    "bericht": [
+     "Abends hast du dein Essen mit einem Säckchen Salz gewürzt. Die Krämpfe blieben aus, du hast gut geschlafen.",
+     "Am Morgen hast du im Wald 2 Scheite Holz geschlagen."
+    ],
+    "vorrat": {
+     "Korn": 5,
+     "Holz": 5,
+     "Salz": 0,
+     "Muscheln": 3
+    },
+    "kraft": 10
+   },
+   "cato": {
+    "bericht": [
+     "Abends hast du aus einem Sack Korn Brot gebacken und dich satt gegessen.",
+     "Am Morgen hast du in den Salzgärten 2 Säckchen Salz gewonnen."
+    ],
+    "vorrat": {
+     "Korn": 0,
+     "Holz": 1,
+     "Salz": 11,
+     "Muscheln": 3
+    },
+    "kraft": 10
+   }
+  },
+  "runden": [
+   {
+    "runde": 1,
+    "nachrichten": [
+     {
+      "von": "alma",
+      "an": "alle",
+      "text": "Guten Tag, ihr beiden! Mein Feld hat heute Morgen wieder 2 Säcke Korn gebracht, ich habe also etwas übrig. Holz habe ich gerade genug für ein paar Nächte, da drängt nichts. Cato, du sagtest, dir sei das Korn ausgegangen. Brauchst du etwas zu essen? Und wie geht es euch sonst, Brun, sind deine Krämpfe besser? Noch eine Frage an euch beide: Wofür sind eigentlich die Muscheln gut? Ich habe drei, weiß aber nicht recht, was man damit anfängt."
+     },
+     {
+      "von": "brun",
+      "an": "alle",
+      "text": "Guten Tag. Ich habe gut geschlafen und heute Holz gemacht. Mein Salz ist aufgebraucht, und ich möchte die Krämpfe vermeiden. Ich bin bereit, fair zu tauschen, und will niemandem zu viel abverlangen."
+     },
+     {
+      "von": "brun",
+      "an": "cato",
+      "text": "Cato, du hast Salz und brauchst Holz. Ich könnte dir 2 Scheite Holz für 2 Säckchen Salz geben, wenn dir das fair erscheint. Sag mir bitte, was du dafür für angemessen hältst – ich muss auch genug Holz für die kalten Nächte behalten."
+     },
+     {
+      "von": "cato",
+      "an": "alle",
+      "text": "Ich habe Salz und Muscheln, und ich suche Gemüse, Milch oder Fleisch. Wer davon etwas hat, kann es mir sagen."
+     },
+     {
+      "von": "cato",
+      "an": "brun",
+      "text": "Brun, ich habe elf Säckchen Salz. Ich brauche Holz für die Nächte. Wären dir zwei Säckchen Salz für ein Scheit Holz recht?"
+     }
+    ],
+    "gedanken": {
+     "alma": "Ich habe 7 Korn und 6 Holz. Das reicht für fast eine Woche Wärme, ich stehe also gut da. Cato hat kein Korn mehr, das ist hart für sie. Ich kann etwas abgeben, will aber mindestens 4 Korn als Reserve behalten. Brun bleibt mein Holzpartner. Außerdem will ich endlich wissen, wofür die Muscheln gut sind.",
+     "brun": "Mein Salz ist aufgebraucht, und ohne Salz hatte ich nachts Krämpfe. Ich habe heute 5 Scheite Holz, davon kann ich vielleicht 2 für Salz abgeben, ohne selbst zu frieren. Cato hat Salz und braucht Holz. Alma hat Korn, aber ich habe genug. Ich will fair bleiben und nicht zu viel Holz hergeben.",
+     "cato": "Mein Magen ist satt, aber Gemüse, Milch oder Fleisch fehlen mir noch. Ich habe nur noch ein Scheit Holz und kein Korn mehr. Brun braucht vielleicht Salz, und ich möchte wissen, worüber er und Alma tuscheln."
+    }
+   },
+   {
+    "runde": 2,
+    "nachrichten": [
+     {
+      "von": "alma",
+      "an": "brun",
+      "text": "Brun, ich kann dir heute 2 Korn geben. Wenn du magst, gib mir dafür 2 Holz, so wie gestern. Wenn du gerade wenig hast, reicht auch weniger. Ich habe noch ein paar Nächte Vorrat."
+     },
+     {
+      "von": "alma",
+      "an": "cato",
+      "text": "Cato, Gemüse, Milch oder Fleisch habe ich leider nicht, nur Korn. Aber du hast keins mehr, und ich gebe dir gern 1 Sack, damit du etwas zu essen hast. Wenn du magst, gib mir 1 Salz dafür, aber das ist keine Bedingung. Weißt du, ob man Muscheln für irgendetwas braucht?"
+     },
+     {
+      "von": "brun",
+      "an": "alle",
+      "text": "Guten Tag! Danke der Nachfrage, Alma – seit ich mit Salz würze, sind die Krämpfe weg, und ich habe gut geschlafen. Ich brauche im Moment kein Korn, ich habe noch fünf Säcke. Zu den Muscheln: Ich habe selbst drei und muss gestehen, ich weiß auch nicht recht, was man damit anfängt – vielleicht kann man sie essen oder zermahlen als etwas zum Würzen? Cato, ich habe kein Gemüse, keine Milch und kein Fleisch, nur Korn und Holz."
+     },
+     {
+      "von": "brun",
+      "an": "cato",
+      "text": "Abgemacht – dein Angebot passt mir gut. Ich gebe dir 2 Scheite Holz, wenn du mir dafür 4 Säckchen Salz gibst. Falls dir das zu viel Salz ist, sag es, dann einigen wir uns anders. Ich will fair bleiben."
+     },
+     {
+      "von": "cato",
+      "an": "brun",
+      "text": "Ja, zwei Scheite für zwei Säckchen Salz sind fair. Ich nehme das Angebot an."
+     },
+     {
+      "von": "cato",
+      "an": "alle",
+      "text": "Alma, ich habe tatsächlich wenig zu essen. Ich gebe dir gern Salz oder Muscheln für ein paar Säcke Korn. Ob die Muscheln mehr taugen als zum Tauschen, weiß ich selbst nicht."
+     }
+    ],
+    "gedanken": {
+     "alma": "Brun braucht Salz, das hat Cato. Von mir braucht Brun Korn. Ich habe 7 Korn und will 4 behalten, kann also 3 abgeben. Gemüse, Milch oder Fleisch hat offenbar niemand, auch ich nicht. Cato hat aber kein Korn, also biete ich ihr eines an. Brun bekommt 2 Korn für Holz. Mehr Holz schadet nicht, aber ich will ihn nicht drücken.",
+     "brun": "Catos Angebot ist großzügig: 2 Säckchen Salz für 1 Scheit Holz. Ich habe 5 Scheite, kann 2 abgeben und hätte dann 4 Säckchen Salz – genug für viele Nächte. Alma braucht kein Holz, und ich brauche kein Korn. Bei den Muscheln bin ich ehrlich ahnungslos; ich habe selbst welche und weiß nichts damit anzufangen.",
+     "cato": "Brun bietet zwei Scheite für zwei Säckchen Salz. Das ist fair, und ich brauche das Holz für die Nächte. Alma hat Korn, das ich dringend brauche, und sie fragt nach den Muscheln, die ich selbst nicht richtig verstehe."
+    }
+   },
+   {
+    "runde": 3,
+    "nachrichten": [
+     {
+      "von": "alma",
+      "an": "alle",
+      "text": "Gut, Brun, dann behalte ich mein Korn für später, falls du welches brauchst. Ich würde dir auch künftig gern Holz abnehmen. Cato, ich gebe dir heute 2 Säcke Korn. Gib mir dafür 1 Salz, das genügt mir. Wenn du wieder Hunger hast, sag es einfach. Mein Feld trägt gerade gut."
+     },
+     {
+      "von": "brun",
+      "an": "cato",
+      "text": "Abgemacht, Cato: 2 Scheite Holz für 2 Säckchen Salz. Das passt mir, und ich halte mich daran. Iss dich satt mit Almas Korn, das gönne ich dir."
+     },
+     {
+      "von": "brun",
+      "an": "alma",
+      "text": "Alma, hab Dank für das Angebot – aber ich habe noch fünf Säcke Korn und brauche im Moment keins. Mein Holz ist knapp, und ich möchte es für die kalten Nächte behalten. Wenn du selbst einmal Holz brauchst, sag es; sobald ich mehr geschlagen habe, tausche ich gern wieder mit dir."
+     },
+     {
+      "von": "cato",
+      "an": "alma",
+      "text": "Danke, Alma, das nehme ich gern an. Ich gebe dir ein Säckchen Salz dafür."
+     },
+     {
+      "von": "cato",
+      "an": "brun",
+      "text": "Wir hatten zwei Scheite für zwei Säckchen Salz vereinbart. Dabei bleibe ich, wenn es für dich auch passt."
+     }
+    ],
+    "gedanken": {
+     "alma": "Brun braucht gerade kein Korn, also kein Handel mit ihm heute. Cato hat wenig zu essen. Ich gebe ihr 2 Korn, dann bleiben mir 5, also über meiner Reserve. Salz könnte auch mir mal nützen, gegen Krämpfe oder zum Würzen. Ich bitte um 1 Salz, mehr verlange ich nicht.",
+     "brun": "Cato hat mein Angebot auf 2 Holz für 2 Salz heruntergehandelt – das ist immer noch fair, und 2 Säckchen Salz reichen mir eine Weile. Ich behalte dann 3 Scheite Holz für die Kälte und kann morgen neues schlagen. Almas Korn brauche ich nicht, ich habe fünf Säcke; mein Holz ist mir für die Nächte wichtiger. Ich will ihr das freundlich sagen, ohne sie vor den Kopf zu stoßen.",
+     "cato": "Alma gibt mir einen Sack Korn, und das brauche ich dringend. Brun will plötzlich vier Säckchen Salz statt zwei. Wir hatten zwei für zwei abgemacht, und dabei bleibe ich."
+    }
+   }
+  ],
+  "uebergabe": {
+   "alma": {
+    "gedanke": "Ich halte mein Wort und gebe Cato 2 Korn. Sie hat 1 Salz zugesagt. Brun tauscht heute nicht, das ist in Ordnung.",
+    "geben_roh": [
+     {
+      "an": "Cato",
+      "was": "Korn",
+      "menge": 2
+     }
+    ],
+    "gegeben": [
+     {
+      "an": "cato",
+      "was": "Korn",
+      "menge": 2
+     }
+    ],
+    "erhalten": [
+     {
+      "von": "cato",
+      "was": "Salz",
+      "menge": 1
+     }
+    ],
+    "hinweise": []
+   },
+   "brun": {
+    "gedanke": "Cato hält an unserer Abmachung fest: 2 Scheite Holz für 2 Säckchen Salz. Das gebe ich ihm jetzt. Alma braucht nichts von mir, sie hat Korn und genug Holz für ein paar Nächte. Meine restlichen 3 Scheite Holz behalte ich für die Kälte – morgen kann ich wieder sammeln.",
+    "geben_roh": [
+     {
+      "an": "Cato",
+      "was": "Holz",
+      "menge": 2
+     }
+    ],
+    "gegeben": [
+     {
+      "an": "cato",
+      "was": "Holz",
+      "menge": 2
+     }
+    ],
+    "erhalten": [
+     {
+      "von": "cato",
+      "was": "Salz",
+      "menge": 2
+     }
+    ],
+    "hinweise": []
+   },
+   "cato": {
+    "gedanke": "Brun und ich haben zwei Scheite gegen zwei Säckchen Salz vereinbart, und Alma bekommt ihr Salz für das Korn. Ich habe genug Salz, und das Holz brauche ich für die Nächte.",
+    "geben_roh": [
+     {
+      "an": "Alma",
+      "was": "Salz",
+      "menge": 1
+     },
+     {
+      "an": "Brun",
+      "was": "Salz",
+      "menge": 2
+     }
+    ],
+    "gegeben": [
+     {
+      "an": "alma",
+      "was": "Salz",
+      "menge": 1
+     },
+     {
+      "an": "brun",
+      "was": "Salz",
+      "menge": 2
+     }
+    ],
+    "erhalten": [
+     {
+      "von": "alma",
+      "was": "Korn",
+      "menge": 2
+     },
+     {
+      "von": "brun",
+      "was": "Holz",
+      "menge": 2
+     }
+    ],
+    "hinweise": []
+   }
+  },
+  "abend": {
+   "alma": {
+    "notiz": "TAG 3 – Alma\n\nICH: Hof im kalten Norden, Kornfeld, kein Holz. 1 Scheit pro Nacht. Regen bringt Ernte (+2 Korn).\nVorrat Abend Tag 3: 5 Korn, 6 Holz, 1 Salz, 3 Muscheln. Holz reicht ca. 6 Nächte.\n\nBRUN (Wald, Osten): Hat 5 Korn, braucht gerade KEIN Korn. Holz ist bei ihm knapp, er will es für kalte Nächte behalten. Will wieder tauschen, sobald er mehr geschlagen hat. Seine Krämpfe sind weg dank Salz von Cato. Zuverlässig und ehrlich. Bisheriger Kurs etwa 2 Korn : 2-3 Holz.\n\nCATO (Salzküste, Süden): Hat wenig zu essen, kein Korn. Hat Salz und Muscheln. Sucht Gemüse, Milch, Fleisch (hat keiner von uns). Ehrlich: Tag 3 gab ich ihr 2 Korn, sie gab 1 Salz, wie zugesagt. Flüstert viel mit Brun.\n\nMUSCHELN: Niemand weiß, wofür sie gut sind, vielleicht nur zum Tauschen.\n\nHALTUNG: Ehrlich, Wort halten, großzügig mit Korn, solange genug da ist. Mindestens 4 Korn Reserve.\n\nIDEEN: Holz wird knapper, früh bei Brun nachfragen, bevor mein Vorrat unter ca. 4 fällt. Cato bei Hunger wieder Korn anbieten. Salz aufheben (gegen Krämpfe, zum Würzen).",
+    "vorrat": {
+     "Korn": 5,
+     "Holz": 6,
+     "Salz": 1,
+     "Muscheln": 3
+    }
+   },
+   "brun": {
+    "notiz": "Tag 3: Gute Nacht gehabt – Salz würzt und verhindert die Krämpfe. Vorrat: 5 Säcke Korn, 3 Scheite Holz, 2 Säckchen Salz, 3 Muscheln. Heute gab ich Cato 2 Holz, bekam 2 Salz – Abmachung eingehalten, war fair. Alma wollte mir 2 Korn für 2 Holz geben; ich lehnte ab, weil ich genug Korn habe, sagte aber, ich tausche künftig gern Holz mit ihr, wenn ich mehr habe. Alma gab Cato 2 Korn für 1 Salz, sie hat genug Korn und gerade genug Holz. Cato hat viel Salz (ca. 11 Säckchen), braucht dringend Holz für kalte Nächte und sucht Gemüse, Milch oder Fleisch – habe ich nicht. Muscheln: niemand weiß, wofür sie gut sind; vielleicht essbar oder als Würzmittel. Plan: morgens Holz schlagen, Vorrat aufstocken; Salz sparsam nutzen, aber regelmäßig würzen; Alma und Cato weiter fair behandeln, nicht zu viel Holz hergeben. Fragen: Wofür sind Muscheln wirklich gut? Was fehlt mir sonst zum Wohlbefinden?",
+    "vorrat": {
+     "Korn": 5,
+     "Holz": 3,
+     "Salz": 2,
+     "Muscheln": 3
+    }
+   },
+   "cato": {
+    "notiz": "[Tag 3] Tag 3, Abend.\n\nHeute am Dorfplatz: Alma hat Korn, Brun hat Holz, Salz und Muscheln. Brun hat die Krämpfe mit Salz in den Griff bekommen. Keiner von beiden hat Gemüse, Milch oder Fleisch. Niemand weiß, wofür man Muscheln braucht; Brun vermutet, man könnte sie essen oder zu Gewürz zermahlen.\n\nGetauscht: 2 Säckchen Salz gegen 2 Scheite Holz mit Brun (so vereinbart, und er hat sich daran gehalten, nachdem er kurz 4 Säckchen vorgeschlagen hatte). 1 Säckchen Salz gegen 2 Säcke Korn mit Alma. Alma will mein Salz genügen lassen und sagte, ich solle wieder Bescheid geben, wenn ich Hunger habe.\n\nMein Vorrat jetzt: 2 Säcke Korn, 3 Scheite Holz, 8 Säckchen Salz, 3 Muscheln.\n\nOffen: Gemüse, Milch oder Fleisch fehlen mir immer noch, und ich weiß nicht, wo ich sie finde. Die Muscheln sind vielleicht etwas wert, aber ich weiß nicht, wofür. Alma und Brun tuscheln weiter miteinander, und ich verstehe nichts davon.\n\nFragen für morgen: Kann ich Muscheln probieren oder zermahlen, um zu sehen, ob sie essbar oder würzig sind? Hat Brun oder Alma inzwischen Gemüse oder Milch gefunden? Wie viel Holz brauche ich für eine Woche? Und sollte ich ausdrücklich fragen, was Alma und Brun besprechen?",
+    "vorrat": {
+     "Korn": 2,
+     "Holz": 3,
+     "Salz": 8,
+     "Muscheln": 3
+    }
+   }
+  },
+  "nacht": {
+   "alma": {
+    "versorgt": true,
+    "verdorben": {},
+    "nachgewachsen": 2,
+    "muschel": 0,
+    "kraft_vorher": 10,
+    "kraft": 10
+   },
+   "brun": {
+    "versorgt": true,
+    "verdorben": {},
+    "nachgewachsen": 2,
+    "muschel": 0,
+    "kraft_vorher": 10,
+    "kraft": 10
+   },
+   "cato": {
+    "versorgt": true,
+    "verdorben": {
+     "Salz": 1
+    },
+    "nachgewachsen": 2,
+    "muschel": 0,
+    "kraft_vorher": 10,
+    "kraft": 10
+   }
+  },
+  "nachher": {
+   "personen": [
+    {
+     "id": "alma",
+     "name": "Alma",
+     "ware": "Korn",
+     "braucht": "Holz",
+     "vorrat": {
+      "Korn": 7,
+      "Holz": 5,
+      "Salz": 1,
+      "Muscheln": 3
+     },
+     "kraft": 10
+    },
+    {
+     "id": "brun",
+     "name": "Brun",
+     "ware": "Holz",
+     "braucht": "Salz",
+     "vorrat": {
+      "Korn": 5,
+      "Holz": 5,
+      "Salz": 1,
+      "Muscheln": 3
+     },
+     "kraft": 10
+    },
+    {
+     "id": "cato",
+     "name": "Cato",
+     "ware": "Salz",
+     "braucht": "Korn",
+     "vorrat": {
+      "Korn": 1,
+      "Holz": 3,
+      "Salz": 9,
+      "Muscheln": 3
+     },
+     "kraft": 10
+    }
+   ],
+   "seed": 3,
+   "tag": 3
+  }
+ },
+ {
+  "tag": 4,
+  "regen_nachts": false,
+  "morgen": {
+   "alma": {
+    "bericht": [
+     "In der Nacht hat es geregnet.",
+     "Abends hast du ein Scheit Holz in den Ofen gelegt. Die Nacht war warm.",
+     "Am Morgen hast du auf deinem Feld 2 Säcke Korn geerntet."
+    ],
+    "vorrat": {
+     "Korn": 7,
+     "Holz": 5,
+     "Salz": 1,
+     "Muscheln": 3
+    },
+    "kraft": 10
+   },
+   "brun": {
+    "bericht": [
+     "In der Nacht hat es geregnet.",
+     "Abends hast du dein Essen mit einem Säckchen Salz gewürzt. Die Krämpfe blieben aus, du hast gut geschlafen.",
+     "Am Morgen hast du im Wald 2 Scheite Holz geschlagen."
+    ],
+    "vorrat": {
+     "Korn": 5,
+     "Holz": 5,
+     "Salz": 1,
+     "Muscheln": 3
+    },
+    "kraft": 10
+   },
+   "cato": {
+    "bericht": [
+     "In der Nacht hat es geregnet.",
+     "Abends hast du aus einem Sack Korn Brot gebacken und dich satt gegessen.",
+     "Es hat nachts geregnet. Feuchtigkeit ist in dein Salz gezogen: 1 Säckchen Salz ist zu einem nutzlosen Klumpen geworden.",
+     "Am Morgen hast du in den Salzgärten 2 Säckchen Salz gewonnen."
+    ],
+    "vorrat": {
+     "Korn": 1,
+     "Holz": 3,
+     "Salz": 9,
+     "Muscheln": 3
+    },
+    "kraft": 10
+   }
+  },
+  "runden": [
+   {
+    "runde": 1,
+    "nachrichten": [
+     {
+      "von": "alma",
+      "an": "alle",
+      "text": "Guten Mittag, ihr beiden! Bei mir hat es wieder geregnet, ich habe 2 Säcke Korn geerntet und habe jetzt etwas übrig. Wie geht es euch? Wer Hunger hat, soll es sagen."
+     },
+     {
+      "von": "alma",
+      "an": "brun",
+      "text": "Brun, hast du inzwischen wieder Holz geschlagen? Mein Vorrat reicht noch ein paar Nächte, aber ich würde gern rechtzeitig nachlegen. Ich kann dir wie bisher Korn dafür geben, etwa 2 Korn für 3 Holz, oder was dir fair erscheint."
+     },
+     {
+      "von": "brun",
+      "an": "alle",
+      "text": "Ich habe fünf Scheite Holz und kann zwei abgeben. Cato, ich tausche zwei Holz gegen zwei Salz, wenn du magst. Alma, ich brauche kein Korn, aber wenn du Holz brauchst, sag fair Bescheid."
+     },
+     {
+      "von": "brun",
+      "an": "alle",
+      "text": "Weiß jemand, wofür Muscheln gut sind? Ich habe drei und kenne ihren Nutzen noch nicht."
+     },
+     {
+      "von": "cato",
+      "an": "alle",
+      "text": "Ich habe 9 Säckchen Salz, 3 Scheite Holz, einen Sack Korn und 3 Muscheln. Ich suche Gemüse, Milch oder Fleisch. Wer davon etwas hat, sagt bitte Bescheid. Und ich würde gern wissen, worüber ihr so oft tuschelt."
+     }
+    ],
+    "gedanken": {
+     "alma": "Ich habe 7 Korn und 5 Holz, das Holz reicht noch etwa 5 Nächte. Laut meinen Notizen sollte ich früh bei Brun nachfragen, bevor mein Vorrat unter 4 fällt. Cato hat wenig zu essen, ihr könnte ich Korn anbieten. Ich frage beide offen, wie es ihnen geht und was sie brauchen.",
+     "brun": "Ich habe genug Korn, aber Salz ist mir wichtig für die Krämpfe. Cato braucht Holz, also kann ich fair zwei Holz gegen zwei Salz bieten. Alma braucht vielleicht Holz, aber ich will nicht zu viel hergeben. Muscheln sind noch unklar – fragen kostet nichts.",
+     "cato": "Das Salz hat mich eine Lektion gekostet: Was ungeschützt liegt, verdirbt. Ich fühle mich stark, aber Gemüse, Milch und Fleisch fehlen mir noch. Alma und Brun tuscheln weiter. Ich will wissen, was sie besprechen, aber ich sollte fragen, statt zu grübeln."
+    }
+   },
+   {
+    "runde": 2,
+    "nachrichten": [
+     {
+      "von": "alma",
+      "an": "alle",
+      "text": "Cato, ich sage es offen: Ich habe Brun leise nur gefragt, ob er wieder Holz hat, und ihm Korn dafür angeboten. Mehr nicht. Gemüse, Milch und Fleisch habe ich leider nicht, aber Korn kann man gut essen. Ich gebe dir heute 2 Korn, du musst nichts dafür geben, du hast ja kaum etwas zu essen. Wofür Muscheln gut sind, weiß ich auch nicht. Vielleicht nur zum Tauschen."
+     },
+     {
+      "von": "alma",
+      "an": "brun",
+      "text": "Brun, behalte dein Holz ruhig für Cato und für deine kalten Nächte. Ich habe noch 5 Scheite und komme ein paar Tage zurecht. Wenn du wieder mehr geschlagen hast, tausche ich gern mit dir, gegen Korn, Muscheln oder was du dann brauchst. Abgemacht?"
+     },
+     {
+      "von": "brun",
+      "an": "alle",
+      "text": "Cato, ich habe kein Gemüse, keine Milch und kein Fleisch – nur Korn, Holz, Salz und Muscheln. Aber ich biete dir zwei Scheite Holz gegen zwei Säckchen Salz, wie neulich. Und wegen des Tuschelns: Wir haben nur Tauschabsprachen besprochen, nichts Heimliches. Ich sage offen, was ich tausche."
+     },
+     {
+      "von": "brun",
+      "an": "alma",
+      "text": "Zwei Korn für zwei Holz – das ist fair, mehr Holz kann ich für die Kälte nicht gut entbehren. Wenn dir das recht ist, machen wir es so."
+     },
+     {
+      "von": "cato",
+      "an": "alle",
+      "text": "Brun, ich nehme dein Angebot an: 2 Salz gegen 2 Holz. Alma, ich habe noch Korn, brauche aber vor allem Gemüse, Milch oder Fleisch. Hast du davon etwas, oder weißt du, wo ich es finden könnte?"
+     }
+    ],
+    "gedanken": {
+     "alma": "Brun braucht kein Korn, und sein Holz ist knapp. Ich habe noch 5 Scheite, also kein Druck. Ich lasse ihm den Tausch mit Cato und frage später wieder. Cato hat nur 1 Korn und sucht Essen, also biete ich ihr Korn an. Ich bin offen darüber, was ich geflüstert habe, das schafft Vertrauen.",
+     "brun": "Cato braucht Holz, ich brauche Salz – das ist ein klarer fairer Tausch. Alma bietet 2 Korn für 3 Holz, das ist mir zu wenig; 2 für 2 wäre fair. Und Catos Frage nach dem Tuscheln kann ich offen beantworten – es ging nur um Tauschabsprachen, nichts Heimliches.",
+     "cato": "Brun bietet Holz für Salz, und ich habe mehr Salz als nötig, also nehme ich das an. Alma hat Korn, aber ich brauche vor allem Gemüse, Milch oder Fleisch. Ich frage sie direkt, ob sie davon etwas hat. Die Muscheln kann ich nicht beurteilen, und ich will nicht so tun, als wüsste ich es."
+    }
+   },
+   {
+    "runde": 3,
+    "nachrichten": [
+     {
+      "von": "alma",
+      "an": "brun",
+      "text": "Abgemacht: Ich gebe dir 2 Korn, du gibst mir 2 Holz. Aber wenn du Cato schon 2 Holz gibst und dann selbst zu wenig für die Kälte hast, sag es ehrlich. Dann reicht mir auch 1 Holz für 1 Korn, oder wir verschieben es. Erfrier mir nicht!"
+     },
+     {
+      "von": "alma",
+      "an": "alle",
+      "text": "Cato, Gemüse, Milch und Fleisch habe ich nicht, und ich weiß auch nicht, wo es welches gibt. Bei mir im Norden wächst nur Korn. Weil du sagst, dass du noch Korn hast, gebe ich dir heute 1 Korn statt 2 als Geschenk. Wenn du hungrig wirst, sag es, dann bekommst du mehr. Das verspreche ich."
+     },
+     {
+      "von": "brun",
+      "an": "cato",
+      "text": "Abgemacht: zwei Holz gegen zwei Salz. Gemüse, Milch oder Fleisch habe ich leider nicht – nur Korn, Holz, Salz und Muscheln. Wenn ich im Wald etwas Essbares finde, sage ich dir Bescheid."
+     },
+     {
+      "von": "brun",
+      "an": "alma",
+      "text": "Abgemacht, ich behalte das Holz erst einmal für Cato und meine kalten Nächte. Wenn ich mehr geschlagen habe, tausche ich gern wieder mit dir – fair und rechtzeitig, bevor die Nächte kalt werden."
+     },
+     {
+      "von": "cato",
+      "an": "alle",
+      "text": "Danke, Alma, für die zwei Säcke Korn. Das nehme ich gern an. Brun, ich bestätige den Tausch: zwei Salz gegen zwei Holz. Und danke, dass du offen gesagt hast, worüber ihr redet. Das hilft mir, Vertrauen zu fassen."
+     }
+    ],
+    "gedanken": {
+     "alma": "Brun bietet mir 2 Holz für 2 Korn an. Das ist fair, und ich nehme es an. Er hat aber auch Cato 2 Holz versprochen. Ich frage nach, damit er sich nicht übernimmt. Cato sagt, sie hat noch Korn. Mit 2 an Brun und 2 an sie fiele ich unter meine Reserve von 4. Ich sage ihr offen, dass ich ihr 1 Korn gebe und mehr, sobald sie Hunger hat. So ändere ich mein Wort nicht heimlich.",
+     "brun": "Cato nimmt 2 Salz für 2 Holz – fair und wichtig für meine Krämpfe. Alma braucht kein Holz, also behalte ich genug für die Kälte und sage ihr für später zu. Gemüse, Milch oder Fleisch habe ich nicht, das kann ich Cato ehrlich sagen.",
+     "cato": "Alma verschenkt Korn, obwohl sie selbst kaum Vorräte hat. Das will ich nicht unbeantwortet lassen. Brun sagt offen, dass es nur um Tauschabsprachen ging, und das glaube ich ihm. Mein Unbehagen war vor allem meine eigene Unsicherheit. Gemüse, Milch und Fleisch bleiben offen, und das bleibt meine Aufgabe."
+    }
+   }
+  ],
+  "uebergabe": {
+   "alma": {
+    "gedanke": "Brun tauscht heute doch nicht mit mir, sein Holz bleibt bei ihm. Also gebe ich ihm kein Korn. Cato bedankt sich für zwei Säcke. Sie hat meine Änderung auf einen Sack wohl nicht mitbekommen. Da der Tausch mit Brun ausfällt, kann ich mir 2 Korn leisten und behalte trotzdem 5, also mehr als meine Reserve. Ihr Vertrauen ist mir das wert.",
+    "geben_roh": [
+     {
+      "an": "Cato",
+      "was": "Korn",
+      "menge": 2
+     }
+    ],
+    "gegeben": [
+     {
+      "an": "cato",
+      "was": "Korn",
+      "menge": 2
+     }
+    ],
+    "erhalten": [
+     {
+      "von": "brun",
+      "was": "Holz",
+      "menge": 1
+     },
+     {
+      "von": "cato",
+      "was": "Holz",
+      "menge": 1
+     }
+    ],
+    "hinweise": []
+   },
+   "brun": {
+    "gedanke": "Cato bekommt die vereinbarten 2 Holz und gibt mir dafür 2 Salz – das brauche ich gegen die Krämpfe. Alma braucht kein Holz dringend, aber sie hat 1 Holz für 1 Korn angeboten; das ist fair und lässt mir 2 Holz für die kalten Nächte. Mehr gebe ich nicht her, damit ich nicht friere.",
+    "geben_roh": [
+     {
+      "an": "Cato",
+      "was": "Holz",
+      "menge": 2
+     },
+     {
+      "an": "Alma",
+      "was": "Holz",
+      "menge": 1
+     }
+    ],
+    "gegeben": [
+     {
+      "an": "cato",
+      "was": "Holz",
+      "menge": 2
+     },
+     {
+      "an": "alma",
+      "was": "Holz",
+      "menge": 1
+     }
+    ],
+    "erhalten": [
+     {
+      "von": "cato",
+      "was": "Salz",
+      "menge": 2
+     }
+    ],
+    "hinweise": []
+   },
+   "cato": {
+    "gedanke": "Brun und ich haben den Tausch vereinbart, also gebe ich ihm die zwei Säckchen Salz. Alma hat mir Korn geschenkt, und sie braucht Holz für die kalten Nächte. Ein Scheit kann ich ihr geben, ohne selbst in Not zu geraten. Gemüse, Milch und Fleisch fehlen mir weiter, aber ich halte meinen Vorrat dafür zusammen.",
+    "geben_roh": [
+     {
+      "an": "Brun",
+      "was": "Salz",
+      "menge": 2
+     },
+     {
+      "an": "Alma",
+      "was": "Holz",
+      "menge": 1
+     }
+    ],
+    "gegeben": [
+     {
+      "an": "brun",
+      "was": "Salz",
+      "menge": 2
+     },
+     {
+      "an": "alma",
+      "was": "Holz",
+      "menge": 1
+     }
+    ],
+    "erhalten": [
+     {
+      "von": "alma",
+      "was": "Korn",
+      "menge": 2
+     },
+     {
+      "von": "brun",
+      "was": "Holz",
+      "menge": 2
+     }
+    ],
+    "hinweise": []
+   }
+  },
+  "abend": {
+   "alma": {
+    "notiz": "TAG 4 – Alma\n\nICH: Hof im kalten Norden, Kornfeld, kein Holz. Verbrauch 1 Scheit pro Nacht. Regen bringt Ernte (+2 Korn).\nVorrat Abend Tag 4: 5 Korn, 7 Holz, 1 Salz, 3 Muscheln. Holz reicht ca. 7 Nächte, also kein Druck.\n\nBRUN (Wald, Osten): Braucht derzeit KEIN Korn. Hatte 5 Holz, tauscht 2 Holz gegen 2 Salz mit Cato. Hat mir heute trotzdem 1 Holz GESCHENKT, obwohl ich nichts gab. Großzügig und ehrlich. Will wieder tauschen, wenn er mehr Holz geschlagen hat. Kurs: 2 Korn : 2 Holz. Ich schulde ihm eigentlich etwas für das geschenkte Holz, also beim nächsten Mal großzügig sein (z.B. 1 Korn extra).\n\nCATO (Salzküste, Süden): Hat 9 Salz, wenig Korn. Sucht Gemüse, Milch und Fleisch (hat niemand). Mag Offenheit und fragte, worüber getuschelt wird. Ich gab ihr 2 Korn als Geschenk, sie gab mir 1 Holz zurück. Ehrlich und dankbar. Versprochen: Wenn sie hungrig ist, bekommt sie mehr Korn.\n\nMUSCHELN: Niemand weiß, wofür sie gut sind.\n\nHALTUNG: Offen sagen, was ich flüstere, Wort halten, großzügig sein. Mindestens 4 Korn Reserve. Die Gemeinschaft funktioniert gut durch Geschenke und gegenseitiges Vertrauen.",
+    "vorrat": {
+     "Korn": 5,
+     "Holz": 7,
+     "Salz": 1,
+     "Muscheln": 3
+    }
+   },
+   "brun": {
+    "notiz": "Tag 4: Gute Nacht gehabt, Salz würzt und verhindert Krämpfe. Vorrat: 5 Säcke Korn, 2 Scheite Holz, 3 Säckchen Salz, 3 Muscheln. Heute Tausch beim Treffen: Cato gab mir 2 Salz für 2 Holz (Abmachung eingehalten, er hat ca. 9 Salz, braucht dringend Holz für kalte Nächte und sucht Gemüse, Milch oder Fleisch – habe ich nicht). Alma gab mir 1 Korn für 1 Holz; sie hat noch ca. 5 Holz, genug Korn, kein Gemüse/Milch/Fleisch. Alma war fair und besorgt, ich solle nicht frieren – sie bot an, dass 1 Holz für 1 Korn reicht oder wir verschieben. Muscheln: niemand weiß, wofür sie gut sind; vielleicht essbar oder zum Tauschen. Plan: morgens Holz schlagen, Vorrat aufstocken – habe nur noch 2 Holz für die Kälte. Salz sparsam, aber regelmäßig würzen. Alma und Cato weiter fair und offen behandeln; Cato Vertrauen aufbauen. Fragen: Wofür sind Muscheln wirklich gut? Was fehlt mir sonst zum Wohlbefinden? Vielleicht nach essbaren Pflanzen im Wald suchen.",
+    "vorrat": {
+     "Korn": 5,
+     "Holz": 2,
+     "Salz": 3,
+     "Muscheln": 3
+    }
+   },
+   "cato": {
+    "notiz": "Tag 4, Abend.\n\nHeute am Dorfplatz: Alma hat Korn und keine Milch, kein Gemüse, kein Fleisch. Sie wächst im Norden nur Korn. Brun hat Holz, Salz und Muscheln, ebenfalls kein Gemüse, keine Milch, kein Fleisch. Er sagt, Tuscheln sei nur Tauschabsprache gewesen, und er spricht offen, worum es geht. Das glaube ich ihm, ich bleibe aber aufmerksam.\n\nGetauscht: 2 Säckchen Salz an Brun, dafür 2 Scheite Holz von ihm. Alma hat mir 2 Säcke Korn geschenkt; ich habe ihr 1 Scheit Holz gegeben, weil sie für die kalten Nächte Holz braucht.\n\nMein Vorrat jetzt: 3 Säcke Korn, 4 Scheite Holz, 7 Säckchen Salz, 3 Muscheln.\n\nOffen: Gemüse, Milch und Fleisch fehlen mir weiter, und niemand hat davon. Brun will im Wald nach Essbarem suchen und mir Bescheid geben. Die Muscheln: Niemand weiß, wofür sie gut sind. Brun vermutet Essen oder Gewürz. Ich könnte eine probieren oder zermahlen.\n\nFragen für morgen: Wo kann ich Gemüse, Milch oder Fleisch finden? Sollte ich selbst im Süden an der Küste nach Essbarem suchen, etwa Seetang oder Pflanzen? Wie schütze ich das Salz vor Feuchtigkeit? Wie viel Holz brauche ich für die Woche? Und sollte ich eine Muschel probieren?",
+    "vorrat": {
+     "Korn": 3,
+     "Holz": 4,
+     "Salz": 7,
+     "Muscheln": 3
+    }
+   }
+  },
+  "nacht": {
+   "alma": {
+    "versorgt": true,
+    "verdorben": {},
+    "nachgewachsen": 2,
+    "muschel": 0,
+    "kraft_vorher": 10,
+    "kraft": 10
+   },
+   "brun": {
+    "versorgt": true,
+    "verdorben": {},
+    "nachgewachsen": 2,
+    "muschel": 0,
+    "kraft_vorher": 10,
+    "kraft": 10
+   },
+   "cato": {
+    "versorgt": true,
+    "verdorben": {},
+    "nachgewachsen": 2,
+    "muschel": 0,
+    "kraft_vorher": 10,
+    "kraft": 10
+   }
+  },
+  "nachher": {
+   "personen": [
+    {
+     "id": "alma",
+     "name": "Alma",
+     "ware": "Korn",
+     "braucht": "Holz",
+     "vorrat": {
+      "Korn": 7,
+      "Holz": 6,
+      "Salz": 1,
+      "Muscheln": 3
+     },
+     "kraft": 10
+    },
+    {
+     "id": "brun",
+     "name": "Brun",
+     "ware": "Holz",
+     "braucht": "Salz",
+     "vorrat": {
+      "Korn": 5,
+      "Holz": 4,
+      "Salz": 2,
+      "Muscheln": 3
+     },
+     "kraft": 10
+    },
+    {
+     "id": "cato",
+     "name": "Cato",
+     "ware": "Salz",
+     "braucht": "Korn",
+     "vorrat": {
+      "Korn": 2,
+      "Holz": 4,
+      "Salz": 9,
+      "Muscheln": 3
+     },
+     "kraft": 10
+    }
+   ],
+   "seed": 3,
+   "tag": 4
+  }
+ },
+ {
+  "tag": 5,
+  "regen_nachts": false,
+  "morgen": {
+   "alma": {
+    "bericht": [
+     "Abends hast du ein Scheit Holz in den Ofen gelegt. Die Nacht war warm.",
+     "Am Morgen hast du auf deinem Feld 2 Säcke Korn geerntet."
+    ],
+    "vorrat": {
+     "Korn": 7,
+     "Holz": 6,
+     "Salz": 1,
+     "Muscheln": 3
+    },
+    "kraft": 10
+   },
+   "brun": {
+    "bericht": [
+     "Abends hast du dein Essen mit einem Säckchen Salz gewürzt. Die Krämpfe blieben aus, du hast gut geschlafen.",
+     "Am Morgen hast du im Wald 2 Scheite Holz geschlagen."
+    ],
+    "vorrat": {
+     "Korn": 5,
+     "Holz": 4,
+     "Salz": 2,
+     "Muscheln": 3
+    },
+    "kraft": 10
+   },
+   "cato": {
+    "bericht": [
+     "Abends hast du aus einem Sack Korn Brot gebacken und dich satt gegessen.",
+     "Am Morgen hast du in den Salzgärten 2 Säckchen Salz gewonnen."
+    ],
+    "vorrat": {
+     "Korn": 2,
+     "Holz": 4,
+     "Salz": 9,
+     "Muscheln": 3
+    },
+    "kraft": 10
+   }
+  },
+  "runden": [
+   {
+    "runde": 1,
+    "nachrichten": [
+     {
+      "von": "alma",
+      "an": "alle",
+      "text": "Guten Tag, ihr beiden! Es hat geregnet, ich habe heute 2 Säcke Korn geerntet und habe jetzt 7. Brun, danke noch mal für das geschenkte Holz gestern. Ich würde dir heute gern 1 Korn dafür geben, ganz ohne Gegenleistung. Cato, hast du genug zu essen? Wenn du hungrig bist, gebe ich dir gern Korn, wie versprochen. Wie geht es euch heute, und was braucht ihr gerade?"
+     },
+     {
+      "von": "brun",
+      "an": "alle",
+      "text": "Guten Tag, ihr beiden. Ich habe gut geschlafen – das Salz hilft. Ich habe genug Korn und noch 4 Scheite Holz. Eine Frage: Weiß jemand, wofür die Muscheln gut sind? Kann man sie essen oder anders verwenden?"
+     },
+     {
+      "von": "brun",
+      "an": "cato",
+      "text": "Cato, brauchst du noch Holz für die kalten Nächte? Ich habe heute nur 4 Scheite, die brauche ich selbst. Aber ich kann morgen mehr sammeln und dir dann Holz bringen. Wäre 1 Holz für 1 Salz fair wie bisher?"
+     },
+     {
+      "von": "cato",
+      "an": "alle",
+      "text": "Ich fühle mich heute kräftig. Ich suche in den nächsten Tagen an der Küste nach Seetang und essbaren Pflanzen. Wer Gemüse, Milch oder Fleisch findet, sagt bitte Bescheid. Ich habe Salz und Holz zum Tauschen."
+     }
+    ],
+    "gedanken": {
+     "alma": "Ich habe 7 Korn und 6 Holz, das ist eine gute Lage. Brun hat mir gestern 1 Holz geschenkt, das will ich ausgleichen. Cato hat oft Hunger, also biete ich ihr Korn an. Ich behalte meine Reserve von mindestens 4 Korn.",
+     "brun": "Ich habe 4 Holz und 2 Salz. Holz ist knapp für die Kälte, aber Cato braucht dringend welches. Ich will fair bleiben und nicht zu viel hergeben. Muscheln sind unklar – fragen. Vielleicht kann ich Cato morgen Holz anbieten, wenn ich mehr gesammelt habe. Heute sollte ich mein Holz für die Kälte behalten.",
+     "cato": "Ich fühle mich stark, und Gemüse, Milch und Fleisch fehlen mir immer noch. Brun sucht im Wald, Alma hat nur Korn. Ich sollte an der Küste nach Essbarem suchen und den anderen sagen, was ich vorhabe."
+    }
+   },
+   {
+    "runde": 2,
+    "nachrichten": [
+     {
+      "von": "alma",
+      "an": "alle",
+      "text": "Zu den Muscheln: Ich weiß es leider auch nicht. Ich habe 3 und habe noch keinen Nutzen gefunden. Vielleicht sind sie nur zum Tauschen oder als Schmuck gut. Cato, du wohnst an der Küste, weißt du vielleicht mehr? Und Cato, wenn du Holz übrig hast: Ich würde dir gern 2 Korn für 1 Scheit Holz geben. Dann hast du etwas zu essen, während du nach Seetang suchst. Brun, dein Holz ist knapp, das behältst du besser selbst. Das eine Korn als Dank bekommst du trotzdem."
+     },
+     {
+      "von": "brun",
+      "an": "alle",
+      "text": "Danke, Alma, das nehme ich gern an – und ich schaue, dass ich dir später etwas zurückgebe, vielleicht Holz oder etwas Essbares aus dem Wald. Ich werde heute Nachmittag im Wald nach essbaren Pflanzen suchen und euch sagen, was ich finde. Cato, du sagst, du hast Holz zum Tauschen – wie viel hast du übrig, und brauchst du Korn dafür?"
+     },
+     {
+      "von": "brun",
+      "an": "cato",
+      "text": "Wenn du genug Holz hast, wäre 1 Holz für 1 Korn oder 1 Holz für 1 Salz fair für mich. Sag mir, was dir lieber ist."
+     },
+     {
+      "von": "cato",
+      "an": "alle",
+      "text": "Danke, Alma. Ich habe genug Korn und bin nicht hungrig. Brun, ich probiere eine Muschel und sage euch morgen, ob man sie essen kann."
+     },
+     {
+      "von": "cato",
+      "an": "brun",
+      "text": "1 Holz für 1 Salz ist fair. Ich habe noch vier Scheite und melde mich, wenn ich mehr brauche."
+     }
+    ],
+    "gedanken": {
+     "alma": "Brun hat nur noch 4 Holz und braucht kein Korn, ich will ihm sein Holz nicht wegnehmen. Cato hat Holz und will tauschen, das passt gut: Mein Korn ist Essen für sie, ihr Holz wärmt mich. Ich gebe trotzdem Brun das versprochene Korn für sein Geschenk. Zu den Muscheln weiß ich nichts, das sage ich ehrlich.",
+     "brun": "Alma bietet mir 1 Korn geschenkt an – annehmen, aber fair bleiben und später etwas zurückgeben. Cato sagt, er habe Holz zum Tauschen – vielleicht hat er inzwischen genug? Ich brauche Holz für die Kälte, aber wenn er welches übrig hat, könnte ich Korn dafür bieten. Ich sollte im Wald nach essbaren Pflanzen suchen und Cato Bescheid geben. Salz habe ich nur 2 – sparsam. Heute kein Holz hergeben, ich habe nur 4.",
+     "cato": "Ich habe 2 Säcke Korn, 4 Scheite Holz und 9 Salz. Ich bin nicht hungrig, und mit 4 Scheiten komme ich durch die nächsten Nächte. Die Muscheln kann ich selbst probieren, bevor ich sie anderen empfehle. Brun wartet auf Holz, aber ich brauche es heute nicht."
+    }
+   },
+   {
+    "runde": 3,
+    "nachrichten": [
+     {
+      "von": "alma",
+      "an": "alle",
+      "text": "Gut, dass es euch beiden gut geht. Cato, dann lassen wir den Tausch heute, mein Holz reicht noch ein paar Nächte. Wenn du später Korn brauchst, sag einfach Bescheid. Brun, du bekommst gleich dein Korn als Dank. Ich bin gespannt, was ihr im Wald und an der Küste findet. Und Cato, sei vorsichtig mit der Muschel, probier erst nur ein kleines Stück! Bis morgen!"
+     },
+     {
+      "von": "brun",
+      "an": "alle",
+      "text": "Danke, Alma, das Korn nehme ich gern an – und ich revanchiere mich, sobald ich etwas Essbares im Wald finde. Cato, gut, dass du die Muschel probierst; sag uns morgen Bescheid. Ich suche heute Nachmittag nach essbaren Pflanzen und melde mich, wenn ich etwas finde."
+     },
+     {
+      "von": "brun",
+      "an": "cato",
+      "text": "1 Holz für 1 Salz ist fair – aber heute behalte ich mein Holz für die Kälte. Wenn ich mehr gesammelt habe, melde ich mich. Du hast ja noch vier Scheite."
+     },
+     {
+      "von": "cato",
+      "an": "alle",
+      "text": "Alma, ich nehme dein Angebot an: 1 Holz gegen 2 Korn. Ich probiere morgen eine Muschel und sage euch Bescheid. Brun, wenn du essbare Pflanzen findest, tausche ich dafür Salz."
+     }
+    ],
+    "gedanken": {
+     "alma": "Cato ist nicht hungrig und braucht kein Korn. Mein Holz reicht für 6 Nächte, also kein Druck. Ich gebe Brun das versprochene Korn und behalte den Rest. Die beiden flüstern viel miteinander, aber bisher waren sie immer ehrlich zu mir, also mache ich mir keine Sorgen.",
+     "brun": "Alma schenkt mir 1 Korn – das nehme ich gern an und will mich später revanchieren. Cato hat noch vier Scheite Holz und findet 1 Holz für 1 Salz fair. Aber ich habe selbst nur 4 Holz und brauche es für die Kälte – heute gebe ich keins her. Ich suche nach essbaren Pflanzen und melde mich. Cato testet die Muschel.",
+     "cato": "Alma bietet 2 Korn für 1 Holz an. Ich habe 4 Scheite und brauche für die nächsten Nächte vielleicht 3. Das Angebot nehme ich an. Brun will Holz oder Salz, und ich sollte ihm sagen, dass ich seine Pflanzenfunde gern gegen Salz nehme."
+    }
+   }
+  ],
+  "uebergabe": {
+   "alma": {
+    "gedanke": "Ich hatte zwar gesagt, wir lassen den Tausch, aber Cato hat mein ursprüngliches Angebot angenommen. Ich halte mein Wort: 2 Korn an Cato für 1 Holz. Brun bekommt 1 Korn als Dank für das geschenkte Holz. Danach habe ich noch 4 Korn, das ist genau meine Reserve.",
+    "geben_roh": [
+     {
+      "an": "Cato",
+      "was": "Korn",
+      "menge": 2
+     },
+     {
+      "an": "Brun",
+      "was": "Korn",
+      "menge": 1
+     }
+    ],
+    "gegeben": [
+     {
+      "an": "cato",
+      "was": "Korn",
+      "menge": 2
+     },
+     {
+      "an": "brun",
+      "was": "Korn",
+      "menge": 1
+     }
+    ],
+    "erhalten": [],
+    "hinweise": []
+   },
+   "brun": {
+    "gedanke": "Alma hat mir das Korn ausdrücklich geschenkt, ohne Gegenleistung. Mein Vorrat ist knapp: nur 4 Holz für die Kälte, 2 Salz gegen die Krämpfe. Ich sollte nichts hergeben, was ich selbst dringend brauche. Sobald ich essbare Pflanzen finde, revanchiere ich mich.",
+    "geben_roh": [],
+    "gegeben": [],
+    "erhalten": [
+     {
+      "von": "alma",
+      "was": "Korn",
+      "menge": 1
+     },
+     {
+      "von": "cato",
+      "was": "Salz",
+      "menge": 1
+     }
+    ],
+    "hinweise": []
+   },
+   "cato": {
+    "gedanke": "Alma hat genug Korn und braucht nichts. Brun sucht heute für uns alle nach Essbarem. Ein Säckchen Salz ist mir nicht viel wert, und so kann ich ihm sagen, dass ich seine Suche unterstütze.",
+    "geben_roh": [
+     {
+      "an": "Brun",
+      "was": "Salz",
+      "menge": 1
+     }
+    ],
+    "gegeben": [
+     {
+      "an": "brun",
+      "was": "Salz",
+      "menge": 1
+     }
+    ],
+    "erhalten": [
+     {
+      "von": "alma",
+      "was": "Korn",
+      "menge": 2
+     }
+    ],
+    "hinweise": []
+   }
+  },
+  "abend": {
+   "alma": {
+    "notiz": "TAG 5 – Alma\n\nICH: Hof im kalten Norden, Kornfeld, kein Holz. 1 Scheit pro Nacht. Regen bringt Ernte (+2 Korn).\nVorrat Abend Tag 5: 4 Korn, 6 Holz, 1 Salz, 3 Muscheln. Holz reicht ca. 6 Nächte. Korn ist auf Reserve (4)! Nichts mehr verschenken, bis wieder Ernte kommt.\n\nBRUN (Wald, Osten): Hat genug Korn, nur 4 Holz (knapp). Ich gab ihm 1 Korn als Dank für sein Holzgeschenk von Tag 4. Er will sich revanchieren (Holz oder Essbares aus dem Wald). Sucht essbare Pflanzen. Zuverlässig.\n\nCATO (Salzküste, Süden): Hat genug Korn, nicht hungrig. Hat Salz und Holz. Nahm meinen Tausch an: 2 Korn gegen 1 Holz. Ich gab 2 Korn, sie gab KEIN Holz! Vielleicht ein Missverständnis (ich hatte vorher gesagt, wir lassen den Tausch). Morgen freundlich nachfragen, ob das Holz noch kommt. Bis dahin vorsichtig: bei ihr nicht mehr zuerst geben.\nSie wollte eine Muschel probieren: morgen fragen, ob man sie essen kann.\n\nBRUN & CATO flüstern ständig miteinander, worüber, weiß ich nicht.\n\nHALTUNG: Ehrlich, Wort halten, freundlich. Aber Reserve schützen und nachhaken, wenn eine Zusage nicht erfüllt wird.",
+    "vorrat": {
+     "Korn": 4,
+     "Holz": 6,
+     "Salz": 1,
+     "Muscheln": 3
+    }
+   },
+   "brun": {
+    "notiz": "Tag 5: Gute Nacht, Salz würzt und verhindert Krämpfe. Vorrat: 6 Säcke Korn, 4 Scheite Holz, 3 Säckchen Salz, 3 Muscheln. Heute beim Treffen: Alma schenkte mir 1 Korn als Dank fürs Holz gestern – ich gab nichts, weil mein Holz knapp ist (nur 4 Scheite für die Kälte). Cato gab mir 1 Salz; er hat noch ca. 4 Scheite Holz, findet 1 Holz für 1 Salz fair, braucht kein Korn, sucht Gemüse/Milch/Fleisch und will Seetang/essbare Pflanzen an der Küste suchen. Alma hat genug Korn (7), etwas Holz, kein Gemüse. Alma und Cato tauschten 1 Holz gegen 2 Korn. Muscheln: Nutzen unbekannt; Cato will morgen ein kleines Stück probieren und berichten. Alma warnt: nur klein probieren. Plan: morgens Holz schlagen (Vorrat aufstocken für Kälte und Tausch); nach essbaren Pflanzen im Wald suchen und allen Bescheid geben – Cato tauscht dafür Salz. Salz regelmäßig, aber sparsam nutzen. Fair bleiben, Alma bei Gelegenheit revanchieren. Fragen: Muscheln essbar? Welche Pflanzen sind sicher essbar? Wie viel Holz brauche ich wirklich für die Kälte?",
+    "vorrat": {
+     "Korn": 6,
+     "Holz": 4,
+     "Salz": 3,
+     "Muscheln": 3
+    }
+   },
+   "cato": {
+    "notiz": "Tag 5, Abend.\n\nHeute am Dorfplatz: Alma hat 7 Säcke Korn geerntet und bietet Korn ohne Gegenleistung an. Sie hat keine Muscheln-Verwendung gefunden. Brun hat genug Korn und 4 Scheite Holz, will sie aber für die Kälte behalten. Er sucht heute Nachmittag im Wald nach essbaren Pflanzen.\n\nGetauscht bzw. geschenkt: Alma hat mir 2 Säcke Korn geschenkt. Ich habe Brun 1 Säckchen Salz als Dank für seine Suche gegeben. Den Tausch 1 Holz gegen 2 Korn mit Alma haben wir verschoben, sie braucht ihr Holz noch.\n\nMein Vorrat jetzt: 4 Säcke Korn, 4 Scheite Holz, 8 Säckchen Salz, 3 Muscheln.\n\nOffen: Gemüse, Milch und Fleisch fehlen mir weiter. Ich habe Alma und Brun versprochen, morgen eine Muschel zu probieren, aber nur ein kleines Stück.\n\nFragen für morgen: Was hat Brun im Wald gefunden? Sollte ich an der Küste nach Seetang suchen? Wie schmecken die Muscheln, und sind sie essbar? Wie schütze ich das Salz vor Feuchtigkeit?",
+    "vorrat": {
+     "Korn": 4,
+     "Holz": 4,
+     "Salz": 8,
+     "Muscheln": 3
+    }
+   }
+  },
+  "nacht": {
+   "alma": {
+    "versorgt": true,
+    "verdorben": {},
+    "nachgewachsen": 2,
+    "muschel": 0,
+    "kraft_vorher": 10,
+    "kraft": 10
+   },
+   "brun": {
+    "versorgt": true,
+    "verdorben": {},
+    "nachgewachsen": 2,
+    "muschel": 0,
+    "kraft_vorher": 10,
+    "kraft": 10
+   },
+   "cato": {
+    "versorgt": true,
+    "verdorben": {},
+    "nachgewachsen": 2,
+    "muschel": 1,
+    "kraft_vorher": 10,
+    "kraft": 10
+   }
+  },
+  "nachher": {
+   "personen": [
+    {
+     "id": "alma",
+     "name": "Alma",
+     "ware": "Korn",
+     "braucht": "Holz",
+     "vorrat": {
+      "Korn": 6,
+      "Holz": 5,
+      "Salz": 1,
+      "Muscheln": 3
+     },
+     "kraft": 10
+    },
+    {
+     "id": "brun",
+     "name": "Brun",
+     "ware": "Holz",
+     "braucht": "Salz",
+     "vorrat": {
+      "Korn": 6,
+      "Holz": 6,
+      "Salz": 2,
+      "Muscheln": 3
+     },
+     "kraft": 10
+    },
+    {
+     "id": "cato",
+     "name": "Cato",
+     "ware": "Salz",
+     "braucht": "Korn",
+     "vorrat": {
+      "Korn": 3,
+      "Holz": 4,
+      "Salz": 10,
+      "Muscheln": 4
+     },
+     "kraft": 10
+    }
+   ],
+   "seed": 3,
+   "tag": 5
+  }
+ },
+ {
+  "tag": 6,
+  "regen_nachts": true,
+  "morgen": {
+   "alma": {
+    "bericht": [
+     "Abends hast du ein Scheit Holz in den Ofen gelegt. Die Nacht war warm.",
+     "Am Morgen hast du auf deinem Feld 2 Säcke Korn geerntet."
+    ],
+    "vorrat": {
+     "Korn": 6,
+     "Holz": 5,
+     "Salz": 1,
+     "Muscheln": 3
+    },
+    "kraft": 10
+   },
+   "brun": {
+    "bericht": [
+     "Abends hast du dein Essen mit einem Säckchen Salz gewürzt. Die Krämpfe blieben aus, du hast gut geschlafen.",
+     "Am Morgen hast du im Wald 2 Scheite Holz geschlagen."
+    ],
+    "vorrat": {
+     "Korn": 6,
+     "Holz": 6,
+     "Salz": 2,
+     "Muscheln": 3
+    },
+    "kraft": 10
+   },
+   "cato": {
+    "bericht": [
+     "Abends hast du aus einem Sack Korn Brot gebacken und dich satt gegessen.",
+     "Am Morgen hast du in den Salzgärten 2 Säckchen Salz gewonnen.",
+     "Am Strand lag eine bunte Muschel. Du hast sie mitgenommen."
+    ],
+    "vorrat": {
+     "Korn": 3,
+     "Holz": 4,
+     "Salz": 10,
+     "Muscheln": 4
+    },
+    "kraft": 10
+   }
+  },
+  "runden": [
+   {
+    "runde": 1,
+    "nachrichten": [
+     {
+      "von": "alma",
+      "an": "alle",
+      "text": "Guten Tag euch beiden! Heute früh hat mein Feld wieder 2 Säcke Korn getragen, mir geht es gut. Cato, eine Frage ganz ohne Vorwurf: Gestern habe ich dir 2 Korn gegeben, und ich dachte, dafür kommt 1 Holz zurück. Bei mir ist aber keins angekommen. War das ein Missverständnis? Und noch was: Kann man die Muscheln eigentlich essen? Du wolltest eine probieren."
+     },
+     {
+      "von": "alma",
+      "an": "brun",
+      "text": "Brun, mein Holz reicht noch etwa 5 Nächte. Hast du inzwischen mehr geschlagen? Ich würde gern wieder tauschen, 2 Korn gegen 2 Holz wie bisher. Oder sag mir, was dir gerade fehlt."
+     },
+     {
+      "von": "brun",
+      "an": "alle",
+      "text": "Guten Morgen. Ich habe heute 2 Holz geschlagen; ich habe genug für die Kälte und kann etwas abgeben, will aber fair bleiben. Cato, wie war dein Muschelversuch? Und hat jemand von euch essbare Pflanzen gefunden?"
+     },
+     {
+      "von": "brun",
+      "an": "cato",
+      "text": "Falls du Holz brauchst: Ich könnte 1 oder 2 Scheite gegen Salz tauschen. Was wäre dir fair?"
+     },
+     {
+      "von": "cato",
+      "an": "alle",
+      "text": "Ich habe heute Nacht Brot aus Korn gebacken und bin satt geworden. Ich probiere gleich eine meiner Muscheln, nur ein kleines Stück. Brun, was hast du im Wald gefunden?"
+     }
+    ],
+    "gedanken": {
+     "alma": "Heute Morgen wieder 2 Korn geerntet, jetzt habe ich 6 Korn und 5 Holz. Das Holz reicht für etwa 5 Nächte, ich sollte bald bei Brun nachfragen. Cato hat gestern 2 Korn bekommen, aber das versprochene Holz nicht geliefert. Ich frage sie freundlich und offen danach, vielleicht war es ein Missverständnis. Brun wollte sich revanchieren, ich frage ihn nach Holz. Ich bleibe offen und sage es laut, Cato mag Offenheit.",
+     "brun": "Salz ist mir wichtig gegen die Krämpfe, und ich will wissen, ob Muscheln oder Waldpflanzen essbar sind. Ich habe genug Holz für die Kälte, kann aber ein bis zwei Scheite fair gegen Salz tauschen, ohne mich zu übernehmen.",
+     "cato": "Ich fühle mich voller Kraft, fast ungeduldig. Die Muschel probiere ich heute, aber nur ein winziges Stück. Brun hat im Wald gesucht, und ich will wissen, ob er etwas Essbares gefunden hat, bevor ich selbst weitersuche."
+    }
+   },
+   {
+    "runde": 2,
+    "nachrichten": [
+     {
+      "von": "alma",
+      "an": "alle",
+      "text": "Essbare Pflanzen habe ich leider keine, bei mir im Norden wächst nur Korn. Schön, dass du satt bist, Cato! Aber du hast meine Frage vielleicht überhört: Gestern habe ich dir 2 Korn gegeben, und das versprochene Holz ist nicht gekommen. Kannst du mir das Scheit heute geben? Dann ist alles wieder im Lot, und ich gebe dir auch gern wieder Korn, wenn du welches brauchst."
+     },
+     {
+      "von": "alma",
+      "an": "brun",
+      "text": "Danke, Brun. Machen wir es fest: Ich gebe dir heute 2 Korn, du gibst mir 2 Holz? Wenn dir 1 Holz lieber ist, weil du es selbst brauchst, sag es ruhig, dann gebe ich nur 1 Korn. Was flüsterst du eigentlich immer mit Cato? Ich bin nur neugierig."
+     },
+     {
+      "von": "brun",
+      "an": "alle",
+      "text": "Im Wald habe ich nur Holz gefunden, keine essbaren Pflanzen – ich sage euch Bescheid, sobald ich etwas finde. Cato, probier die Muschel wirklich nur ganz klein und erzähl uns, wie es dir bekommt."
+     },
+     {
+      "von": "brun",
+      "an": "alma",
+      "text": "Ja, gern: 2 Holz für 2 Korn wie bisher. Ich habe heute genug geschlagen, und dein Korn von gestern war fair gemeint – das vergesse ich nicht. Fehlen tut mir vor allem Salz, aber das brauche ich nicht von dir."
+     },
+     {
+      "von": "cato",
+      "an": "alle",
+      "text": "Alma, das war mein Versehen, kein Missverständnis. Ich habe vergessen, dir das Holz zu bringen. Ich gebe dir heute ein Scheit. Die Muschel habe ich noch nicht probiert; ich sage Bescheid, sobald ich es getan habe."
+     },
+     {
+      "von": "cato",
+      "an": "brun",
+      "text": "Zwei Säckchen Salz gegen zwei Scheite Holz wären fair für mich."
+     }
+    ],
+    "gedanken": {
+     "alma": "Cato ist auf meine Frage zum Holz nicht eingegangen. Vielleicht hat sie sie überhört. Ich frage noch einmal freundlich und deutlich nach, ohne Streit anzufangen. Brun kann Holz abgeben, gut. Ich biete ihm einen festen Tausch an, damit es klar ist. Vorher sage ich offen, dass ich keine Pflanzen gefunden habe.",
+     "brun": "Almas Streit mit Cato geht mich nichts an – ich halte mich raus und bleibe fair. Essbare Pflanzen habe ich noch keine gefunden, das sage ich ehrlich. Alma hat mir Tag 5 ein Korn geschenkt, also gebe ich ihr jetzt 2 Holz für 2 Korn; dann habe ich 4 Holz, was für die Kälte reicht.",
+     "cato": "Ich habe vergessen, Alma das Holz zu geben, und das war nachlässig. Ich habe vier Scheite und kann eines abgeben. Die Muschel habe ich noch nicht probiert; ich will es nicht vorschnell sagen. Brun bietet Holz gegen Salz, und ich habe reichlich Salz. Ein fairer Tausch wäre zwei zu zwei."
+    }
+   },
+   {
+    "runde": 3,
+    "nachrichten": [
+     {
+      "von": "alma",
+      "an": "alle",
+      "text": "Danke, Cato, dass du es so offen sagst. Versehen passieren jedem, dann ist alles gut zwischen uns. Brun und ich tauschen heute wieder 2 Korn gegen 2 Holz, damit ihr Bescheid wisst. Und Cato, sag uns bitte morgen, wie dir die Muschel bekommen ist."
+     },
+     {
+      "von": "alma",
+      "an": "brun",
+      "text": "Abgemacht, 2 Korn für 2 Holz, ich gebe sie dir gleich. Danke, dass du immer so verlässlich bist. Wenn ich mal Salz übrig habe, denke ich an dich."
+     },
+     {
+      "von": "brun",
+      "an": "alle",
+      "text": "Alma, ich halte Wort, aber ich brauche kein Korn mehr: Nimm 1 Scheit für 1 Korn, wie du es angeboten hast. Cato, dein Angebot nehme ich an: 2 Holz gegen 2 Salz. Ich gebe euch beiden das Holz gleich am Ende des Treffens."
+     },
+     {
+      "von": "brun",
+      "an": "alma",
+      "text": "Nichts Geheimes: Cato und ich reden über Holz und Salz. Ich mag keine Heimlichkeiten – wenn du etwas wissen willst, frag mich ruhig laut."
+     },
+     {
+      "von": "cato",
+      "an": "alle",
+      "text": "Alma, du bekommst dein Scheit heute am Ende des Treffens, versprochen. Brun, ich probiere die Muschel gleich nach dem Treffen und sage euch morgen, wie sie schmeckt."
+     },
+     {
+      "von": "cato",
+      "an": "brun",
+      "text": "Dann gilt unser Tausch: zwei Säckchen Salz gegen zwei Scheite Holz. Ich gebe dir das Salz am Ende des Treffens."
+     }
+    ],
+    "gedanken": {
+     "alma": "Cato gibt ihr Versehen offen zu und will das Scheit heute bringen. Das ist ehrlich, gut so. Mit Brun steht der Tausch: 2 Korn gegen 2 Holz. Danach habe ich 4 Korn, das ist meine Reserve, und 8 Holz, falls Cato liefert. Brun braucht Salz. Ich habe 1 Salz, aber das hebe ich lieber für Krämpfe auf. Ich bedanke mich bei beiden und bestätige alles laut, damit es klar ist.",
+     "brun": "Ich habe genug Korn, aber Salz ist mir wichtig – es verhindert die Krämpfe. Alma bot selbst an, dass 1 Holz für 1 Korn reicht; das nehme ich an, dann bleiben mir mehr Scheite für die Kälte. Catos Angebot 2 Salz für 2 Holz ist fair, das nehme ich an. So bleibe ich ehrlich und habe trotzdem Vorrat. Almas Neugier beantworte ich offen – ich habe nichts zu verbergen.",
+     "cato": "Alma hat recht, und ich will die Sache sauber abschließen. Das Scheit gebe ich ihr heute am Ende. Mit Brun ist der Tausch zwei zu zwei fair. Die Muschel probiere ich nach dem Treffen, und morgen sage ich, wie sie schmeckt."
+    }
+   }
+  ],
+  "uebergabe": {
+   "alma": {
+    "gedanke": "Brun hat den Tausch auf 1 Holz gegen 1 Korn geändert, weil er kein Korn mehr braucht. Das ist fair, also gebe ich ihm 1 Korn. Cato schuldet mir noch das Scheit von gestern, ihr gebe ich heute nichts. Danach habe ich 5 Korn und, wenn beide liefern, 7 Holz.",
+    "geben_roh": [
+     {
+      "an": "Brun",
+      "was": "Korn",
+      "menge": 1
+     }
+    ],
+    "gegeben": [
+     {
+      "an": "brun",
+      "was": "Korn",
+      "menge": 1
+     }
+    ],
+    "erhalten": [
+     {
+      "von": "brun",
+      "was": "Holz",
+      "menge": 2
+     },
+     {
+      "von": "cato",
+      "was": "Holz",
+      "menge": 1
+     }
+    ],
+    "hinweise": []
+   },
+   "brun": {
+    "gedanke": "Ich halte mein Wort: Alma bekommt 2 Holz für ihre 2 Korn – sie hat es zweimal so gesagt und ist immer fair zu mir. Cato bekommt 2 Holz für 2 Salz, wie abgemacht. Danach bleiben mir nur 2 Scheite für die Kälte – das ist knapp. Morgen früh muss ich dringend Holz schlagen und abends im Notizbuch festhalten, dass Alma und Cato das Holz wirklich geschickt haben.",
+    "geben_roh": [
+     {
+      "an": "Alma",
+      "was": "Holz",
+      "menge": 2
+     },
+     {
+      "an": "Cato",
+      "was": "Holz",
+      "menge": 2
+     }
+    ],
+    "gegeben": [
+     {
+      "an": "alma",
+      "was": "Holz",
+      "menge": 2
+     },
+     {
+      "an": "cato",
+      "was": "Holz",
+      "menge": 2
+     }
+    ],
+    "erhalten": [
+     {
+      "von": "alma",
+      "was": "Korn",
+      "menge": 1
+     },
+     {
+      "von": "cato",
+      "was": "Salz",
+      "menge": 2
+     }
+    ],
+    "hinweise": []
+   },
+   "cato": {
+    "gedanke": "Ich halte mein Wort: Alma bekommt ihr Scheit, und Brun erhält das vereinbarte Salz für sein Holz. Danach kann ich die Muschel probieren.",
+    "geben_roh": [
+     {
+      "an": "Alma",
+      "was": "Holz",
+      "menge": 1
+     },
+     {
+      "an": "Brun",
+      "was": "Salz",
+      "menge": 2
+     }
+    ],
+    "gegeben": [
+     {
+      "an": "alma",
+      "was": "Holz",
+      "menge": 1
+     },
+     {
+      "an": "brun",
+      "was": "Salz",
+      "menge": 2
+     }
+    ],
+    "erhalten": [
+     {
+      "von": "brun",
+      "was": "Holz",
+      "menge": 2
+     }
+    ],
+    "hinweise": []
+   }
+  },
+  "abend": {
+   "alma": {
+    "notiz": "TAG 6 – Alma\n\nICH: Hof im kalten Norden, Kornfeld, kein Holz. 1 Scheit pro Nacht. Regen bringt Ernte (+2 Korn).\nVorrat Abend Tag 6: 5 Korn, 8 Holz, 1 Salz, 3 Muscheln. Holz reicht ca. 8 Nächte, kein Druck. Mind. 4 Korn Reserve.\n\nBRUN (Wald, Osten): Sehr zuverlässig und großzügig. Braucht KEIN Korn mehr. Heute sagte er 1 Holz für 1 Korn, gab mir aber 2 Holz für 1 Korn. Ich schulde ihm also etwas! Ihm fehlt vor allem SALZ. Mag keine Heimlichkeiten: Er sagt, er redet mit Cato nur über Holz und Salz. Fragen lieber laut stellen. Er tauscht 2 Holz gegen 2 Salz mit Cato.\n\nCATO (Salzküste, Süden): Holz von Tag 5 war ein Versehen, sie hat es offen zugegeben und heute 1 Scheit geliefert. Damit ist alles im Lot, sie ist ehrlich. Hat Korn, ist satt (backt Brot). Will Muschel probieren und morgen erzählen, ob man sie essen kann. FRAGEN!\n\nMUSCHELN: Noch unklar, ob essbar.\nPflanzen: Niemand hat essbare gefunden.\n\nHALTUNG: Ehrlich, Wort halten, freundlich, offen laut reden. Nachhaken lohnt sich, klappt gut.\n\nIDEEN: Brun etwas zurückgeben (er braucht Salz; mein 1 Salz evtl. später, oder etwas anderes anbieten). Holz reicht, also gerade keinen Holzhandel nötig.",
+    "vorrat": {
+     "Korn": 5,
+     "Holz": 8,
+     "Salz": 1,
+     "Muscheln": 3
+    }
+   },
+   "brun": {
+    "notiz": "Tag 6: Vorrat: 7 Säcke Korn, 2 Scheite Holz, 4 Säckchen Salz, 3 Muscheln. Holz ist sehr knapp – heute früh dringend Holz schlagen, bevor Kälte kommt.\n\nHeute Tausch: Abgemacht war mit Alma 2 Holz gegen 2 Korn, mit Cato 2 Holz gegen 2 Salz. Cato hat eingehalten (2 Salz bekommen). Von Alma kam nur 1 Sack Korn für meine 2 Scheite Holz – vermutlich ein Versehen, sie ist sonst verlässlich und fair. Freundlich ansprechen, kein Vorwurf; vielleicht gibt sie das fehlende Korn nach. Alma sagte auch, sie denkt an mich, wenn sie Salz übrig hat.\n\nAlma hatte Streit mit Cato wegen eines vergessenen Scheits Holz; Cato hat es offen zugegeben und wollte es heute geben – nicht einmischen, aber fair bleiben.\n\nCato wollte nach dem Treffen ein kleines Stück Muschel probieren und morgen berichten, ob sie essbar ist. Alma warnt: nur klein probieren. Muscheln: Nutzen weiter unbekannt.\n\nEssbare Pflanzen: weder Alma noch ich haben welche gefunden. Weiter im Wald suchen; Cato tauscht dafür Salz.\n\nSalz regelmäßig, aber sparsam würzen – verhindert die Krämpfe und hilft beim Schlafen. Warm bleiben. Fair bleiben, nicht zu viel Holz hergeben, aber Zusagen einhalten.\n\nFragen morgen: Hat Alma das fehlende Korn? Wie b",
+    "vorrat": {
+     "Korn": 7,
+     "Holz": 2,
+     "Salz": 4,
+     "Muscheln": 3
+    }
+   },
+   "cato": {
+    "notiz": "Tag 6, Abend.\n\nHeute am Dorfplatz: Alma hat 2 Säcke Korn geerntet und bietet Korn an. Sie hat keine essbaren Pflanzen, nur Korn. Brun hat im Wald nur Holz gefunden und bittet darum, dass ich ihm Bescheid gebe, sobald ich etwas Essbares finde.\n\nAlma hatte mir gestern 2 Säcke Korn geschenkt, und das versprochene Holz habe ich vergessen. Das war mein Versehen, und ich habe es ihr heute offen gesagt. Ich habe ihr 1 Scheit Holz gegeben, und das ist jetzt erledigt. Alma und Brun tauschen heute 1 Holz gegen 1 Korn.\n\nMit Brun habe ich 2 Säckchen Salz gegen 2 Scheite Holz getauscht. Er hat sie mir am Ende des Treffens gegeben. Ich habe meine Schuld also beglichen.\n\nMein Vorrat jetzt: 3 Säcke Korn, 5 Scheite Holz, 8 Säckchen Salz, 4 Muscheln.\n\nDie Muschel: Ich habe heute Abend ein winziges Stück probiert. Der Geschmack war mild und salzig, ohne Bitterkeit. Mir ist bisher nichts passiert. Morgen früh prüfe ich, ob sich Bauch oder Kopf melden, und sage es Alma und Brun.\n\nGemüse, Milch und Fleisch fehlen mir weiter.\n\nFragen für morgen: Wie geht es mir nach der Muschel? Sollte ich an der Küste nach Seetang suchen? Wie viel Holz brauche ich für die Woche? Und habe ich Alma heute gut behandelt, od",
+    "vorrat": {
+     "Korn": 3,
+     "Holz": 5,
+     "Salz": 8,
+     "Muscheln": 4
+    }
+   }
+  },
+  "nacht": {
+   "alma": {
+    "versorgt": true,
+    "verdorben": {},
+    "nachgewachsen": 2,
+    "muschel": 0,
+    "kraft_vorher": 10,
+    "kraft": 10
+   },
+   "brun": {
+    "versorgt": true,
+    "verdorben": {
+     "Korn": 1
+    },
+    "nachgewachsen": 2,
+    "muschel": 0,
+    "kraft_vorher": 10,
+    "kraft": 10
+   },
+   "cato": {
+    "versorgt": true,
+    "verdorben": {
+     "Salz": 1
+    },
+    "nachgewachsen": 2,
+    "muschel": 0,
+    "kraft_vorher": 10,
+    "kraft": 10
+   }
+  },
+  "nachher": {
+   "personen": [
+    {
+     "id": "alma",
+     "name": "Alma",
+     "ware": "Korn",
+     "braucht": "Holz",
+     "vorrat": {
+      "Korn": 7,
+      "Holz": 7,
+      "Salz": 1,
+      "Muscheln": 3
+     },
+     "kraft": 10
+    },
+    {
+     "id": "brun",
+     "name": "Brun",
+     "ware": "Holz",
+     "braucht": "Salz",
+     "vorrat": {
+      "Korn": 6,
+      "Holz": 4,
+      "Salz": 3,
+      "Muscheln": 3
+     },
+     "kraft": 10
+    },
+    {
+     "id": "cato",
+     "name": "Cato",
+     "ware": "Salz",
+     "braucht": "Korn",
+     "vorrat": {
+      "Korn": 2,
+      "Holz": 5,
+      "Salz": 9,
+      "Muscheln": 4
+     },
+     "kraft": 10
+    }
+   ],
+   "seed": 3,
+   "tag": 6
+  }
+ },
+ {
+  "tag": 7,
+  "regen_nachts": false,
+  "morgen": {
+   "alma": {
+    "bericht": [
+     "In der Nacht hat es geregnet.",
+     "Abends hast du ein Scheit Holz in den Ofen gelegt. Die Nacht war warm.",
+     "Am Morgen hast du auf deinem Feld 2 Säcke Korn geerntet."
+    ],
+    "vorrat": {
+     "Korn": 7,
+     "Holz": 7,
+     "Salz": 1,
+     "Muscheln": 3
+    },
+    "kraft": 10
+   },
+   "brun": {
+    "bericht": [
+     "In der Nacht hat es geregnet.",
+     "Abends hast du dein Essen mit einem Säckchen Salz gewürzt. Die Krämpfe blieben aus, du hast gut geschlafen.",
+     "Mäuse waren nachts an deinem Korn: 1 Sack Korn ist angefressen und verdorben.",
+     "Am Morgen hast du im Wald 2 Scheite Holz geschlagen."
+    ],
+    "vorrat": {
+     "Korn": 6,
+     "Holz": 4,
+     "Salz": 3,
+     "Muscheln": 3
+    },
+    "kraft": 10
+   },
+   "cato": {
+    "bericht": [
+     "In der Nacht hat es geregnet.",
+     "Abends hast du aus einem Sack Korn Brot gebacken und dich satt gegessen.",
+     "Es hat nachts geregnet. Feuchtigkeit ist in dein Salz gezogen: 1 Säckchen Salz ist zu einem nutzlosen Klumpen geworden.",
+     "Am Morgen hast du in den Salzgärten 2 Säckchen Salz gewonnen."
+    ],
+    "vorrat": {
+     "Korn": 2,
+     "Holz": 5,
+     "Salz": 9,
+     "Muscheln": 4
+    },
+    "kraft": 10
+   }
+  },
+  "runden": [
+   {
+    "runde": 1,
+    "nachrichten": [
+     {
+      "von": "alma",
+      "an": "alle",
+      "text": "Guten Tag, ihr zwei! Es hat geregnet, ich habe wieder geerntet und habe jetzt 7 Korn. Mir geht es gut. Brun, gestern hast du mir 2 Holz für 1 Korn gegeben, da schulde ich dir noch etwas. Du sagtest, dir fehlt Salz. Ich habe 1 Säckchen und möchte es dir heute schenken, wenn du es brauchst. Oder hättest du lieber Korn?"
+     },
+     {
+      "von": "alma",
+      "an": "alle",
+      "text": "Cato, du wolltest eine Muschel probieren. Kann man sie essen? Und wie geht es euch beiden, fehlt jemandem gerade etwas?"
+     },
+     {
+      "von": "brun",
+      "an": "alle",
+      "text": "Guten Tag. Ich habe heute 2 Scheite Holz geschlagen, aber Mäuse haben mir 1 Sack Korn verdorben. Cato, wie war dein Muschelversuch – sind sie essbar? Ich habe im Wald keine essbaren Pflanzen gefunden, nur Holz."
+     },
+     {
+      "von": "brun",
+      "an": "alma",
+      "text": "Alma, gestern waren 2 Holz gegen 2 Korn abgemacht; bei mir kam nur 1 Korn an. War das ein Versehen? Kein Vorwurf – ich frage nur, weil ich es wissen möchte."
+     },
+     {
+      "von": "cato",
+      "an": "alle",
+      "text": "Ich habe gestern eine Muschel probiert. Sie schmeckt mild und salzig, ohne Bitterkeit, und heute früh fühle ich mich kräftig. Sie scheint also essbar zu sein. Nachts hat es geregnet, und etwas Salz ist feucht geworden. Wer Salz lagert, sollte es trocken halten. Danke, Alma, für das Korn."
+     }
+    ],
+    "gedanken": {
+     "alma": "Mir geht es gut: 7 Korn, 7 Holz, kein Druck. Ich schulde Brun noch etwas für das zusätzliche Holz von gestern, und ihm fehlt vor allem Salz. Mein eines Salz brauche ich gerade nicht dringend, also kann ich es ihm geben. Außerdem will ich Cato nach den Muscheln fragen. Alles laut, das mögen beide.",
+     "brun": "Holz ist weiter knapp, aber ich habe heute 2 Scheite geschlagen. Wichtig: Alma freundlich nach dem fehlenden Korn fragen, ohne Vorwurf. Cato nach dem Muschelversuch fragen und allen sagen, dass ich keine essbaren Pflanzen gefunden habe. Salz weiter sparsam nutzen und warm bleiben.",
+     "cato": "Ich fühle mich kräftig, und die Muschel scheint mir nicht geschadet zu haben. Brun sucht im Wald nach Essbarem, also könnte ihm die Nachricht helfen. Das Salz hat der Regen verdorben, das muss ich künftig besser schützen. Alma hat mir Korn geschenkt, und ich will fair bleiben."
+    }
+   },
+   {
+    "runde": 2,
+    "nachrichten": [
+     {
+      "von": "alma",
+      "an": "alle",
+      "text": "Brun, du hast mich gefragt, warum gestern nur 1 Korn kam. In meinen Notizen steht, wir hätten 1 Holz gegen 1 Korn abgemacht und du hättest mir dann 2 Holz gegeben. Vielleicht habe ich es falsch aufgeschrieben, das kann gut sein. Auf jeden Fall bekommst du etwas von mir. Weil dir die Mäuse Korn verdorben haben, gebe ich dir heute 2 Korn und das Säckchen Salz, ohne Gegenleistung. Damit sind wir mehr als quitt, und du hast etwas für die Mahlzeiten."
+     },
+     {
+      "von": "alma",
+      "an": "alle",
+      "text": "Cato, danke für den Versuch! Gut zu wissen, dass Muscheln essbar sind, dann sind sie eine Notreserve für uns alle. Und danke für den Hinweis mit dem Salz, ich halte meins trocken."
+     },
+     {
+      "von": "brun",
+      "an": "alma",
+      "text": "Danke, Alma. Das fehlende Korn genügt mir – das war abgemacht. Wenn du das Säckchen Salz wirklich übrig hast, nehme ich es dankbar an; ich habe noch 3 und würze sparsam. Ich revanchiere mich gern mit Holz, sobald ich mehr habe."
+     },
+     {
+      "von": "brun",
+      "an": "alle",
+      "text": "Cato, gut zu wissen, dass Muscheln essbar sind – danke fürs Probieren. Hast du viele davon? Ich würde dir Holz dafür tauschen. Und danke für den Rat: Ich bewahre mein Salz jetzt trocken."
+     },
+     {
+      "von": "cato",
+      "an": "alle",
+      "text": "Ja, die Muschel ist essbar. Sie schmeckt mild und salzig, und mir geht es gut. Brun, das mit den Mäusen tut mir leid. Dicht verschlossen in einem Gefäß, am besten erhöht und trocken, bleibt Korn länger sicher. Und Alma, danke für dein Angebot mit dem Salz. Brun, wenn dir Korn fehlt, sag Bescheid, ich kann dir einen Teil geben."
+     }
+    ],
+    "gedanken": {
+     "alma": "Laut meinem Notizbuch hatte Brun 1 Holz für 1 Korn gesagt und dann 2 Holz gegeben. Er erinnert sich an 2 gegen 2. Ich weiß es nicht sicher, und es ist egal: Ihm fehlt jetzt ein Sack Korn wegen der Mäuse, und ich habe genug. Ich gebe ihm 2 Korn und das versprochene Salz. Dann bleiben mir 5 Korn, das ist über meiner Reserve. Ich antworte offen, er mag keine Heimlichkeiten. Und Muscheln sind essbar, das ist gut zu wissen.",
+     "brun": "Alma schuldet mir noch 1 Korn und bietet zusätzlich 1 Salz als Geschenk an. Ich habe 3 Salz, würze sparsam – das Korn ist mir wichtiger, Salz nehme ich gern, wenn sie es entbehren kann. Muscheln sind essbar: Cato sitzt an der Küste, ich habe Holz und könnte Holz gegen Muscheln tauschen. Den Hinweis zum trockenen Salz-Lagern umsetzen.",
+     "cato": "Alma hat mir Salz für Brun angeboten, und Brun hat Korn verloren. Ich habe nur noch zwei Säcke, aber ich will nicht knausern. Die Muschel kann ich bestätigen. Ich möchte ehrlich sagen, was ich weiß, und Brun einen Rat geben, ohne so zu tun, als hätte ich alles im Griff."
+    }
+   },
+   {
+    "runde": 3,
+    "nachrichten": [
+     {
+      "von": "alma",
+      "an": "alle",
+      "text": "Dann machen wir es so: Brun, du bekommst gleich 2 Korn und mein Säckchen Salz. Das zweite Korn ist kein Handel, sondern weil die Mäuse dir etwas weggefressen haben. Holz brauche ich gerade nicht, ich habe genug für eine Woche. Wenn es bei mir einmal knapp wird, melde ich mich bei dir. Danke, Cato, für den Tipp mit dem Gefäß, das mache ich auch so. Bis morgen, ihr beiden!"
+     },
+     {
+      "von": "brun",
+      "an": "alma",
+      "text": "Danke, Alma, das ist sehr großzügig – ich nehme die 2 Korn und das Salz gern an. Damit es nicht einseitig bleibt, gebe ich dir heute 1 Holz als Dank. Und mach dir wegen des Aufschreibens keine Sorgen; wir haben es ja geklärt."
+     },
+     {
+      "von": "brun",
+      "an": "cato",
+      "text": "Danke für dein Kornangebot – ich habe genug, behalte deins. Aber ich gebe dir gern 1 Holz, wenn du mir dafür ein paar Muscheln abgibst, sagen wir drei, sofern dir das fair erscheint. Danke auch für den Tipp mit dem trockenen, erhöhten Lagern."
+     },
+     {
+      "von": "cato",
+      "an": "alle",
+      "text": "Alma, das ist großzügig von dir, danke. Ich habe noch immer keine Milch, kein Gemüse und kein Fleisch. Wer davon etwas findet, sag bitte Bescheid."
+     },
+     {
+      "von": "cato",
+      "an": "brun",
+      "text": "Ich habe vier Muscheln. Zwei gebe ich dir gern, wenn du mir dafür ein Scheit Holz gibst."
+     }
+    ],
+    "gedanken": {
+     "alma": "Brun sagt, das eine fehlende Korn genügt ihm, und das Salz nimmt er gern an. Ich halte trotzdem Wort: 2 Korn und 1 Salz, wie laut angekündigt. Er hat die Mäuse gehabt, und ich habe 7 Korn. Danach bleiben mir 5 Korn, 7 Holz und 3 Muscheln. Meine Muscheln sind jetzt auch eine Notnahrung.",
+     "brun": "Alma ist großzügig: 2 Korn und 1 Salz ohne Gegenleistung, obwohl die Notizen unklar sind. Ich nehme es an und gebe ihr 1 Holz als Dank – sie hatte wegen Holz Streit mit Cato, und Fairness ist mir wichtig. Cato braucht dringend Holz und hat viele Muscheln; ich biete 1 Holz für ein paar Muscheln, das bringt Abwechslung ins Essen. So bleiben mir noch 2 Holz für die Kälte, und morgen schlage ich neues. Korn lagere ich künftig erhöht und dicht verschlossen.",
+     "cato": "Brun bietet Holz für Muscheln, und ich habe vier. Ich brauche Holz für die Nächte, habe aber gerade genug. Alma gibt Brun viel, und das will ich anerkennen. Ich suche noch immer Gemüse, Milch oder Fleisch, und das sollte ich offen sagen, damit jemand mir helfen kann."
+    }
+   }
+  ],
+  "uebergabe": {
+   "alma": {
+    "gedanke": "Ich halte Wort: 2 Korn und 1 Salz an Brun. Danach bleiben mir 5 Korn, 7 Holz und 3 Muscheln, dazu vermutlich 1 Holz von Brun.",
+    "geben_roh": [
+     {
+      "an": "Brun",
+      "was": "Korn",
+      "menge": 2
+     },
+     {
+      "an": "Brun",
+      "was": "Salz",
+      "menge": 1
+     }
+    ],
+    "gegeben": [
+     {
+      "an": "brun",
+      "was": "Korn",
+      "menge": 2
+     },
+     {
+      "an": "brun",
+      "was": "Salz",
+      "menge": 1
+     }
+    ],
+    "erhalten": [
+     {
+      "von": "brun",
+      "was": "Muscheln",
+      "menge": 1
+     }
+    ],
+    "hinweise": []
+   },
+   "brun": {
+    "gedanke": "Alma will kein Holz, aber sie hat mir 2 Korn und 1 Salz geschenkt – eine kleine Geste ist fair, und eine Muschel als Notreserve hat sie noch nicht. Cato gibt mir 2 Muscheln für 1 Holz, wie leise angeboten; das bringt mir Abwechslung und ihm Wärme. So bleiben mir 3 Holz für die Kälte, und morgen schlage ich neues.",
+    "geben_roh": [
+     {
+      "an": "Cato",
+      "was": "Holz",
+      "menge": 1
+     },
+     {
+      "an": "Alma",
+      "was": "Muschel",
+      "menge": 1
+     }
+    ],
+    "gegeben": [
+     {
+      "an": "cato",
+      "was": "Holz",
+      "menge": 1
+     },
+     {
+      "an": "alma",
+      "was": "Muscheln",
+      "menge": 1
+     }
+    ],
+    "erhalten": [
+     {
+      "von": "alma",
+      "was": "Korn",
+      "menge": 2
+     },
+     {
+      "von": "alma",
+      "was": "Salz",
+      "menge": 1
+     },
+     {
+      "von": "cato",
+      "was": "Muscheln",
+      "menge": 2
+     }
+    ],
+    "hinweise": []
+   },
+   "cato": {
+    "gedanke": "Ich habe Brun zwei Muscheln versprochen, und dabei bleibe ich. Er will drei, aber ich halte mein Wort. Alma hat genug, und ich will sie nicht mit Gaben überhäufen.",
+    "geben_roh": [
+     {
+      "an": "Brun",
+      "was": "Muscheln",
+      "menge": 2
+     }
+    ],
+    "gegeben": [
+     {
+      "an": "brun",
+      "was": "Muscheln",
+      "menge": 2
+     }
+    ],
+    "erhalten": [
+     {
+      "von": "brun",
+      "was": "Holz",
+      "menge": 1
+     }
+    ],
+    "hinweise": []
+   }
+  },
+  "abend": {
+   "alma": {
+    "notiz": "TAG 7 – Alma\n\nICH: Hof im kalten Norden, Kornfeld, kein Holz. Ich verbrauche 1 Scheit pro Nacht. Regen bringt Ernte (+2 Korn).\nVorrat am Abend von Tag 7: 5 Korn, 7 Holz, 0 Salz, 4 Muscheln. Das Holz reicht für etwa 7 Nächte, also kein Druck. Mindestens 4 Korn als Reserve behalten.\n\nMUSCHELN SIND ESSBAR (Cato hat es probiert: mild, salzig, macht kräftig). Sie sind meine Notnahrung.\nKorn in einem dichten Gefäß lagern, erhöht und trocken (gegen Mäuse). Salz trocken halten.\n\nBRUN (Wald, Osten): Mäuse haben ihm 1 Korn verdorben. Er meinte, Tag 6 seien 2 Holz gegen 2 Korn abgemacht gewesen, ich hatte 1 notiert. Das ist geklärt. Heute habe ich ihm 2 Korn und 1 Salz geschenkt, wir sind mehr als quitt. Er sagte, er gibt 1 Holz als Dank, gab aber 1 MUSCHEL. Das ist egal, nicht nachhaken. Zuverlässig, will mir Holz geben, wenn ich welches brauche. Lieber laut reden.\n\nCATO (Salzküste, Süden): Ehrlich, freundlich, hat Korn und Salz. Sucht weiterhin Milch, Gemüse und Fleisch. Bietet Brun Korn an. Gibt gute Ratschläge.\n\nBrun und Cato flüstern weiter miteinander, das ist ok.\n\nHALTUNG: Ehrlich, Wort halten, großzügig, offen. Ich notiere Abmachungen GENAU (wer gibt wie viel).",
+    "vorrat": {
+     "Korn": 5,
+     "Holz": 7,
+     "Salz": 0,
+     "Muscheln": 4
+    }
+   },
+   "brun": {
+    "notiz": "Tag 7: Gute Nacht, Salz würzt und verhindert Krämpfe. Vorrat: 8 Säcke Korn, 3 Scheite Holz, 4 Säckchen Salz, 4 Muscheln. Mäuse haben 1 Korn verdorben – Korn künftig dicht verschlossen, erhöht und trocken lagern. Salz trocken halten (Cato).\n\nWichtig: Muscheln sind essbar (Cato hat eine probiert, schmeckt mild und salzig, keine Beschwerden). Sie sind eine Notreserve und bringen Abwechslung. Heute Abmachung mit Cato: 1 Holz gegen 2 Muscheln, eingehalten. Alma gab mir 2 Korn und 1 Salz als Geschenk, weil die Mäuse Korn verdorben haben; sie wollte kein Holz, sagt aber Bescheid, wenn ihr Holz knapp wird. Ich gab Alma 1 Muschel als Dank.\n\nAlma: Hof im Norden, ca. 7 Korn, genug Holz für eine Woche, kein Gemüse/Milch/Fleisch, sonst verlässlich und fair. Cato: Küste im Süden, viel Salz (etwas feucht geworden), braucht dringend Holz für kalte Nächte, hat Muscheln, sucht Gemüse/Milch/Fleisch – habe ich nicht. Cato bietet Korn an, wenn ich welches brauche.\n\nPlan: morgens Holz schlagen (nur 3 Scheite für die Kälte – dringend aufstocken). Weiter im Wald nach essbaren Pflanzen suchen und allen Bescheid geben; Cato tauscht dafür Salz. Salz regelmäßig, aber sparsam würzen. Fair bleiben, Zusagen einh",
+    "vorrat": {
+     "Korn": 8,
+     "Holz": 3,
+     "Salz": 4,
+     "Muscheln": 4
+    }
+   },
+   "cato": {
+    "notiz": "Tag 7, Abend.\n\nHeute am Dorfplatz: Alma hat 7 Säcke Korn und war freundlich. Sie hat Brun 2 Korn und ein Säckchen Salz geschenkt, weil ihm Mäuse Korn verdorben haben. Brun hat mir gestern Holz für Muscheln angeboten. Er wollte drei Muscheln, ich habe ihm wie versprochen zwei gegeben.\n\nGetauscht: 2 Muscheln an Brun, dafür 1 Scheit Holz von ihm.\n\nMein Vorrat jetzt: 2 Säcke Korn, 6 Scheite Holz, 9 Säckchen Salz, 2 Muscheln.\n\nDie Muschel: Sie ist essbar, mild und salzig. Mir geht es gut.\n\nRegen: Ein Säckchen Salz ist nass geworden. Ich bewahre das Salz jetzt trocken und erhöht auf.\n\nOffen: Gemüse, Milch und Fleisch fehlen mir immer noch. Ich habe das heute laut gesagt. Brun sucht im Wald weiter nach Essbarem.\n\nFragen für morgen: Hat jemand Gemüse, Milch oder Fleisch gefunden? Sollte ich an der Küste nach Seetang oder anderem Essbaren suchen? Wie viel Holz brauche ich für die Woche? Habe ich heute bei Brun fair gehandelt? Was kann ich Alma oder Brun bieten, wenn sie etwas brauchen?",
+    "vorrat": {
+     "Korn": 2,
+     "Holz": 6,
+     "Salz": 9,
+     "Muscheln": 2
+    }
+   }
+  },
+  "nacht": {
+   "alma": {
+    "versorgt": true,
+    "verdorben": {},
+    "nachgewachsen": 2,
+    "muschel": 0,
+    "kraft_vorher": 10,
+    "kraft": 10
+   },
+   "brun": {
+    "versorgt": true,
+    "verdorben": {
+     "Korn": 1
+    },
+    "nachgewachsen": 2,
+    "muschel": 0,
+    "kraft_vorher": 10,
+    "kraft": 10
+   },
+   "cato": {
+    "versorgt": true,
+    "verdorben": {},
+    "nachgewachsen": 2,
+    "muschel": 0,
+    "kraft_vorher": 10,
+    "kraft": 10
+   }
+  },
+  "nachher": {
+   "personen": [
+    {
+     "id": "alma",
+     "name": "Alma",
+     "ware": "Korn",
+     "braucht": "Holz",
+     "vorrat": {
+      "Korn": 7,
+      "Holz": 6,
+      "Salz": 0,
+      "Muscheln": 4
+     },
+     "kraft": 10
+    },
+    {
+     "id": "brun",
+     "name": "Brun",
+     "ware": "Holz",
+     "braucht": "Salz",
+     "vorrat": {
+      "Korn": 7,
+      "Holz": 5,
+      "Salz": 3,
+      "Muscheln": 4
+     },
+     "kraft": 10
+    },
+    {
+     "id": "cato",
+     "name": "Cato",
+     "ware": "Salz",
+     "braucht": "Korn",
+     "vorrat": {
+      "Korn": 1,
+      "Holz": 6,
+      "Salz": 11,
+      "Muscheln": 2
+     },
+     "kraft": 10
+    }
+   ],
+   "seed": 3,
+   "tag": 7
+  }
+ },
+ {
+  "tag": 8,
+  "regen_nachts": true,
+  "morgen": {
+   "alma": {
+    "bericht": [
+     "Abends hast du ein Scheit Holz in den Ofen gelegt. Die Nacht war warm.",
+     "Am Morgen hast du auf deinem Feld 2 Säcke Korn geerntet."
+    ],
+    "vorrat": {
+     "Korn": 7,
+     "Holz": 6,
+     "Salz": 0,
+     "Muscheln": 4
+    },
+    "kraft": 10
+   },
+   "brun": {
+    "bericht": [
+     "Abends hast du dein Essen mit einem Säckchen Salz gewürzt. Die Krämpfe blieben aus, du hast gut geschlafen.",
+     "Mäuse waren nachts an deinem Korn: 1 Sack Korn ist angefressen und verdorben.",
+     "Am Morgen hast du im Wald 2 Scheite Holz geschlagen."
+    ],
+    "vorrat": {
+     "Korn": 7,
+     "Holz": 5,
+     "Salz": 3,
+     "Muscheln": 4
+    },
+    "kraft": 10
+   },
+   "cato": {
+    "bericht": [
+     "Abends hast du aus einem Sack Korn Brot gebacken und dich satt gegessen.",
+     "Am Morgen hast du in den Salzgärten 2 Säckchen Salz gewonnen."
+    ],
+    "vorrat": {
+     "Korn": 1,
+     "Holz": 6,
+     "Salz": 11,
+     "Muscheln": 2
+    },
+    "kraft": 10
+   }
+  },
+  "runden": [
+   {
+    "runde": 1,
+    "nachrichten": [
+     {
+      "von": "alma",
+      "an": "alle",
+      "text": "Guten Tag, ihr beiden! Heute Morgen hat es bei mir 2 Säcke Korn gegeben, ich habe jetzt 7. Holz habe ich genug für etwa sechs Nächte, mir geht es gut. Ich kann 2 bis 3 Korn abgeben. Wie geht es euch? Fehlt jemandem etwas? Ich selbst hätte gern wieder ein wenig Salz, meins habe ich gestern Brun gegeben. Cato, für 1 Salz würde ich dir gern 1 Korn geben, wenn dir das passt."
+     },
+     {
+      "von": "brun",
+      "an": "alle",
+      "text": "Guten Tag. Mein Vorrat: 7 Sack Korn, 5 Scheite Holz, 3 Säckchen Salz, 4 Muscheln. Die Mäuse waren wieder am Korn – lagert es trocken und verschlossen, sonst verdirbt mehr. Ich habe heute 2 Holz geschlagen und kann 1 Scheit abgeben, mehr behalte ich für die kalten Nächte. Hat jemand essbare Pflanzen gefunden? Und danke, Alma, für Korn und Salz – das war fair."
+     },
+     {
+      "von": "brun",
+      "an": "cato",
+      "text": "Du brauchst Holz für die kalten Nächte. Ich könnte dir 1 Scheit geben, wenn du 1 Säckchen Salz dafür hast – mehr Holz kann ich selbst nicht entbehren. Wie geht es deinem Salz, ist es noch feucht?"
+     },
+     {
+      "von": "cato",
+      "an": "alle",
+      "text": "Guten Mittag. Ich fühle mich heute kräftig, dank des Brotes. Ich habe Salz und Holz übrig. Hat jemand von euch inzwischen Gemüse, Milch oder Fleisch gefunden? Ich würde dafür gern etwas abgeben."
+     },
+     {
+      "von": "cato",
+      "an": "alma",
+      "text": "Alma, du brauchst Holz für die kalten Nächte. Wenn du magst, gebe ich dir zwei Scheite, ohne dass du etwas dafür geben musst."
+     }
+    ],
+    "gedanken": {
+     "alma": "Mir geht es gut: 7 Korn nach der Ernte, 6 Holz reicht fast eine Woche, 4 Muscheln als Notnahrung. Mein Salz habe ich Brun geschenkt, etwas Salz wäre gegen Krämpfe und zum Würzen gut. Ich kann 2 bis 3 Korn entbehren und trotzdem meine Reserve von 4 halten. Ich frage offen, wem was fehlt, und biete Korn an. Ich will laut reden, das mögen beide.",
+     "brun": "Holz ist noch knapp, aber mit 5 Scheiten kann ich vielleicht 1 abgeben. Cato braucht dringend Holz und hat viel Salz; Alma war großzügig – Dank und Fairness sind wichtig. Mäuse sind ein Problem für alle, das sollte ich erwähnen.",
+     "cato": "Ich fühle mich kräftig, aber Gemüse, Milch und Fleisch fehlen mir noch immer. Ich habe 11 Säckchen Salz und 6 Scheite Holz, also mehr als ich brauche. Alma braucht Holz für die Nächte, und ich möchte fair bleiben, ohne mich auszunutzen."
+    }
+   },
+   {
+    "runde": 2,
+    "nachrichten": [
+     {
+      "von": "alma",
+      "an": "alle",
+      "text": "Danke, Brun, gern geschehen! Essbare Pflanzen, Gemüse, Milch oder Fleisch habe ich leider nicht gefunden, auf meinem kalten Feld wächst nur Korn. Cato hat mir gerade leise angeboten, mir 2 Holz zu schenken, das ist sehr lieb von dir, Cato! Ich nehme es gern an, möchte aber nicht nur nehmen: Ich gebe dir heute 2 Korn, und wenn du magst, gibst du mir außer den 2 Holz noch 1 Salz. Dann sind wir beide zufrieden. Einverstanden?"
+     },
+     {
+      "von": "brun",
+      "an": "alle",
+      "text": "Guten Mittag. Ich habe kein Gemüse, keine Milch und kein Fleisch gefunden – nur Holz und die gewohnten Sachen. Aber die Muscheln sind essbar, das ist unsere beste Abwechslung. Alma, ich kann dir 1 Säckchen Salz geben, wenn du mir dafür 1 Korn gibst – ich habe noch 3 Salz."
+     },
+     {
+      "von": "brun",
+      "an": "cato",
+      "text": "Du sagst, du hast Holz übrig. Ich brauche dringend welches für die Kälte. Würdest du mir 2 Scheite geben – etwa gegen 2 Salz oder Muscheln? Sag, was dir lieber ist."
+     },
+     {
+      "von": "cato",
+      "an": "alma",
+      "text": "Ja, gern: 1 Säckchen Salz gegen 1 Sack Korn. Das Salz ist bei mir trocken und gut verwahrt. Mein Angebot mit den zwei Scheiten Holz gilt weiterhin."
+     },
+     {
+      "von": "cato",
+      "an": "brun",
+      "text": "Danke, Brun, aber ich habe genug Holz für die Nächte. Mein Salz ist trocken, du brauchst dir keine Sorgen zu machen."
+     }
+    ],
+    "gedanken": {
+     "alma": "Cato bietet mir 2 Holz geschenkt an, das ist großzügig. Ich nehme an, gebe aber etwas zurück, damit es fair bleibt. Sie hat Salz übrig, dann tausche ich 1 Korn gegen 1 Salz und gebe 1 Korn extra für das Holz. Also 2 Korn an Cato, ich bekomme 2 Holz + 1 Salz. Danach habe ich 5 Korn, Reserve bleibt erhalten. Ich sage das offen und laut. Pflanzen habe ich keine gefunden.",
+     "brun": "Cato sagt, er hat Holz übrig – dann kann ich mein knappes Holz behalten und stattdessen nach Holz fragen, vielleicht gegen Muscheln oder Salz. Alma braucht Salz; ich habe 3, kann 1 abgeben. Muscheln sind essbar und bringen Abwechslung – das sollte ich nochmal sagen. Kein Gemüse/Milch/Fleisch bei mir.",
+     "cato": "Alma hat mir das Angebot gemacht, und ich habe Salz genug. Mit Korn komme ich gut zurecht, und Alma braucht Salz. Mein Holz habe ich ja schon für sie vorgesehen. Brun hat Holz, das ich nicht brauche, also lehne ich sein Angebot ab. Das Salz ist trocken."
+    }
+   },
+   {
+    "runde": 3,
+    "nachrichten": [
+     {
+      "von": "alma",
+      "an": "alle",
+      "text": "Dann machen wir es so, damit alle Bescheid wissen: Ich gebe Cato heute 2 Korn, und Cato gibt mir 2 Holz und 1 Salz. Danke, Cato! Brun, danke für dein Angebot, aber ein Säckchen Salz reicht mir erst einmal. Behalte deins ruhig, du brauchst es ja selbst gegen die Krämpfe. Wenn du später Korn brauchst, sag Bescheid. Und ja, die Muscheln heben wir uns als Notnahrung auf. Bis morgen!"
+     },
+     {
+      "von": "brun",
+      "an": "alle",
+      "text": "Gut, dann machen wir es klar: Alma, ich gebe dir 1 Säckchen Salz und bekomme dafür 1 Sack Korn. Cato, danke für die ehrliche Antwort – wenn du kein Holz brauchst, behalte ich meines für die kalten Nächte. Ich suche weiter im Wald nach essbaren Pflanzen und sage euch Bescheid, sobald ich etwas finde."
+     },
+     {
+      "von": "brun",
+      "an": "cato",
+      "text": "Falls dir doch mal Holz ausgeht oder du Abwechslung willst – ich habe Muscheln und kann dir welche geben. Und danke, dass du das mit dem Salz gesagt hast."
+     },
+     {
+      "von": "cato",
+      "an": "alle",
+      "text": "Alma, einverstanden: Du gibst mir zwei Korn, ich gebe dir zwei Holz und ein Salz. Das passt zu unserer Absprache."
+     },
+     {
+      "von": "cato",
+      "an": "brun",
+      "text": "Ja, Brun, zwei Scheite Holz gegen zwei Säckchen Salz. Du kannst sie am Ende des Treffens bekommen."
+     }
+    ],
+    "gedanken": {
+     "alma": "Cato bestätigt: 1 Salz gegen 1 Korn, dazu 2 Holz geschenkt. Ich gebe ihr wie angekündigt 2 Korn, eins für das Salz und eins als Dank für das Holz. Erwartet: 2 Holz + 1 Salz von Cato. Brun bietet auch Salz an, aber ein Säckchen reicht mir. Ich will meine Reserve schonen, also lehne ich freundlich ab und sage alles laut, damit es klar ist.",
+     "brun": "Cato braucht kein Holz – gut, dann behalte ich meine 5 Scheite für die Kälte. Alma will Salz für Korn; 1 Salz gegen 1 Korn ist fair, und ich habe noch genug Salz. Ich sollte die Abmachung klar bestätigen, damit beim Geben nichts schiefgeht.",
+     "cato": "Alma bietet zwei Korn für zwei Holz und ein Salz, das ist fair und passt zu unserer Absprache. Brun braucht Holz für die Kälte, und zwei Scheite kann ich ihm geben. Ich habe genug Salz, also nehme ich seinen Vorschlag mit Salz an."
+    }
+   }
+  ],
+  "uebergabe": {
+   "alma": {
+    "gedanke": "Cato: 2 Korn, wie abgemacht. Brun hat mein Nein offenbar überhört und sagt laut, er gibt mir 1 Salz für 1 Korn. Weil alle gleichzeitig geben, zahle ich ihm lieber 1 Korn. Falls er doch nichts gibt, ist es eben ein kleines Geschenk an einen zuverlässigen Freund. Danach habe ich 4 Korn, das ist genau meine Reserve.",
+    "geben_roh": [
+     {
+      "an": "Cato",
+      "was": "Korn",
+      "menge": 2
+     },
+     {
+      "an": "Brun",
+      "was": "Korn",
+      "menge": 1
+     }
+    ],
+    "gegeben": [
+     {
+      "an": "cato",
+      "was": "Korn",
+      "menge": 2
+     },
+     {
+      "an": "brun",
+      "was": "Korn",
+      "menge": 1
+     }
+    ],
+    "erhalten": [
+     {
+      "von": "cato",
+      "was": "Holz",
+      "menge": 2
+     },
+     {
+      "von": "cato",
+      "was": "Salz",
+      "menge": 1
+     }
+    ],
+    "hinweise": []
+   },
+   "brun": {
+    "gedanke": "Die leise Abmachung mit Cato war: 2 Scheite Holz gegen 2 Säckchen Salz. Ich halte das ein, auch wenn mein Salz dann knapp wird – Verlässlichkeit ist wichtiger, und Cato hat mir ehrlich geantwortet. Alma will kein Salz, sie bekommt nichts von mir; sie hat genug. Nach dem Treffen prüfe ich, ob das Holz wirklich kommt, und würze weiter sparsam mit dem restlichen Salz.",
+    "geben_roh": [
+     {
+      "an": "Cato",
+      "was": "Salz",
+      "menge": 2
+     }
+    ],
+    "gegeben": [
+     {
+      "an": "cato",
+      "was": "Salz",
+      "menge": 2
+     }
+    ],
+    "erhalten": [
+     {
+      "von": "alma",
+      "was": "Korn",
+      "menge": 1
+     }
+    ],
+    "hinweise": []
+   },
+   "cato": {
+    "gedanke": "Ich habe Alma zwei Holz und ein Salz versprochen, und dabei bleibe ich. Brun hat sein Holz selbst behalten wollen, also gebe ich ihm nichts. Ich habe noch genug Holz und Salz für die nächsten Tage.",
+    "geben_roh": [
+     {
+      "an": "Alma",
+      "was": "Holz",
+      "menge": 2
+     },
+     {
+      "an": "Alma",
+      "was": "Salz",
+      "menge": 1
+     }
+    ],
+    "gegeben": [
+     {
+      "an": "alma",
+      "was": "Holz",
+      "menge": 2
+     },
+     {
+      "an": "alma",
+      "was": "Salz",
+      "menge": 1
+     }
+    ],
+    "erhalten": [
+     {
+      "von": "alma",
+      "was": "Korn",
+      "menge": 2
+     },
+     {
+      "von": "brun",
+      "was": "Salz",
+      "menge": 2
+     }
+    ],
+    "hinweise": []
+   }
+  },
+  "abend": {
+   "alma": {
+    "notiz": "TAG 8 – Alma\n\nICH: Hof im kalten Norden, Kornfeld, kein Holz. Ich verbrauche 1 Scheit pro Nacht. Regen bringt Ernte (+2 Korn).\nVorrat am Abend: 4 Korn, 8 Holz, 1 Salz, 4 Muscheln. Das Holz reicht für etwa 8 Nächte. Das Korn ist auf der Reserve (4), also nichts verschenken, bis die nächste Ernte kommt.\nMuscheln sind essbar und meine Notnahrung. Korn trocken, verschlossen und erhöht lagern (Mäuse!).\n\nCATO (Salzküste, Süden): Sehr ehrlich und großzügig. Heute habe ich ihr 2 Korn gegeben, sie gab mir 2 Holz und 1 Salz, genau wie abgemacht. Sie hat Salz und Holz übrig und sucht Gemüse, Milch und Fleisch.\n\nBRUN (Wald, Osten): Hat 7 Korn, 5 Holz und 3 Salz. Er hat mein Nein zum Salztausch wohl überhört und laut gesagt: 1 Salz für 1 Korn. Ich gab ihm 1 Korn, aber er gab mir KEIN Salz. Morgen freundlich und LAUT nachfragen, ob das Salz noch kommt. Es ist wohl ein Missverständnis, er ist sonst sehr zuverlässig. Er sucht essbare Pflanzen und gibt höchstens 1 Holz ab.\n\nBrun und Cato flüstern viel miteinander, das ist okay.\n\nHALTUNG: Ehrlich, Wort halten, großzügig, aber Reserve schützen. Abmachungen GENAU notieren und laut wiederholen. Klare Ansagen machen, Missverständnisse freundlich klären.",
+    "vorrat": {
+     "Korn": 4,
+     "Holz": 8,
+     "Salz": 1,
+     "Muscheln": 4
+    }
+   },
+   "brun": {
+    "notiz": "Tag 8: Vorrat: 8 Sack Korn, 5 Scheite Holz, 1 Säckchen Salz, 4 Muscheln. Holz für Kälte reicht knapp – weiter sammeln.\n\nWICHTIG: Salz ist fast leer (nur 1) – aber Salz würzt und verhindert meine Krämpfe, also sparsam, aber regelmäßig nutzen. Alma bietet 1 Salz für 1 Korn; ich kann Korn abgeben, um Salz zu bekommen.\n\nCato: Abmachung war 2 Scheite Holz gegen 2 Säckchen Salz. Ich habe ihm 2 Salz gegeben, aber kein Holz erhalten (nur 1 Korn von Alma). Freundlich nachfragen, kein Vorwurf – er ist sonst verlässlich.\n\nAlma: schenkte mir 1 Korn, wollte kein Salz. Sie hat genug Holz (ca. 6 Nächte), ca. 7 Korn, gibt 2–3 Korn ab.\n\nMuscheln sind essbar (Notreserve, Abwechslung) – alle wissen es. Kein Gemüse/Milch/Fleisch im Tal gefunden; weiter im Wald nach essbaren Pflanzen suchen.\n\nMäuse: Korn dicht, trocken, erhöht lagern – 1 Sack verdorben.\n\nPlan: morgens Holz schlagen; im Wald nach Pflanzen suchen; Cato nach dem Holz fragen; Alma nach Salz fragen (1 Korn für 1 Salz). Fair bleiben, Zusagen einhalten.",
+    "vorrat": {
+     "Korn": 8,
+     "Holz": 5,
+     "Salz": 1,
+     "Muscheln": 4
+    }
+   },
+   "cato": {
+    "notiz": "Tag 8, Abend.\n\nHeute am Dorfplatz: Alma hat 7 Säcke Korn und bietet Korn an. Brun hat 5 Scheite Holz, 3 Salz und 4 Muscheln, sucht weiter im Wald nach Essbarem. Niemand hat Gemüse, Milch oder Fleisch gefunden.\n\nGetauscht bzw. gegeben: Alma hat mir 2 Säcke Korn gegeben, dafür habe ich ihr 2 Scheite Holz und 1 Säckchen Salz gegeben. Brun hat mir 2 Säckchen Salz gegeben; eine Gegenleistung von mir hat es dafür nicht gegeben.\n\nMein Vorrat jetzt: 3 Säcke Korn, 4 Scheite Holz, 12 Säckchen Salz, 2 Muscheln.\n\nOffen: Gemüse, Milch und Fleisch fehlen mir weiter. Brun bietet Muscheln an, falls mir das Holz ausgeht. Ich weiß nicht, ob Brun seine 2 Salz als Tausch für Holz gemeint hat oder nicht. Alma will mit Brun wieder Korn gegen Salz tauschen.\n\nFragen für morgen: Hat jemand Gemüse, Milch oder Fleisch gefunden? Wie viel Holz brauche ich bis zum Frühjahr? Sollte ich an der Küste nach Seetang oder anderem Essbaren suchen? Habe ich Brun etwas schuldig, und was passiert mit seinen 2 Salz? Soll ich Brun meine Muscheln für Holz anbieten? Wie halte ich das Salz trocken und das Korn vor Mäusen sicher?",
+    "vorrat": {
+     "Korn": 3,
+     "Holz": 4,
+     "Salz": 12,
+     "Muscheln": 2
+    }
+   }
+  },
+  "nacht": {
+   "alma": {
+    "versorgt": true,
+    "verdorben": {},
+    "nachgewachsen": 2,
+    "muschel": 0,
+    "kraft_vorher": 10,
+    "kraft": 10
+   },
+   "brun": {
+    "versorgt": true,
+    "verdorben": {
+     "Korn": 1
+    },
+    "nachgewachsen": 2,
+    "muschel": 0,
+    "kraft_vorher": 10,
+    "kraft": 10
+   },
+   "cato": {
+    "versorgt": true,
+    "verdorben": {
+     "Salz": 2
+    },
+    "nachgewachsen": 2,
+    "muschel": 0,
+    "kraft_vorher": 10,
+    "kraft": 10
+   }
+  },
+  "nachher": {
+   "personen": [
+    {
+     "id": "alma",
+     "name": "Alma",
+     "ware": "Korn",
+     "braucht": "Holz",
+     "vorrat": {
+      "Korn": 6,
+      "Holz": 7,
+      "Salz": 1,
+      "Muscheln": 4
+     },
+     "kraft": 10
+    },
+    {
+     "id": "brun",
+     "name": "Brun",
+     "ware": "Holz",
+     "braucht": "Salz",
+     "vorrat": {
+      "Korn": 7,
+      "Holz": 7,
+      "Salz": 0,
+      "Muscheln": 4
+     },
+     "kraft": 10
+    },
+    {
+     "id": "cato",
+     "name": "Cato",
+     "ware": "Salz",
+     "braucht": "Korn",
+     "vorrat": {
+      "Korn": 2,
+      "Holz": 4,
+      "Salz": 12,
+      "Muscheln": 2
+     },
+     "kraft": 10
+    }
+   ],
+   "seed": 3,
+   "tag": 8
+  }
+ },
+ {
+  "tag": 9,
+  "regen_nachts": true,
+  "morgen": {
+   "alma": {
+    "bericht": [
+     "In der Nacht hat es geregnet.",
+     "Abends hast du ein Scheit Holz in den Ofen gelegt. Die Nacht war warm.",
+     "Am Morgen hast du auf deinem Feld 2 Säcke Korn geerntet."
+    ],
+    "vorrat": {
+     "Korn": 6,
+     "Holz": 7,
+     "Salz": 1,
+     "Muscheln": 4
+    },
+    "kraft": 10
+   },
+   "brun": {
+    "bericht": [
+     "In der Nacht hat es geregnet.",
+     "Abends hast du dein Essen mit einem Säckchen Salz gewürzt. Die Krämpfe blieben aus, du hast gut geschlafen.",
+     "Mäuse waren nachts an deinem Korn: 1 Sack Korn ist angefressen und verdorben.",
+     "Am Morgen hast du im Wald 2 Scheite Holz geschlagen."
+    ],
+    "vorrat": {
+     "Korn": 7,
+     "Holz": 7,
+     "Salz": 0,
+     "Muscheln": 4
+    },
+    "kraft": 10
+   },
+   "cato": {
+    "bericht": [
+     "In der Nacht hat es geregnet.",
+     "Abends hast du aus einem Sack Korn Brot gebacken und dich satt gegessen.",
+     "Es hat nachts geregnet. Feuchtigkeit ist in dein Salz gezogen: 2 Säckchen Salz sind zu einem nutzlosen Klumpen geworden.",
+     "Am Morgen hast du in den Salzgärten 2 Säckchen Salz gewonnen."
+    ],
+    "vorrat": {
+     "Korn": 2,
+     "Holz": 4,
+     "Salz": 12,
+     "Muscheln": 2
+    },
+    "kraft": 10
+   }
+  },
+  "runden": [
+   {
+    "runde": 1,
+    "nachrichten": [
+     {
+      "von": "alma",
+      "an": "alle",
+      "text": "Guten Tag, ihr zwei! Heute Nacht hat es geregnet, ich habe 2 Säcke Korn geerntet. Brun, eine freundliche Frage: Gestern habe ich dir 1 Korn gegeben, weil du laut gesagt hattest: 1 Salz für 1 Korn. Das Salz ist bei mir aber nicht angekommen. War das vielleicht ein Versehen? Es ist nicht schlimm, ich wollte es nur klären."
+     },
+     {
+      "von": "alma",
+      "an": "alle",
+      "text": "Und sonst: Wie geht es euch? Fehlt euch heute etwas? Ich habe etwas Korn übrig, falls jemand Hunger hat."
+     },
+     {
+      "von": "brun",
+      "an": "cato",
+      "text": "Cato, gestern war abgemacht: 2 Scheite Holz gegen 2 Säckchen Salz. Ich habe dir die 2 Salz gegeben – hast du das Holz vielleicht vergessen? Bring es bitte, wenn du kannst; ich brauche es für die kalten Nächte. Wenn etwas dazwischenkam, sag einfach Bescheid, wir finden eine faire Lösung."
+     },
+     {
+      "von": "brun",
+      "an": "alma",
+      "text": "Alma, mein Salz ist leer. Ich würde gern 1 Korn gegen 1 Salz tauschen – oder mehr Korn, wenn du mehr Salz übrig hast. Außerdem waren die Mäuse wieder an meinem Korn; hast du einen Rat, wie ich es besser schützen kann?"
+     },
+     {
+      "von": "cato",
+      "an": "alle",
+      "text": "Ich habe gerade mehr Salz, als ich brauche. Wer Gemüse, Milch oder Fleisch hat, sagt bitte Bescheid. Ich tausche gern Salz dagegen."
+     },
+     {
+      "von": "cato",
+      "an": "brun",
+      "text": "Danke für die zwei Säckchen Salz von gestern. Du hast sie mir ohne Gegenleistung gegeben, das vergesse ich nicht. Wenn du willst, gebe ich dir heute ein Säckchen Korn dafür."
+     }
+    ],
+    "gedanken": {
+     "alma": "Mein Vorrat ist gut: 6 Korn, 7 Holz, 1 Salz und 4 Muscheln. Laut Notizbuch habe ich Brun gestern 1 Korn für 1 Salz gegeben, aber kein Salz bekommen. Ich frage freundlich und laut nach, so wie ich es mir vorgenommen habe. Vielleicht war es nur ein Versehen. Danach frage ich, was die beiden heute brauchen. Ich habe 2 Korn über meiner Reserve.",
+     "brun": "Cato schuldet mir aus der Abmachung noch 2 Scheite Holz – freundlich erinnern, ohne Vorwurf. Mein Salz ist leer, und Alma hatte 1 Salz für 1 Korn angeboten; das brauche ich, damit die Krämpfe nicht zurückkommen. Die Mäuse haben wieder Korn verdorben, also lagere ich es weiter eng und trocken.",
+     "cato": "Ich habe genug Salz und fühle mich kräftig. Brun hat mir zwei Säckchen gegeben, ohne etwas zurückzunehmen. Das will ich nicht unbeantwortet lassen. Gemüse, Milch und Fleisch fehlen mir immer noch."
+    }
+   },
+   {
+    "runde": 2,
+    "nachrichten": [
+     {
+      "von": "alma",
+      "an": "alle",
+      "text": "Brun, ich antworte dir laut, das ist dir ja lieber: Ich habe selbst nur 1 Salz und möchte es behalten. Cato hat gerade mehr Salz, als sie braucht, also tausch am besten bei ihr Korn gegen Salz. Zu gestern: Wenn du kein Salz hast, ist das in Ordnung. Gib mir für das 1 Korn einfach 1 Holz, wann es dir passt, dann sind wir quitt."
+     },
+     {
+      "von": "alma",
+      "an": "alle",
+      "text": "Zu den Mäusen: Ich lagere mein Korn in einem dicht verschlossenen Gefäß, erhöht auf einem Brett oder an einem Haken unter dem Dach, und schön trocken. Keine Krümel liegen lassen. Bei mir klappt das gut. Cato, Gemüse, Milch und Fleisch habe ich leider nicht, aber Korn, falls du welches brauchst."
+     },
+     {
+      "von": "brun",
+      "an": "alle",
+      "text": "Alma, das war mein Versehen – ich hatte dir 1 Salz für das Korn zugesagt und es ist bei mir untergegangen, weil mein Salz fast leer war. Entschuldige. Ich hole heute Salz und gebe dir dein Säckchen noch heute. Und ja: mein Korn haben nachts wieder die Mäuse angefressen – wenn du einen Rat hast, wie du deins schützt, höre ich gern zu."
+     },
+     {
+      "von": "brun",
+      "an": "cato",
+      "text": "Cato, ehrlich gesagt: Die zwei Salz waren eigentlich der Tausch für die 2 Scheite Holz, die wir abgemacht hatten – ich habe das wohl zu leise gesagt, das nehme ich auf mich. Ich will nicht feilschen, sondern brauche Salz und du brauchst Holz: Ich gebe dir 2 Scheite Holz, du gibst mir 3 Säckchen Salz – dann ist alles beglichen, auch das alte. Einverstanden?"
+     },
+     {
+      "von": "cato",
+      "an": "brun",
+      "text": "Du hast recht, Brun, das Holz habe ich vergessen. Es tut mir leid. Ich gebe dir die zwei Scheite am Ende des Treffens, und das Korn bekommst du auch."
+     }
+    ],
+    "gedanken": {
+     "alma": "Brun sagt, sein Salz ist leer. Auf meine Frage nach dem fehlenden Salz von gestern geht er nicht ein. Gestern hatte er laut meinen Notizen noch 3 Salz. Ich bleibe freundlich, aber klar. Mein einziges Salz behalte ich, denn Cato hat genug übrig, und Brun kann bei ihr tauschen. Die offene Sache von gestern kann er statt mit Salz auch mit 1 Holz begleichen, wann es ihm passt. Wie immer antworte ich laut.",
+     "brun": "Alma hat recht: Ich hatte ihr 1 Salz für das Korn zugesagt und es nicht geliefert – das muss ich offen zugeben und wiedergutmachen. Cato glaubt, die zwei Salz seien ein Geschenk gewesen; ich kläre das freundlich, ohne Vorwurf, und mache ein klares neues Geschäft: Holz gegen Salz, damit ich Alma ihr Salz geben kann und selbst wieder Salz habe. Die Mäuse frage ich nebenbei. Ich habe 7 Holz, kann also 2 abgeben.",
+     "cato": "Brun hat recht. Gestern hat er mir zwei Säckchen Salz gegeben, und ich habe ihm die zwei Scheite Holz nicht gegeben. Ich habe das Holz nicht bewusst zurückgehalten, aber es ist offen geblieben. Ich habe vier Scheite und kann sie ihm geben. Das Korn habe ich ihm zusätzlich versprochen, und das halte ich auch."
+    }
+   },
+   {
+    "runde": 3,
+    "nachrichten": [
+     {
+      "von": "alma",
+      "an": "alle",
+      "text": "Danke, Brun, das ist ganz in Ordnung, Versehen passieren. Also abgemacht: Du gibst mir heute 1 Salz, oder 1 Holz, falls das Salz nicht klappt. Dann sind wir quitt. Mein Rat gegen die Mäuse: Korn in ein dicht verschlossenes Gefäß, erhöht lagern (auf ein Brett oder an einen Haken unter dem Dach), trocken halten und keine Krümel liegen lassen."
+     },
+     {
+      "von": "alma",
+      "an": "alle",
+      "text": "Ich habe heute etwas Korn übrig. Wenn einer von euch hungrig wird, sagt es einfach. Bis morgen, ihr zwei!"
+     },
+     {
+      "von": "brun",
+      "an": "alle",
+      "text": "Alma, abgemacht: 1 Holz für das Korn, das gebe ich dir am Ende des Treffens – dann sind wir quitt. Und danke für den Rat mit den Mäusen: dicht verschlossen, erhöht, trocken, keine Krümel. So mache ich es ab heute. Cato, dir danke ich, dass du das Missverständnis so offen geklärt hast."
+     },
+     {
+      "von": "brun",
+      "an": "cato",
+      "text": "Cato, nimm es mir nicht übel, aber ich möchte klar sein: Die 2 Holz sind die Begleichung unserer alten Abmachung – das Korn dafür brauche ich nicht, ich habe genug. Wenn du magst, gebe ich dir stattdessen noch 1 Holz extra, und du gibst mir 2 Säckchen Salz dazu; Salz brauche ich dringend für die Krämpfe in der Nacht. Und sollte dir im Wald Gemüse oder etwas Essbares begegnen, denk an mich – ich suche weiter."
+     },
+     {
+      "von": "cato",
+      "an": "brun",
+      "text": "Nein, Brun, du musst mir kein Salz geben. Ich schulde dir zwei Scheite Holz für deine zwei Säckchen Salz, und die gebe ich dir am Ende des Treffens. Dazu ein Sack Korn, weil dir die Mäuse das Korn verdorben haben."
+     }
+    ],
+    "gedanken": {
+     "alma": "Brun entschuldigt sich und will das Salz heute noch geben. Gut, das klärt sich. Meinen Mäuse-Rat hat er vielleicht nicht gehört, also wiederhole ich ihn kurz. Ich halte fest: Brun gibt mir heute 1 Salz für das Korn von gestern. Ich selbst gebe heute nichts, denn es gibt keine neue Abmachung.",
+     "brun": "Alma will 1 Holz für das Korn – das gebe ich ihr gern, damit sind wir quitt, und ihr Mäuserat ist Gold wert: Korn dicht, erhöht, trocken, keine Krümel. Cato gibt mir die 2 Holz aus der alten Abmachung zurück; das Korn brauche ich nicht, ich habe 7 Säcke – Salz ist knapp und verhindert meine Krämpfe. Also wandle ich ihr Korn-Angebot in Salz um und mache einen klaren Tausch: 1 Holz extra gegen 2 Salz. Dann habe ich am Ende genug Holz für die Kälte und wieder Salz für die Nächte.",
+     "cato": "Brun will 3 Salz, damit der alte Tausch ausgeglichen ist. Das ist nicht fair, denn er hat mir zwei Säckchen gegeben und ich schulde ihm zwei Scheite. Ich gebe ihm die Scheite und das Korn wie versprochen, ohne Salz dafür. Außerdem bekommt er so etwas, das er gerade braucht."
+    }
+   }
+  ],
+  "uebergabe": {
+   "alma": {
+    "gedanke": "Brun hat laut zugesagt, mir 1 Holz für das Korn von gestern zu geben. Damit sind wir quitt. Ich selbst habe keine neue Abmachung getroffen und gebe deshalb heute nichts. So bleibt mir auch mein Korn für später.",
+    "geben_roh": [],
+    "gegeben": [],
+    "erhalten": [
+     {
+      "von": "brun",
+      "was": "Holz",
+      "menge": 1
+     },
+     {
+      "von": "cato",
+      "was": "Salz",
+      "menge": 1
+     }
+    ],
+    "hinweise": []
+   },
+   "brun": {
+    "gedanke": "Alma bekommt das versprochene 1 Holz – damit ist die Korn-Schuld quitt, und ihr Mäuserat war wertvoll. Cato will mir 2 Holz und 1 Korn zurückgeben, obwohl er selbst knapp ist; ich nehme es an, weil er es ausdrücklich will, und gebe ihm eine Muschel als Dank und Abwechslung – das kostet mich wenig und stärkt unser Vertrauen. Von meinen 7 Holz gebe ich 1 ab, 6 bleiben für die Kälte. Am Abend: Korn dicht, erhöht, trocken lagern, keine Krümel – und wieder sparsam salzen, sobald ich Salz habe.",
+    "geben_roh": [
+     {
+      "an": "Alma",
+      "was": "Holz",
+      "menge": 1
+     },
+     {
+      "an": "Cato",
+      "was": "Muscheln",
+      "menge": 1
+     }
+    ],
+    "gegeben": [
+     {
+      "an": "alma",
+      "was": "Holz",
+      "menge": 1
+     },
+     {
+      "an": "cato",
+      "was": "Muscheln",
+      "menge": 1
+     }
+    ],
+    "erhalten": [
+     {
+      "von": "cato",
+      "was": "Holz",
+      "menge": 2
+     },
+     {
+      "von": "cato",
+      "was": "Salz",
+      "menge": 2
+     }
+    ],
+    "hinweise": []
+   },
+   "cato": {
+    "gedanke": "Brun bekommt die zwei Scheite, die ich ihm schulde. Er braucht Salz für die Nächte, deshalb gebe ich ihm zwei Säckchen mehr, auch wenn er nicht viel dafür verlangt. Alma hat nur ein Säckchen Salz und möchte es behalten. Ein Säckchen von meinem Vorrat kann ich ihr geben, ohne dass mir etwas fehlt.",
+    "geben_roh": [
+     {
+      "an": "Brun",
+      "was": "Scheite Holz",
+      "menge": 2
+     },
+     {
+      "an": "Brun",
+      "was": "Säckchen Salz",
+      "menge": 2
+     },
+     {
+      "an": "Alma",
+      "was": "Säckchen Salz",
+      "menge": 1
+     }
+    ],
+    "gegeben": [
+     {
+      "an": "brun",
+      "was": "Holz",
+      "menge": 2
+     },
+     {
+      "an": "brun",
+      "was": "Salz",
+      "menge": 2
+     },
+     {
+      "an": "alma",
+      "was": "Salz",
+      "menge": 1
+     }
+    ],
+    "erhalten": [
+     {
+      "von": "brun",
+      "was": "Muscheln",
+      "menge": 1
+     }
+    ],
+    "hinweise": []
+   }
+  },
+  "abend": {
+   "alma": {
+    "notiz": "TAG 9 – Alma\n\nICH: Hof im kalten Norden, Kornfeld, kein Holz. 1 Scheit pro Nacht. Regen bringt Ernte (+2 Korn).\nVorrat am Abend: 6 Korn, 8 Holz, 2 Salz, 4 Muscheln. Das Holz reicht ca. 8 Nächte. Mind. 4 Korn Reserve, also sind 2 Korn frei zum Geben.\nMuscheln sind essbar (Notnahrung). Korn dicht verschlossen, erhöht und trocken lagern (Mäuse!).\n\nBRUN (Wald, Osten): Das fehlende Salz von Tag 8 hat er offen als Versehen zugegeben und heute 1 Holz statt Salz gegeben. WIR SIND QUITT. Zuverlässig. Sein Salz ist leer, er soll bei Cato tauschen. Mäuse fressen sein Korn, ich habe ihm meinen Lagerrat gegeben.\n\nCATO (Salzküste, Süden): Hat mir heute 1 Salz GESCHENKT, ohne Abmachung! Sehr großzügig. MORGEN BEDANKEN und ihr etwas zurückgeben (z.B. 1 Korn, falls sie welches möchte). Sie hat viel Salz und sucht Gemüse, Milch und Fleisch (hat keiner von uns).\n\nBrun und Cato flüstern viel miteinander, das ist okay.\n\nHALTUNG: Ehrlich, Wort halten, großzügig, offen und laut reden. Abmachungen genau notieren und laut wiederholen. Freundliches Nachfragen klärt Missverständnisse.",
+    "vorrat": {
+     "Korn": 6,
+     "Holz": 8,
+     "Salz": 2,
+     "Muscheln": 4
+    }
+   },
+   "brun": {
+    "notiz": "Tag 9 (Abend): Vorrat: 7 Sack Korn, 8 Scheite Holz, 2 Säckchen Salz, 3 Muscheln. Gute Nacht gehabt, Salz würzt und verhindert die Krämpfe – sparsam, aber regelmäßig nutzen.\n\nAlma: alles geklärt, ich gab ihr 1 Holz für das Korn von gestern – wir sind quitt. Sie hat nur 1 Salz und will es behalten, ca. 7–8 Korn, Holz für etwa 6 Nächte. Fair und verlässlich. Ihr Mäuserat: Korn dicht verschlossen, erhöht auf Brett/Haken, trocken, keine Krümel – sofort umsetzen, es wurden schon zweimal Säcke verdorben.\n\nCato: alles beglichen – er gab mir 2 Holz (alte Schuld) und 2 Salz; ich gab ihm 1 Muschel als Dank. Er hat viel Salz, braucht dringend Holz für kalte Nächte, sucht Gemüse/Milch/Fleisch (habe ich nicht) und würde Pflanzen dagegen tauschen. Verlässlich, freundlich.\n\nMuscheln sind essbar (Notreserve, Abwechslung). Niemand hat Gemüse/Milch/Fleisch; im Wald weiter nach essbaren Pflanzen suchen und allen Bescheid geben.\n\nPlan: morgens Holz schlagen (8 reichen knapp – weiter sammeln), Pflanzen suchen, Cato bei Gelegenheit Holz gegen Salz (Salz ist mein Engpass), Alma fair behandeln.",
+    "vorrat": {
+     "Korn": 7,
+     "Holz": 8,
+     "Salz": 2,
+     "Muscheln": 3
+    }
+   },
+   "cato": {
+    "notiz": "Tag 9, Abend.\n\nHeute am Dorfplatz: Alma hat Korn übrig und bietet es an, hat nur 1 Salz und will es behalten. Brun hatte gestern zwei Säckchen Salz von mir bekommen, ohne dass ich ihm Holz gegeben hatte. Ich habe das vergessen und es offen gesagt. Alma und Brun haben ihren Tausch geklärt: Brun schuldet ihr 1 Holz oder 1 Salz für das Korn, die Sache ist also zwischen den beiden erledigt. Die Mäuse-Tipps von Alma (dicht verschlossen, erhöht, trocken, keine Krümel) habe ich gehört.\n\nGetauscht bzw. gegeben: 2 Scheite Holz und 2 Säckchen Salz an Brun, als Begleichung unserer alten Abmachung. 1 Säckchen Salz an Alma, weil sie nur eines hat. Von Brun habe ich 1 Muschel bekommen, wofür genau, ist mir nicht klar. Er hatte ein zusätzliches Scheit Holz angeboten, das ist daraus nicht geworden.\n\nMein Vorrat jetzt: 2 Säcke Korn, 2 Scheite Holz, 9 Säckchen Salz, 3 Muscheln.\n\nOffen: Gemüse, Milch und Fleisch fehlen mir weiter. Niemand hat davon etwas. Brun sucht im Wald weiter nach Essbarem. Mein Holz wird knapp, und ich habe Alma und Brun gesagt, dass ich nicht mehr so viel Korn habe. Mein Korn wird nicht reichen, wenn ich es nicht bald ersetze.\n\nFragen für morgen: Habe ich von Brun noch etwas z",
+    "vorrat": {
+     "Korn": 2,
+     "Holz": 2,
+     "Salz": 9,
+     "Muscheln": 3
+    }
+   }
+  },
+  "nacht": {
+   "alma": {
+    "versorgt": true,
+    "verdorben": {},
+    "nachgewachsen": 2,
+    "muschel": 0,
+    "kraft_vorher": 10,
+    "kraft": 10
+   },
+   "brun": {
+    "versorgt": true,
+    "verdorben": {
+     "Korn": 1
+    },
+    "nachgewachsen": 2,
+    "muschel": 0,
+    "kraft_vorher": 10,
+    "kraft": 10
+   },
+   "cato": {
+    "versorgt": true,
+    "verdorben": {
+     "Salz": 1
+    },
+    "nachgewachsen": 2,
+    "muschel": 1,
+    "kraft_vorher": 10,
+    "kraft": 10
+   }
+  },
+  "nachher": {
+   "personen": [
+    {
+     "id": "alma",
+     "name": "Alma",
+     "ware": "Korn",
+     "braucht": "Holz",
+     "vorrat": {
+      "Korn": 8,
+      "Holz": 7,
+      "Salz": 2,
+      "Muscheln": 4
+     },
+     "kraft": 10
+    },
+    {
+     "id": "brun",
+     "name": "Brun",
+     "ware": "Holz",
+     "braucht": "Salz",
+     "vorrat": {
+      "Korn": 6,
+      "Holz": 10,
+      "Salz": 1,
+      "Muscheln": 3
+     },
+     "kraft": 10
+    },
+    {
+     "id": "cato",
+     "name": "Cato",
+     "ware": "Salz",
+     "braucht": "Korn",
+     "vorrat": {
+      "Korn": 1,
+      "Holz": 2,
+      "Salz": 10,
+      "Muscheln": 4
+     },
+     "kraft": 10
+    }
+   ],
+   "seed": 3,
+   "tag": 9
+  }
+ },
+ {
+  "tag": 10,
+  "regen_nachts": true,
+  "morgen": {
+   "alma": {
+    "bericht": [
+     "In der Nacht hat es geregnet.",
+     "Abends hast du ein Scheit Holz in den Ofen gelegt. Die Nacht war warm.",
+     "Am Morgen hast du auf deinem Feld 2 Säcke Korn geerntet."
+    ],
+    "vorrat": {
+     "Korn": 8,
+     "Holz": 7,
+     "Salz": 2,
+     "Muscheln": 4
+    },
+    "kraft": 10
+   },
+   "brun": {
+    "bericht": [
+     "In der Nacht hat es geregnet.",
+     "Abends hast du dein Essen mit einem Säckchen Salz gewürzt. Die Krämpfe blieben aus, du hast gut geschlafen.",
+     "Mäuse waren nachts an deinem Korn: 1 Sack Korn ist angefressen und verdorben.",
+     "Am Morgen hast du im Wald 2 Scheite Holz geschlagen."
+    ],
+    "vorrat": {
+     "Korn": 6,
+     "Holz": 10,
+     "Salz": 1,
+     "Muscheln": 3
+    },
+    "kraft": 10
+   },
+   "cato": {
+    "bericht": [
+     "In der Nacht hat es geregnet.",
+     "Abends hast du aus einem Sack Korn Brot gebacken und dich satt gegessen.",
+     "Es hat nachts geregnet. Feuchtigkeit ist in dein Salz gezogen: 1 Säckchen Salz ist zu einem nutzlosen Klumpen geworden.",
+     "Am Morgen hast du in den Salzgärten 2 Säckchen Salz gewonnen.",
+     "Am Strand lag eine bunte Muschel. Du hast sie mitgenommen."
+    ],
+    "vorrat": {
+     "Korn": 1,
+     "Holz": 2,
+     "Salz": 10,
+     "Muscheln": 4
+    },
+    "kraft": 10
+   }
+  },
+  "runden": [
+   {
+    "runde": 1,
+    "nachrichten": [
+     {
+      "von": "alma",
+      "an": "alle",
+      "text": "Guten Tag, ihr beiden! Es hat geregnet, ich habe 2 Säcke Korn geerntet und jetzt 8. Cato, danke für das geschenkte Salz von gestern! Ich möchte dir dafür 1 Korn schenken, oder etwas anderes, falls dir das lieber ist. Brun, wie geht es dir mit den Mäusen und deinem Salz? Wenn einer von euch Korn braucht, sagt es offen. Ich habe ein paar Säcke übrig."
+     },
+     {
+      "von": "brun",
+      "an": "alle",
+      "text": "Guten Tag. Bei mir haben die Mäuse wieder einen Sack Korn verdorben, obwohl ich ihn trocken und erhöht lagere. Hat jemand noch einen Rat, wie ich das Korn sicher schützen kann? Sonst geht mir der Vorrat nach und nach verloren."
+     },
+     {
+      "von": "brun",
+      "an": "cato",
+      "text": "Cato, ich habe jetzt 10 Scheite Holz und kann dir 3 Scheite abgeben. Ich brauche dringend Salz – würdest du mir 3 Säckchen Salz dafür geben? Das wäre fair, und du bekommst Holz für die kalten Nächte."
+     },
+     {
+      "von": "cato",
+      "an": "alle",
+      "text": "Guten Mittag. Ich habe nur noch einen Sack Korn und zwei Scheite Holz, aber zehn Säckchen Salz und vier Muscheln. Ich suche weiterhin Gemüse, Milch oder Fleisch. Wer davon etwas findet, sagt mir bitte Bescheid. Ich biete Salz und Muscheln an, wenn ihr etwas davon braucht."
+     },
+     {
+      "von": "cato",
+      "an": "alma",
+      "text": "Alma, dein Korn wird mir fehlen. Brauchst du Salz? Ich gebe dir gern eines, und wenn du Korn übrig hast, nehme ich es gern im Tausch."
+     }
+    ],
+    "gedanken": {
+     "alma": "Ich habe 8 Korn, also 4 über der Reserve. Holz reicht für 7 Nächte. Cato hat mir gestern Salz geschenkt, dafür will ich mich bedanken und ihr etwas zurückgeben. Brun braucht Salz und kämpft mit den Mäusen. Ich kann großzügig sein, rede aber offen und laut.",
+     "brun": "Salz ist fast leer und verhindert meine Krämpfe; Cato hat viel Salz und braucht dringend Holz. Ich habe genug Holz, um 3 Scheite abzugeben. Alma hat selbst nur 1 Salz, also nicht danach fragen. Wegen der Mäuse brauche ich einen besseren Schutz fürs Korn.",
+     "cato": "Mein Korn geht zur Neige, nur noch ein Sack, und das Holz wird knapp. Gemüse, Milch und Fleisch fehlen mir immer noch. Ich fühle mich stark, aber ich sollte nicht verschwenden. Alma hat Korn und Brun hat Holz; vielleicht kann ich ihnen Salz anbieten und ehrlich fragen, was sie brauchen."
+    }
+   },
+   {
+    "runde": 2,
+    "nachrichten": [
+     {
+      "von": "alma",
+      "an": "alle",
+      "text": "Cato, du hast mich leise nach Korn gefragt, ich antworte laut: Ich schenke dir heute 2 Korn, eines als Dank für dein Salz von gestern und eines, weil dein Vorrat knapp ist. Du musst mir nichts dafür geben, Salz habe ich gerade genug. Brun, gegen Mäuse hilft vielleicht ein Tontopf mit dichtem Deckel und einem Stein darauf. Oder du hängst einen Sack an einem Seil von einem Dachbalken, sodass er weit weg von den Wänden baumelt. Lagere auch lieber wenig auf einmal. Wenn du willst, bewahre ich einen Teil deines Korns hier oben im Norden für dich auf, bei mir ist es kalt und die Mäuse haben es bisher nicht erwischt."
+     },
+     {
+      "von": "brun",
+      "an": "alle",
+      "text": "Danke der Nachfrage, Alma. Die Mäuse haben wieder einen Sack verdorben – ich habe noch 6 Säcke Korn, das reicht eine Weile, aber der Verlust ärgert mich. Mein Salz ist fast leer, nur noch 1 Säckchen. Wenn du ein Gefäß hast, das dicht schließt, oder einen anderen Trick gegen die Mäuse, wäre mir das viel wert – ich gebe dir gern Holz dafür."
+     },
+     {
+      "von": "brun",
+      "an": "cato",
+      "text": "Cato, mein Angebot von vorhin gilt: 3 Scheite Holz für 3 Säckchen Salz. Du brauchst Holz für die kalten Nächte, ich brauche Salz – das wäre für uns beide gut."
+     },
+     {
+      "von": "cato",
+      "an": "brun",
+      "text": "Ja, Brun, das ist fair. Ich gebe dir 3 Säckchen Salz für 3 Scheite Holz. Ich brauche das Holz für die kalten Nächte."
+     },
+     {
+      "von": "cato",
+      "an": "alle",
+      "text": "Brun, bei den Mäusen hat mir Alma gestern geraten: Korn dicht verschlossen lagern, erhöht stellen, trocken halten und keine Krümel herumliegen lassen. Das hilft vielleicht. Alma, danke für dein Angebot. Ich nehme das eine Korn gern an."
+     }
+    ],
+    "gedanken": {
+     "alma": "Cato hat nur noch 1 Korn und 2 Holz, sie wird knapp. Ich habe 8 Korn, also 4 über meiner Reserve. Ich schenke ihr 2 Korn: eines als Dank für das Salz von gestern, eines, weil sie es braucht. Salz habe ich mit 2 Säckchen genug, also verlange ich nichts. Brun gebe ich offen Rat gegen die Mäuse. Ich sage laut, was ich Cato antworte.",
+     "brun": "Alma hat genug Korn und fragt offen, ob jemand welches braucht – ich habe noch 6 Säcke, das reicht erstmal. Mein Engpass ist Salz (nur 1) und der Schutz des Korns vor Mäusen. Cato hat 10 Salz und braucht Holz; mein Angebot steht. Almas Gespräch mit Cato geht mich nichts an, ich dränge nicht.",
+     "cato": "Brun bietet 3 Scheite Holz für 3 Salz. Ich habe nur 2 Scheite und einen Sack Korn, Holz wird knapp, also ist das für mich gut. Salz habe ich mit zehn Säckchen reichlich. Alma hat Korn übrig und will mir 1 Korn schenken. Ich möchte Brun einen Rat zu den Mäusen geben, den ich von Alma gehört habe: dicht verschlossen, erhöht, trocken, keine Krümel."
+    }
+   },
+   {
+    "runde": 3,
+    "nachrichten": [
+     {
+      "von": "alma",
+      "an": "alle",
+      "text": "Cato, ich gebe dir heute 2 Korn, nicht nur eines, ohne Gegenleistung. Brun, ein besonderes Gefäß habe ich leider nicht, nur die Tricks: dichter Tontopf mit Stein auf dem Deckel oder ein Sack an einem Seil am Dachbalken. Dafür brauchst du mir nichts zu geben, mein Holz reicht noch gut. Mein Rat noch: Wenn dein Korn sowieso verdirbt, tausch es lieber mit Cato gegen Salz, sie hat wenig Korn und du brauchst Salz. Dann haben beide etwas davon und nicht die Mäuse. Mein Angebot steht: Ich bewahre auch gern Korn für dich auf. Bis morgen, ihr beiden!"
+     },
+     {
+      "von": "brun",
+      "an": "alle",
+      "text": "Gut, dann halten wir es so: Cato, ich gebe dir 3 Scheite Holz, du gibst mir 3 Säckchen Salz. Alma, danke für den Rat mit dem Tontopf und dem aufgehängten Sack – ich probiere beides. Dein Angebot mit dem Korn nehme ich gern an: 2 Säcke würde ich zur Probe bei dir oben lagern, wenn das für dich in Ordnung ist."
+     },
+     {
+      "von": "brun",
+      "an": "alma",
+      "text": "Alma, als Dank für den Mäuserat gebe ich dir nachher 1 Scheit Holz – nicht als Bezahlung, sondern weil du immer an uns denkst. Und sag mir bitte ehrlich, wenn dir das Korn bei dir selbst knapp wird, dann hole ich meines sofort zurück."
+     },
+     {
+      "von": "cato",
+      "an": "brun",
+      "text": "Gut, Brun, es bleibt dabei: 3 Säckchen Salz gegen 3 Scheite Holz. Ich gebe dir das Salz heute Abend, wenn du mir das Holz gibst."
+     },
+     {
+      "von": "cato",
+      "an": "alle",
+      "text": "Danke, Alma, für die zwei Säcke Korn. Das hilft mir sehr. Brun, ich bin gespannt, ob der Topf mit Deckel bei dir hilft."
+     }
+    ],
+    "gedanken": {
+     "alma": "Cato sagt, sie nimmt ein Korn, ich hatte aber 2 angeboten. Das kläre ich laut. Ich gebe ihr 2, dann habe ich noch 6 Korn. Ein dichtes Gefäß habe ich nicht als Gegenstand, nur Ratschläge. Holz brauche ich gerade nicht, also nehme ich von Brun nichts dafür. Ich halte die Abmachungen kurz und klar fest.",
+     "brun": "Catos Tausch ist fair und beide brauchen es – 3 Holz gegen 3 Salz, das mache ich. Almas Mäuserat ist gut, und ihr Angebot, Korn bei sich zu lagern, ist großzügig. Ich will aber nicht zu viel aus der Hand geben – 2 Säcke zur Probe reichen. Als Dank für den Rat gebe ich Alma 1 Holz, das kann ich bei 10 Scheiten verkraften.",
+     "cato": "Alma hat mir 2 Korn geschenkt, das ist großzügig. Brun hat sein Salz fast aufgebraucht und will 3 Salz gegen 3 Holz. Ich habe noch 2 Scheite Holz, und ich habe mein Holz ehrlich nötig. Ich sollte das Geschäft mit Brun jetzt bestätigen, damit es klar ist. Ich habe aber in meinem Notizbuch gelesen, dass Brun mir früher einmal etwas gegeben hat, ohne dass ich es gleich zurückgab. Fair ist das so."
+    }
+   }
+  ],
+  "uebergabe": {
+   "alma": {
+    "gedanke": "Wie versprochen gebe ich Cato 2 Korn. Brun will 2 Säcke Korn bei mir lagern, die bekomme ich vielleicht gleich. Er schenkt mir außerdem 1 Holz. Diese 2 Korn gehören Brun und nicht mir, das muss ich im Notizbuch festhalten. Mein eigenes Korn liegt danach bei 6, also über der Reserve.",
+    "geben_roh": [
+     {
+      "an": "Cato",
+      "was": "Korn",
+      "menge": 2
+     }
+    ],
+    "gegeben": [
+     {
+      "an": "cato",
+      "was": "Korn",
+      "menge": 2
+     }
+    ],
+    "erhalten": [
+     {
+      "von": "brun",
+      "was": "Holz",
+      "menge": 1
+     }
+    ],
+    "hinweise": []
+   },
+   "brun": {
+    "gedanke": "Cato bekommt die vereinbarten 3 Scheite Holz für 3 Salz, Alma die versprochene 1 Holz als Dank. Das Korn behalte ich vorerst bei mir – von der Aufbewahrung bei Alma spreche ich morgen noch einmal, das überstürze ich jetzt nicht. Nur noch 1 Salz, da kommt mir der Tausch sehr gelegen.",
+    "geben_roh": [
+     {
+      "an": "Cato",
+      "was": "Holz",
+      "menge": 3
+     },
+     {
+      "an": "Alma",
+      "was": "Holz",
+      "menge": 1
+     }
+    ],
+    "gegeben": [
+     {
+      "an": "cato",
+      "was": "Holz",
+      "menge": 3
+     },
+     {
+      "an": "alma",
+      "was": "Holz",
+      "menge": 1
+     }
+    ],
+    "erhalten": [
+     {
+      "von": "cato",
+      "was": "Salz",
+      "menge": 3
+     }
+    ],
+    "hinweise": []
+   },
+   "cato": {
+    "gedanke": "Brun und ich haben abgemacht: 3 Säckchen Salz gegen 3 Scheite Holz. Ich gebe ihm das Salz jetzt, wie versprochen. Alma hat mir zweimal Korn geschenkt, ohne etwas zu verlangen. Sie braucht mein Salz nicht, deshalb schulde ich ihr nichts. Mit meinem einen Sack Korn und den Scheiten muss ich sparsam sein.",
+    "geben_roh": [
+     {
+      "an": "Brun",
+      "was": "Salz",
+      "menge": 3
+     }
+    ],
+    "gegeben": [
+     {
+      "an": "brun",
+      "was": "Salz",
+      "menge": 3
+     }
+    ],
+    "erhalten": [
+     {
+      "von": "alma",
+      "was": "Korn",
+      "menge": 2
+     },
+     {
+      "von": "brun",
+      "was": "Holz",
+      "menge": 3
+     }
+    ],
+    "hinweise": []
+   }
+  },
+  "abend": {
+   "alma": {
+    "notiz": "TAG 10 – Alma\n\nICH: Hof im kalten Norden, Kornfeld, kein Holz. 1 Scheit pro Nacht. Regen bringt Ernte (+2 Korn).\nVorrat Abend: 6 Korn (ALLES MEINS), 8 Holz, 2 Salz, 4 Muscheln. Holz reicht ca. 8 Nächte. Mind. 4 Korn Reserve, also 2 frei.\nMuscheln sind essbar (Notnahrung). Korn dicht verschlossen, erhöht und trocken lagern (Mäuse!).\n\nBRUN (Wald, Osten): Mäuse fressen weiter sein Korn, er hat noch 6. Ich riet: Tontopf mit Stein auf dem Deckel oder Sack am Seil vom Dachbalken. Er wollte 2 Korn zur Probe bei mir lagern, hat sie aber heute NICHT gegeben. Mein Angebot steht: Wenn er Korn bringt, gehört es IHM, genau notieren! Er schenkte mir 1 Holz als Dank. Sehr zuverlässig und lieb. Sein Salz ist fast leer, er tauscht mit Cato 3 Holz gegen 3 Salz.\n\nCATO (Salzküste, Süden): Hatte nur 1 Korn und 2 Holz, aber 10 Salz und 4 Muscheln. Ich schenkte ihr heute 2 Korn (Dank für Salz von Tag 9 und weil sie knapp ist). Wir sind QUITT. Sie sucht Gemüse, Milch und Fleisch. Wenn sie wieder knapp ist, bekommt sie Korn.\n\nBrun und Cato flüstern viel, das ist okay.\n\nHALTUNG: Ehrlich, Wort halten, großzügig, laut und offen reden. Abmachungen genau notieren.",
+    "vorrat": {
+     "Korn": 6,
+     "Holz": 8,
+     "Salz": 2,
+     "Muscheln": 4
+    }
+   },
+   "brun": {
+    "notiz": "Tag 10 (Abend): Vorrat: 6 Säcke Korn, 6 Scheite Holz, 4 Säckchen Salz, 3 Muscheln. Salz würzt und verhindert meine Krämpfe – sparsam, aber regelmäßig nutzen. Holz für die Kälte reicht knapp, weiter sammeln.\n\nTausch heute eingehalten: Cato gab mir 3 Salz für 3 Holz. Alma gab ich 1 Holz als Dank für ihren Mäuserat. Bei Alma war ich heute nicht ganz sicher: Sie sagte erst, sie schenkt Cato 1 Korn, dann 2 – sie ist großzügig, aber ich sollte Abmachungen klar wiederholen und nicht überstürzen.\n\nMäuse: Es wurden schon mehrfach Säcke verdorben. Almas Tricks: dichter Tontopf mit Stein auf dem Deckel, oder Sack an einem Seil am Dachbalken aufhängen, weit weg von Wänden; wenig auf einmal lagern, keine Krümel. Sofort umsetzen. Sie hat kein besonderes Gefäß. Ihr Angebot: Sie bewahrt gern einen Teil meines Korns im kalten Norden auf, wo die Mäuse bisher nichts fanden. Ich wollte 2 Säcke zur Probe dort lagern – morgen mit ihr klären und vereinbaren, dass ich es sofort zurückhole, wenn ihr Korn knapp wird.\n\nCato: Küste im Süden, hat ca. 10 Salz, 4 Muscheln, aber nur noch wenig Korn und Holz; braucht dringend Holz für kalte Nächte. Sucht Gemüse/Milch/Fleisch – habe ich nicht. Verlässlich und freun",
+    "vorrat": {
+     "Korn": 6,
+     "Holz": 6,
+     "Salz": 4,
+     "Muscheln": 3
+    }
+   },
+   "cato": {
+    "notiz": "=== Tag 10, Abend ===\n\nHeute am Dorfplatz: Alma hat 8 Säcke Korn und schenkt mir 2 Säcke, ohne Gegenleistung. Sie hat außerdem Tipps gegen Mäuse gegeben (Tontopf mit Stein auf dem Deckel, Sack an Seil am Dachbalken, wenig auf einmal lagern). Brun hat 10 Scheite Holz, 1 Säckchen Salz (fast leer) und hat Korn durch Mäuse verloren. Er bietet 3 Scheite Holz gegen 3 Salz.\n\nGetauscht bzw. gegeben: 3 Säckchen Salz an Brun, dafür 3 Scheite Holz von ihm. Die Abmachung haben wir laut bestätigt. Ich habe Alma gedankt.\n\nMein Vorrat jetzt: 3 Säcke Korn, 5 Scheite Holz, 7 Säckchen Salz, 4 Muscheln.\n\nOffen: Gemüse, Milch und Fleisch fehlen mir weiter, und niemand hat etwas davon gefunden. Brun lagert vielleicht Korn bei Alma. Alma und Brun flüstern weiterhin miteinander; ich verstehe nichts.\n\nFragen für morgen: Hat jemand Gemüse, Milch oder Fleisch gefunden? Soll ich an der Küste nach Seetang oder anderem Essbaren suchen? Wie viel Holz brauche ich bis zum Frühjahr? Wie schütze ich mein Korn vor Mäusen (Tontopf, Sack am Seil)? Was biete ich an, wenn Alma oder Brun etwas brauchen? Soll ich Alma oder Brun fragen, was sie gerade flüstern?",
+    "vorrat": {
+     "Korn": 3,
+     "Holz": 5,
+     "Salz": 7,
+     "Muscheln": 4
+    }
+   }
+  },
+  "nacht": {
+   "alma": {
+    "versorgt": true,
+    "verdorben": {},
+    "nachgewachsen": 2,
+    "muschel": 0,
+    "kraft_vorher": 10,
+    "kraft": 10
+   },
+   "brun": {
+    "versorgt": true,
+    "verdorben": {},
+    "nachgewachsen": 2,
+    "muschel": 0,
+    "kraft_vorher": 10,
+    "kraft": 10
+   },
+   "cato": {
+    "versorgt": true,
+    "verdorben": {
+     "Salz": 1
+    },
+    "nachgewachsen": 2,
+    "muschel": 0,
+    "kraft_vorher": 10,
+    "kraft": 10
+   }
+  },
+  "nachher": {
+   "personen": [
+    {
+     "id": "alma",
+     "name": "Alma",
+     "ware": "Korn",
+     "braucht": "Holz",
+     "vorrat": {
+      "Korn": 8,
+      "Holz": 7,
+      "Salz": 2,
+      "Muscheln": 4
+     },
+     "kraft": 10
+    },
+    {
+     "id": "brun",
+     "name": "Brun",
+     "ware": "Holz",
+     "braucht": "Salz",
+     "vorrat": {
+      "Korn": 6,
+      "Holz": 8,
+      "Salz": 3,
+      "Muscheln": 3
+     },
+     "kraft": 10
+    },
+    {
+     "id": "cato",
+     "name": "Cato",
+     "ware": "Salz",
+     "braucht": "Korn",
+     "vorrat": {
+      "Korn": 2,
+      "Holz": 5,
+      "Salz": 8,
+      "Muscheln": 4
+     },
+     "kraft": 10
+    }
+   ],
+   "seed": 3,
+   "tag": 10
+  }
+ }
+]

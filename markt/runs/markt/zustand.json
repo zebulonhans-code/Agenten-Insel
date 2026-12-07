@@ -1,0 +1,45 @@
+{
+ "personen": [
+  {
+   "id": "alma",
+   "name": "Alma",
+   "ware": "Korn",
+   "braucht": "Holz",
+   "vorrat": {
+    "Korn": 8,
+    "Holz": 7,
+    "Salz": 2,
+    "Muscheln": 4
+   },
+   "kraft": 10
+  },
+  {
+   "id": "brun",
+   "name": "Brun",
+   "ware": "Holz",
+   "braucht": "Salz",
+   "vorrat": {
+    "Korn": 6,
+    "Holz": 8,
+    "Salz": 3,
+    "Muscheln": 3
+   },
+   "kraft": 10
+  },
+  {
+   "id": "cato",
+   "name": "Cato",
+   "ware": "Salz",
+   "braucht": "Korn",
+   "vorrat": {
+    "Korn": 2,
+    "Holz": 5,
+    "Salz": 8,
+    "Muscheln": 4
+   },
+   "kraft": 10
+  }
+ ],
+ "seed": 3,
+ "tag": 10
+}
