@@ -68,6 +68,38 @@ class TestWelt(unittest.TestCase):
         m.nacht()
         self.assertEqual(cato.vorrat["Salz"], salz - (salz // 5 if m.regen(1) else 0))
 
+    def test_knappes_tal(self):
+        welt = {"ernte": 1, "missernte": 0.0, "schwach_jeden_zweiten": True, "start_eigene": 5}
+        m = Markt.neu(welt=welt)
+        self.assertEqual(m.person("alma").vorrat["Korn"], 5)
+        m.nacht()
+        self.assertEqual(m.person("alma").vorrat["Korn"], 6)  # nur 1 nachgewachsen
+        # geschwächt: an ungeraden Tagen keine Arbeit
+        brun = m.person("brun")
+        brun.kraft, brun.vorrat["Salz"] = 4, 0
+        holz = brun.vorrat["Holz"]
+        texte, _ = m.nacht()  # Tag 2: arbeitet
+        self.assertEqual(brun.vorrat["Holz"], holz + 1)
+        brun.kraft = 4
+        texte, _ = m.nacht()  # Tag 3: zu matt
+        self.assertEqual(brun.vorrat["Holz"], holz + 1)
+        self.assertTrue(any("matt" in t for t in texte["brun"]))
+
+    def test_missernte(self):
+        m = Markt.neu(welt={"ernte": 1, "missernte": 1.0})
+        korn = m.person("alma").vorrat["Korn"]
+        texte, daten = m.nacht()
+        self.assertTrue(daten["alma"]["missernte"])
+        self.assertEqual(m.person("alma").vorrat["Korn"], korn - 1)  # Mäuse ja, Ernte nein
+        self.assertTrue(any("Hagel" in t for t in texte["alma"]))
+
+    def test_alter_lauf_behaelt_alte_regeln(self):
+        d = Markt.neu().als_dict()
+        for k in ("ernte", "missernte", "schwach_jeden_zweiten"):
+            d.pop(k)
+        m = Markt.aus_dict(d)
+        self.assertEqual((m.ernte, m.missernte, m.schwach_jeden_zweiten), (2, 0.0, False))
+
     def test_waren_verstehen(self):
         self.assertEqual(verstehe_ware("Säcke Korn"), "Korn")
         self.assertEqual(verstehe_ware("salt"), "Salz")

@@ -284,6 +284,12 @@ weitergeben (das wäre Geld), auf Vorschuss liefern (Vertrauen) oder schenken.
   Meer ab und zu eine neue an.
 * Wer leise mit jemandem spricht, wird dabei gesehen, aber nicht verstanden.
 
+**Knappes Tal** (ab dem zweiten Lauf, `[welt]` in `tauschmarkt.toml`): Im ersten Lauf (`markt`) hatten alle mehr als
+genug. Jetzt wächst bei guter Kraft nur 1 statt 2 nach, an 15 % der Morgen fällt die Ernte ganz aus (Hagel, Sturm,
+Sturmflut), wer geschwächt ist, arbeitet nur jeden zweiten Morgen, und der Startvorrat ist 5 statt 8. Im Schnitt wächst
+damit etwas weniger nach, als alle zusammen brauchen. Die Regeln werden mit dem Lauf gespeichert; ein alter Lauf läuft
+nach seinen alten Regeln weiter.
+
 Der Viewer zeigt pro Tag die Übergaben als Pfeile, das ganze Gespräch (auch die leisen Sätze), auf Wunsch die
 Gedanken, die niemand hört (so wird sichtbar, wer absichtlich täuscht), die Notizbücher, die Kraft über alle
 Tage, wer wem wie viel gegeben hat und eine Tabelle **„Entsteht Geld?“**: wie oft jemand eine Ware angenommen

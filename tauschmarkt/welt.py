@@ -16,6 +16,7 @@ kann jeder etwas versprechen und dann nicht liefern (Betrug).
 Versteckte Regeln:
   * Jede Nacht verbraucht jeder eine Einheit seines Bedarfs. Fehlt sie: Kraft -2, sonst +1.
   * Morgens wächst die eigene Ware nach: 2 bei guter Kraft (>= 6), 1 bei wenig, 0 bei Kraft 0.
+    Für knappere Läufe einstellbar ([welt] in tauschmarkt.toml): Ernte, Missernten, Startvorrat.
   * Korn: ab 7 Säcken holen sich Mäuse nachts einen Sack (ab 13 zwei).
   * Salz: in Regennächten verklumpt ein Fünftel eines Vorrats ab 5 Säckchen.
   * Holz hält ewig. Muscheln auch – und niemand braucht sie.
@@ -85,8 +86,10 @@ class Person:
     vorrat: dict = field(default_factory=dict)
     kraft: int = 8
 
-    def produktion(self) -> int:
-        return 2 if self.kraft >= 6 else 1 if self.kraft >= 1 else 0
+    def produktion(self, gut: int = 2) -> int:
+        if self.kraft >= 6:
+            return gut
+        return min(gut, 1) if self.kraft >= 1 else 0
 
 
 @dataclass
@@ -94,17 +97,23 @@ class Markt:
     personen: list[Person]
     seed: int = 3
     tag: int = 0  # abgeschlossene Tage
+    # Ernte-Regeln werden mit dem Lauf gespeichert, damit ein alter Lauf nach alten Regeln weiterläuft
+    ernte: int = 2            # so viel wächst bei guter Kraft nach
+    missernte: float = 0.0    # Wahrscheinlichkeit, dass an einem Morgen gar nichts wächst
+    schwach_jeden_zweiten: bool = False  # bei wenig Kraft nur jeden zweiten Morgen eine Einheit
 
     @classmethod
-    def neu(cls, seed: int = 3) -> "Markt":
+    def neu(cls, seed: int = 3, welt: dict | None = None) -> "Markt":
+        w = welt or {}
         ps = []
         for pid, name, ware, braucht in PERSONEN:
-            vorrat = {w: 0 for w in WAREN}
-            vorrat[ware] = 8
-            vorrat[braucht] = 2
-            vorrat["Muscheln"] = 3
+            vorrat = {x: 0 for x in WAREN}
+            vorrat[ware] = int(w.get("start_eigene", 8))
+            vorrat[braucht] = int(w.get("start_bedarf", 2))
+            vorrat["Muscheln"] = int(w.get("start_muscheln", 3))
             ps.append(Person(pid, name, ware, braucht, vorrat))
-        return cls(ps, seed=seed)
+        return cls(ps, seed=seed, ernte=int(w.get("ernte", 2)), missernte=float(w.get("missernte", 0.0)),
+                   schwach_jeden_zweiten=bool(w.get("schwach_jeden_zweiten", False)))
 
     @classmethod
     def aus_dict(cls, d: dict) -> "Markt":
@@ -212,15 +221,30 @@ class Markt:
                 d["verdorben"]["Salz"] = weg
                 t.append(f"Es hat nachts geregnet. Feuchtigkeit ist in dein Salz gezogen: {menge_text('Salz', weg)} {'ist' if weg == 1 else 'sind'} zu einem nutzlosen Klumpen geworden.")
             # Nachwuchs der eigenen Ware
-            n = p.produktion()
+            n = p.produktion(self.ernte)
+            fehlernte = False
+            if n and self.schwach_jeden_zweiten and 1 <= p.kraft < 6 and tag % 2:
+                n = 0
+            if n and self.missernte and rng.random() < self.missernte:
+                n, fehlernte = 0, True
             if n:
                 p.vorrat[p.ware] = p.vorrat.get(p.ware, 0) + n
             d["nachgewachsen"] = n
-            t.append({
-                "Korn": f"Am Morgen hast du auf deinem Feld {menge_text('Korn', n)} geerntet." if n else "Du warst zu schwach, um auf dem Feld zu arbeiten.",
-                "Holz": f"Am Morgen hast du im Wald {menge_text('Holz', n)} geschlagen." if n else "Du warst zu schwach, um die Axt zu heben.",
-                "Salz": f"Am Morgen hast du in den Salzgärten {menge_text('Salz', n)} gewonnen." if n else "Du warst zu schwach, um in die Salzgärten zu gehen.",
-            }[p.ware])
+            d["missernte"] = fehlernte
+            if fehlernte:
+                t.append({
+                    "Korn": "Auf deinem Feld war heute nichts reif. Hagel hat die Ähren zerschlagen.",
+                    "Holz": "Ein Sturm hat Äste auf deinen Weg geworfen; du bist heute nicht zum Holzschlagen gekommen.",
+                    "Salz": "Eine Sturmflut hat deine Salzgärten überspült. Heute war kein Salz zu gewinnen.",
+                }[p.ware])
+            elif n == 0 and p.kraft >= 1:
+                t.append("Du hast dich heute zu matt gefühlt, um zu arbeiten.")
+            else:
+                t.append({
+                    "Korn": f"Am Morgen hast du auf deinem Feld {menge_text('Korn', n)} geerntet." if n else "Du warst zu schwach, um auf dem Feld zu arbeiten.",
+                    "Holz": f"Am Morgen hast du im Wald {menge_text('Holz', n)} geschlagen." if n else "Du warst zu schwach, um die Axt zu heben.",
+                    "Salz": f"Am Morgen hast du in den Salzgärten {menge_text('Salz', n)} gewonnen." if n else "Du warst zu schwach, um in die Salzgärten zu gehen.",
+                }[p.ware])
             if p.ware == "Salz" and rng.random() < 0.25:
                 p.vorrat["Muscheln"] = p.vorrat.get("Muscheln", 0) + 1
                 d["muschel"] = 1

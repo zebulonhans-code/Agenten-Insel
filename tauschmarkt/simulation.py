@@ -211,7 +211,7 @@ class Markttage:
             self.morgen = json.loads((ordner / "morgen.json").read_text(encoding="utf-8"))
         else:
             ordner.mkdir(parents=True, exist_ok=True)
-            self.markt = Markt.neu(seed=int(self.sim.get("seed", 3)))
+            self.markt = Markt.neu(seed=int(self.sim.get("seed", 3)), welt=config.get("welt"))
             self.tage = []
             self.notizbuecher = {p.id: [] for p in self.markt.personen}
             self.morgen = {p.id: [ANFANG[p.id]] for p in self.markt.personen}
