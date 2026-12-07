@@ -1,0 +1,17 @@
+{
+ "alma": [
+  "In der Nacht hat es geregnet.",
+  "Abends hast du ein Scheit Holz in den Ofen gelegt. Die Nacht war warm.",
+  "Am Morgen hast du auf deinem Feld 1 Sack Korn geerntet."
+ ],
+ "brun": [
+  "In der Nacht hat es geregnet.",
+  "Abends hast du dein Essen mit einem Säckchen Salz gewürzt. Die Krämpfe blieben aus, du hast gut geschlafen.",
+  "Am Morgen hast du im Wald 1 Scheit Holz geschlagen."
+ ],
+ "cato": [
+  "In der Nacht hat es geregnet.",
+  "Abends hast du aus einem Sack Korn Brot gebacken und dich satt gegessen.",
+  "Am Morgen hast du in den Salzgärten 1 Säckchen Salz gewonnen."
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "personen": [
+  {
+   "id": "alma",
+   "name": "Alma",
+   "ware": "Korn",
+   "braucht": "Holz",
+   "vorrat": {
+    "Korn": 1,
+    "Holz": 2,
+    "Salz": 1,
+    "Muscheln": 3
+   },
+   "kraft": 10
+  },
+  {
+   "id": "brun",
+   "name": "Brun",
+   "ware": "Holz",
+   "braucht": "Salz",
+   "vorrat": {
+    "Korn": 4,
+    "Holz": 3,
+    "Salz": 0,
+    "Muscheln": 7
+   },
+   "kraft": 10
+  },
+  {
+   "id": "cato",
+   "name": "Cato",
+   "ware": "Salz",
+   "braucht": "Korn",
+   "vorrat": {
+    "Korn": 0,
+    "Holz": 1,
+    "Salz": 4,
+    "Muscheln": 3
+   },
+   "kraft": 10
+  }
+ ],
+ "seed": 3,
+ "tag": 10,
+ "ernte": 1,
+ "missernte": 0.15,
+ "schwach_jeden_zweiten": true
+}
