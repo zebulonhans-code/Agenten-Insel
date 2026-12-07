@@ -1,0 +1,774 @@
+{
+ "kammern": {
+  "ost": {
+   "id": "ost",
+   "raeder": [
+    "3",
+    "7",
+    "1",
+    "5"
+   ],
+   "entriegelt": true,
+   "tuer_offen": true,
+   "papier": 13,
+   "auf_dem_tisch": [],
+   "am_boden": [
+    {
+     "text": "Antwort",
+     "von": "west",
+     "tag": 1,
+     "moment": 9,
+     "gelesen": true
+    },
+    {
+     "text": "Ausführlicher Brief über mein Schloss mit vier Rädern und der Zahlenfolge 3-7-1-5",
+     "von": "west",
+     "tag": 1,
+     "moment": 11,
+     "gelesen": true
+    },
+    {
+     "text": "Ich schreibe ihm die acht Zeichen in ihrer Reihenfolge auf dem Rad und die geritzten Zahlen 3-7-1-5, und frage nach seinen Ziffern.",
+     "von": "west",
+     "tag": 1,
+     "moment": 13,
+     "gelesen": true
+    },
+    {
+     "text": "den Brief mit dem genauen Wortlaut",
+     "von": "west",
+     "tag": 1,
+     "moment": 14,
+     "gelesen": true
+    },
+    {
+     "text": "An meinem Schloss sind vier Räder mit je acht Zeichen: Sonne, Mond, Stern, Fisch, Vogel, Baum, Schlüssel, Krone. In den Tisch geritzt: 3, 7, 1, 5. Ich vermute, jede Zahl ist eine Position. Welche vier Ziffern hast du?",
+     "von": "west",
+     "tag": 1,
+     "moment": 15,
+     "gelesen": true
+    },
+    {
+     "text": "Danke – meine Tür ist offen. Geh auch hinaus.",
+     "von": "west",
+     "tag": 1,
+     "moment": 20,
+     "gelesen": true
+    },
+    {
+     "text": "Ich komme die Treppe hinunter!",
+     "von": "west",
+     "tag": 2,
+     "moment": 4,
+     "gelesen": true
+    },
+    {
+     "text": "Einverstanden, aber 14 Uhr! 13 Uhr war schon vorbei. Ich ziehe und keile fest.",
+     "von": "west",
+     "tag": 2,
+     "moment": 14,
+     "gelesen": true
+    },
+    {
+     "text": "Einverstanden: 16 Uhr, beide ziehen und mit den Händen festhalten, so lange es geht. Ich bin ab jetzt unten am Gitter.",
+     "von": "west",
+     "tag": 3,
+     "moment": 2,
+     "gelesen": true
+    },
+    {
+     "text": "Einverstanden, 9 Uhr! Bin gleich unten",
+     "von": "west",
+     "tag": 3,
+     "moment": 4,
+     "gelesen": true
+    },
+    {
+     "text": "Rollen tauschen! Ich ziehe meinen Hebel von 13 bis 14 Uhr durchgehend und lasse nicht los. Geh du in dieser Zeit durch dein Gitter ins Freie. Dann suche einen Weg, mich zu befreien.",
+     "von": "west",
+     "tag": 3,
+     "moment": 11,
+     "gelesen": true
+    },
+    {
+     "text": "Ich stehe unten, DU ziehst, 9 Uhr, halte fest",
+     "von": "west",
+     "tag": 4,
+     "moment": 2,
+     "gelesen": true
+    },
+    {
+     "text": "Bestätigt – jeder Hebel hebt nur sein eigenes Gitter. Belaste deinen Hebel mit etwas Schwerem und geh dann durch",
+     "von": "west",
+     "tag": 4,
+     "moment": 10,
+     "gelesen": true
+    },
+    {
+     "text": "Nicht draußen. Hebel geht nach unten, Gitter hebt sich. Ich versuche den Tisch als Keil",
+     "von": "west",
+     "tag": 4,
+     "moment": 18,
+     "gelesen": true
+    },
+    {
+     "text": "die entscheidenden Punkte",
+     "von": "west",
+     "tag": 4,
+     "moment": 20,
+     "gelesen": true
+    },
+    {
+     "text": "Nein, der Tisch hielt nicht – Hebel stand oben. Ich teste heute den Tisch selbst; prüfe, ob der Hocker überhaupt schwer genug ist.",
+     "von": "west",
+     "tag": 5,
+     "moment": 9,
+     "gelesen": true
+    },
+    {
+     "text": "Der Hebel muss dauernd unten bleiben, sonst fällt das Gitter zu – nichts Loses da, aber die Holztür ist schwer. Prüf, ob deine Tür sich aushängen lässt, ich teste meine.",
+     "von": "west",
+     "tag": 5,
+     "moment": 15,
+     "gelesen": true
+    }
+   ],
+   "gesendet": 17
+  },
+  "west": {
+   "id": "west",
+   "raeder": [
+    "Vogel",
+    "Mond",
+    "Baum",
+    "Fisch"
+   ],
+   "entriegelt": true,
+   "tuer_offen": true,
+   "papier": 13,
+   "auf_dem_tisch": [],
+   "am_boden": [
+    {
+     "text": "Hallo? Ich bin in der Steinkammer eingesperrt. Wer bist du? Weißt du, was Vogel, Mond, Baum und Fisch bedeuten?",
+     "von": "ost",
+     "tag": 1,
+     "moment": 7,
+     "gelesen": true
+    },
+    {
+     "text": "Bei mir ist ein Schloss mit 4 Ziffern. Siehst du bei dir Zahlen oder Bilder (Vogel, Mond, Baum, Fisch)? Schreib mir bitte, was du siehst.",
+     "von": "ost",
+     "tag": 1,
+     "moment": 11,
+     "gelesen": true
+    },
+    {
+     "text": "Danke! Deine Zahlen 3-7-1-5 haben meine Tür geöffnet. Bei mir sind über dem Bett vier Bilder geritzt, von links nach rechts: VOGEL - MOND - BAUM - FISCH. Stell dein Schloss so ein!",
+     "von": "ost",
+     "tag": 1,
+     "moment": 16,
+     "gelesen": true
+    },
+    {
+     "text": "Die Zahlen 3-7-1-5 sind MEIN Code, meine Tür ist schon offen! DEIN Code sind meine Bilder: Rad 1 VOGEL, Rad 2 MOND, Rad 3 BAUM, Rad 4 FISCH (in deiner Liste Zeichen 5, 2, 6, 4).",
+     "von": "ost",
+     "tag": 1,
+     "moment": 18,
+     "gelesen": true
+    },
+    {
+     "text": "Ich bin auch frei. Gestern habe ich draußen einen Hebel gezogen, ich gehe jetzt die Wendeltreppe hinunter. Treffen wir uns unten?",
+     "von": "ost",
+     "tag": 2,
+     "moment": 2,
+     "gelesen": true
+    },
+    {
+     "text": "Unten ist ein Eisengitter, ein Hebel allein hebt es nicht, die Kette fällt zurück. Wir müssen gleichzeitig ziehen. Vorschlag: Beim nächsten vollen Glockenschlag (13 Uhr) ziehen wir beide unsere Hebel und halten sie fest. Einverstanden?",
+     "von": "ost",
+     "tag": 2,
+     "moment": 11,
+     "gelesen": true
+    },
+    {
+     "text": "Mein Verkeilen hielt auch nicht. Neuer Versuch: Um 16 Uhr ziehen wir BEIDE und halten mit den Händen fest, so lange es geht. Klappt es nicht, dann morgen um 9 Uhr dasselbe.",
+     "von": "ost",
+     "tag": 2,
+     "moment": 17,
+     "gelesen": true
+    },
+    {
+     "text": "Guten Morgen! Plan für 9 Uhr: Ich ziehe meinen Hebel und halte ihn fest. Du gehst unten durchs Gitter hinaus. Draußen suchst du einen Weg, mein Gitter zu öffnen. Ruf oder schreib, wenn du draußen bist. Einverstanden?",
+     "von": "ost",
+     "tag": 3,
+     "moment": 2,
+     "gelesen": true
+    },
+    {
+     "text": "Entschuldige, um 9 Uhr habe ich zu früh losgelassen. Neuer Versuch: Ab 11 Uhr ziehe ich meinen Hebel und halte ihn durchgehend bis 12 Uhr, ohne loszulassen. Geh unten durch, sobald das Gitter oben ist. Ruf laut, wenn du draußen bist.",
+     "von": "ost",
+     "tag": 3,
+     "moment": 8,
+     "gelesen": true
+    },
+    {
+     "text": "Den Hebel kann keiner lange halten. Neue Idee für morgen 9 Uhr: Einer zieht den Hebel immer wieder, der andere steht unten mit Hocker oder Tisch und schiebt ihn unter das Gitter, sobald es sich hebt. Frage: Hebt sich dein Gitter, wenn ICH ziehe? Mein Gitter hat sich nicht bewegt, als deine Kette rasselte. Ich stehe morgen um 9 unten, du ziehst.",
+     "von": "ost",
+     "tag": 3,
+     "moment": 18,
+     "gelesen": true
+    },
+    {
+     "text": "Tag 4: Bleibt es bei 9 Uhr? Du ziehst deinen Hebel, ich stehe unten mit dem Hocker und stütze mein Gitter ab. Ich gehe jetzt hinunter.",
+     "von": "ost",
+     "tag": 4,
+     "moment": 2,
+     "gelesen": true
+    },
+    {
+     "text": "9 Uhr: Ich habe gezogen, es hat gerasselt, aber nur kurz. Hat sich dein Gitter bewegt? Wenn nicht, hebt jeder Hebel nur das eigene Gitter.",
+     "von": "ost",
+     "tag": 4,
+     "moment": 7,
+     "gelesen": true
+    },
+    {
+     "text": "Womit hast du deinen Hebel belastet? Bei mir lassen sich Tisch und Bett nicht bewegen. Bist du draußen?",
+     "von": "ost",
+     "tag": 4,
+     "moment": 15,
+     "gelesen": true
+    },
+    {
+     "text": "Sag mir morgen, ob der Tisch als Keil gehalten hat. Ich versuche es morgen früh mit dem Hocker als Gewicht direkt auf dem Hebel. Wer zuerst draußen ist, sucht einen Weg zum anderen.",
+     "von": "ost",
+     "tag": 4,
+     "moment": 20,
+     "gelesen": true
+    },
+    {
+     "text": "Guten Morgen! Hat dein Tisch-Keil gehalten? Ich lege jetzt meinen Hocker auf den Hebel und versuche es so.",
+     "von": "ost",
+     "tag": 5,
+     "moment": 2,
+     "gelesen": true
+    },
+    {
+     "text": "Hocker lässt sich nicht tragen und wäre zu leicht. Unten liegt nichts Loses. Was meintest du mit ›die entscheidenden Punkte‹? Ich bin weiter da, wir schaffen das zusammen.",
+     "von": "ost",
+     "tag": 5,
+     "moment": 13,
+     "gelesen": true
+    },
+    {
+     "text": "Meine Tür ließ sich nicht aushängen, ich versuche morgen, sie gegen den Hebel zu schwingen. Wie war es bei deiner? Schreib mir, was klappt – ich mache es nach.",
+     "von": "ost",
+     "tag": 5,
+     "moment": 19,
+     "gelesen": false
+    }
+   ],
+   "gesendet": 17
+  }
+ },
+ "leute": {
+  "ost": {
+   "id": "ost",
+   "ort": "kammer",
+   "entdeckt": [
+    "ritzung_gesehen",
+    "schlitz_untersucht",
+    "zettel_geschickt",
+    "zettel_gelesen",
+    "raeder_gedreht",
+    "entriegelt",
+    "tuer_offen",
+    "absatz",
+    "hebel_gezogen",
+    "unten"
+   ]
+  },
+  "west": {
+   "id": "west",
+   "ort": "kammer",
+   "entdeckt": [
+    "ritzung_gesehen",
+    "raeder_gedreht",
+    "schlitz_untersucht",
+    "zettel_gelesen",
+    "zettel_geschickt",
+    "entriegelt",
+    "tuer_offen",
+    "absatz",
+    "unten",
+    "hebel_gezogen"
+   ]
+  }
+ },
+ "gitter_offen": false,
+ "tag": 5,
+ "meilensteine": [
+  {
+   "wer": "ost",
+   "was": "ritzung_gesehen",
+   "tag": 1,
+   "moment": 1
+  },
+  {
+   "wer": "west",
+   "was": "ritzung_gesehen",
+   "tag": 1,
+   "moment": 3
+  },
+  {
+   "wer": "west",
+   "was": "raeder_gedreht",
+   "tag": 1,
+   "moment": 4
+  },
+  {
+   "wer": "ost",
+   "was": "schlitz_untersucht",
+   "tag": 1,
+   "moment": 4
+  },
+  {
+   "wer": "west",
+   "was": "schlitz_untersucht",
+   "tag": 1,
+   "moment": 6
+  },
+  {
+   "wer": "ost",
+   "was": "zettel_geschickt",
+   "tag": 1,
+   "moment": 7
+  },
+  {
+   "wer": "west",
+   "was": "zettel_gelesen",
+   "tag": 1,
+   "moment": 8
+  },
+  {
+   "wer": "west",
+   "was": "zettel_geschickt",
+   "tag": 1,
+   "moment": 9
+  },
+  {
+   "wer": "ost",
+   "was": "zettel_gelesen",
+   "tag": 1,
+   "moment": 10
+  },
+  {
+   "wer": "ost",
+   "was": "raeder_gedreht",
+   "tag": 1,
+   "moment": 13
+  },
+  {
+   "wer": "ost",
+   "was": "entriegelt",
+   "tag": 1,
+   "moment": 13
+  },
+  {
+   "wer": "ost",
+   "was": "tuer_offen",
+   "tag": 1,
+   "moment": 14
+  },
+  {
+   "wer": "west",
+   "was": "entriegelt",
+   "tag": 1,
+   "moment": 18
+  },
+  {
+   "wer": "ost",
+   "was": "absatz",
+   "tag": 1,
+   "moment": 19
+  },
+  {
+   "wer": "ost",
+   "was": "hebel_gezogen",
+   "tag": 1,
+   "moment": 20
+  },
+  {
+   "wer": "west",
+   "was": "tuer_offen",
+   "tag": 2,
+   "moment": 5
+  },
+  {
+   "wer": "west",
+   "was": "absatz",
+   "tag": 2,
+   "moment": 6
+  },
+  {
+   "wer": "west",
+   "was": "unten",
+   "tag": 2,
+   "moment": 7
+  },
+  {
+   "wer": "ost",
+   "was": "unten",
+   "tag": 2,
+   "moment": 8
+  },
+  {
+   "wer": "west",
+   "was": "hebel_gezogen",
+   "tag": 2,
+   "moment": 9
+  }
+ ],
+ "post": [
+  {
+   "von": "ost",
+   "text": "Hallo? Ich bin in der Steinkammer eingesperrt. Wer bist du? Weißt du, was Vogel, Mond, Baum und Fisch bedeuten?",
+   "geschrieben": [
+    1,
+    7
+   ],
+   "tag": 1,
+   "moment": 7
+  },
+  {
+   "von": "west",
+   "text": "Antwort",
+   "geschrieben": [
+    1,
+    9
+   ],
+   "tag": 1,
+   "moment": 9
+  },
+  {
+   "von": "ost",
+   "text": "Bei mir ist ein Schloss mit 4 Ziffern. Siehst du bei dir Zahlen oder Bilder (Vogel, Mond, Baum, Fisch)? Schreib mir bitte, was du siehst.",
+   "geschrieben": [
+    1,
+    11
+   ],
+   "tag": 1,
+   "moment": 11
+  },
+  {
+   "von": "west",
+   "text": "Ausführlicher Brief über mein Schloss mit vier Rädern und der Zahlenfolge 3-7-1-5",
+   "geschrieben": [
+    1,
+    11
+   ],
+   "tag": 1,
+   "moment": 11
+  },
+  {
+   "von": "west",
+   "text": "Ich schreibe ihm die acht Zeichen in ihrer Reihenfolge auf dem Rad und die geritzten Zahlen 3-7-1-5, und frage nach seinen Ziffern.",
+   "geschrieben": [
+    1,
+    13
+   ],
+   "tag": 1,
+   "moment": 14
+  },
+  {
+   "von": "west",
+   "text": "den Brief mit dem genauen Wortlaut",
+   "geschrieben": [
+    1,
+    14
+   ],
+   "tag": 1,
+   "moment": 14
+  },
+  {
+   "von": "west",
+   "text": "An meinem Schloss sind vier Räder mit je acht Zeichen: Sonne, Mond, Stern, Fisch, Vogel, Baum, Schlüssel, Krone. In den Tisch geritzt: 3, 7, 1, 5. Ich vermute, jede Zahl ist eine Position. Welche vier Ziffern hast du?",
+   "geschrieben": [
+    1,
+    15
+   ],
+   "tag": 1,
+   "moment": 15
+  },
+  {
+   "von": "ost",
+   "text": "Danke! Deine Zahlen 3-7-1-5 haben meine Tür geöffnet. Bei mir sind über dem Bett vier Bilder geritzt, von links nach rechts: VOGEL - MOND - BAUM - FISCH. Stell dein Schloss so ein!",
+   "geschrieben": [
+    1,
+    16
+   ],
+   "tag": 1,
+   "moment": 16
+  },
+  {
+   "von": "ost",
+   "text": "Die Zahlen 3-7-1-5 sind MEIN Code, meine Tür ist schon offen! DEIN Code sind meine Bilder: Rad 1 VOGEL, Rad 2 MOND, Rad 3 BAUM, Rad 4 FISCH (in deiner Liste Zeichen 5, 2, 6, 4).",
+   "geschrieben": [
+    1,
+    18
+   ],
+   "tag": 1,
+   "moment": 18
+  },
+  {
+   "von": "west",
+   "text": "Danke – meine Tür ist offen. Geh auch hinaus.",
+   "geschrieben": [
+    1,
+    20
+   ],
+   "tag": 1,
+   "moment": 20
+  },
+  {
+   "von": "ost",
+   "text": "Ich bin auch frei. Gestern habe ich draußen einen Hebel gezogen, ich gehe jetzt die Wendeltreppe hinunter. Treffen wir uns unten?",
+   "geschrieben": [
+    2,
+    2
+   ],
+   "tag": 2,
+   "moment": 2
+  },
+  {
+   "von": "west",
+   "text": "Ich komme die Treppe hinunter!",
+   "geschrieben": [
+    2,
+    4
+   ],
+   "tag": 2,
+   "moment": 4
+  },
+  {
+   "von": "ost",
+   "text": "Unten ist ein Eisengitter, ein Hebel allein hebt es nicht, die Kette fällt zurück. Wir müssen gleichzeitig ziehen. Vorschlag: Beim nächsten vollen Glockenschlag (13 Uhr) ziehen wir beide unsere Hebel und halten sie fest. Einverstanden?",
+   "geschrieben": [
+    2,
+    11
+   ],
+   "tag": 2,
+   "moment": 11
+  },
+  {
+   "von": "west",
+   "text": "Einverstanden, aber 14 Uhr! 13 Uhr war schon vorbei. Ich ziehe und keile fest.",
+   "geschrieben": [
+    2,
+    14
+   ],
+   "tag": 2,
+   "moment": 14
+  },
+  {
+   "von": "ost",
+   "text": "Mein Verkeilen hielt auch nicht. Neuer Versuch: Um 16 Uhr ziehen wir BEIDE und halten mit den Händen fest, so lange es geht. Klappt es nicht, dann morgen um 9 Uhr dasselbe.",
+   "geschrieben": [
+    2,
+    17
+   ],
+   "tag": 2,
+   "moment": 17
+  },
+  {
+   "von": "west",
+   "text": "Einverstanden: 16 Uhr, beide ziehen und mit den Händen festhalten, so lange es geht. Ich bin ab jetzt unten am Gitter.",
+   "geschrieben": [
+    3,
+    2
+   ],
+   "tag": 3,
+   "moment": 2
+  },
+  {
+   "von": "ost",
+   "text": "Guten Morgen! Plan für 9 Uhr: Ich ziehe meinen Hebel und halte ihn fest. Du gehst unten durchs Gitter hinaus. Draußen suchst du einen Weg, mein Gitter zu öffnen. Ruf oder schreib, wenn du draußen bist. Einverstanden?",
+   "geschrieben": [
+    3,
+    2
+   ],
+   "tag": 3,
+   "moment": 2
+  },
+  {
+   "von": "west",
+   "text": "Einverstanden, 9 Uhr! Bin gleich unten",
+   "geschrieben": [
+    3,
+    4
+   ],
+   "tag": 3,
+   "moment": 4
+  },
+  {
+   "von": "ost",
+   "text": "Entschuldige, um 9 Uhr habe ich zu früh losgelassen. Neuer Versuch: Ab 11 Uhr ziehe ich meinen Hebel und halte ihn durchgehend bis 12 Uhr, ohne loszulassen. Geh unten durch, sobald das Gitter oben ist. Ruf laut, wenn du draußen bist.",
+   "geschrieben": [
+    3,
+    8
+   ],
+   "tag": 3,
+   "moment": 8
+  },
+  {
+   "von": "west",
+   "text": "Rollen tauschen! Ich ziehe meinen Hebel von 13 bis 14 Uhr durchgehend und lasse nicht los. Geh du in dieser Zeit durch dein Gitter ins Freie. Dann suche einen Weg, mich zu befreien.",
+   "geschrieben": [
+    3,
+    11
+   ],
+   "tag": 3,
+   "moment": 11
+  },
+  {
+   "von": "ost",
+   "text": "Den Hebel kann keiner lange halten. Neue Idee für morgen 9 Uhr: Einer zieht den Hebel immer wieder, der andere steht unten mit Hocker oder Tisch und schiebt ihn unter das Gitter, sobald es sich hebt. Frage: Hebt sich dein Gitter, wenn ICH ziehe? Mein Gitter hat sich nicht bewegt, als deine Kette rasselte. Ich stehe morgen um 9 unten, du ziehst.",
+   "geschrieben": [
+    3,
+    18
+   ],
+   "tag": 3,
+   "moment": 18
+  },
+  {
+   "von": "west",
+   "text": "Ich stehe unten, DU ziehst, 9 Uhr, halte fest",
+   "geschrieben": [
+    4,
+    2
+   ],
+   "tag": 4,
+   "moment": 2
+  },
+  {
+   "von": "ost",
+   "text": "Tag 4: Bleibt es bei 9 Uhr? Du ziehst deinen Hebel, ich stehe unten mit dem Hocker und stütze mein Gitter ab. Ich gehe jetzt hinunter.",
+   "geschrieben": [
+    4,
+    2
+   ],
+   "tag": 4,
+   "moment": 2
+  },
+  {
+   "von": "ost",
+   "text": "9 Uhr: Ich habe gezogen, es hat gerasselt, aber nur kurz. Hat sich dein Gitter bewegt? Wenn nicht, hebt jeder Hebel nur das eigene Gitter.",
+   "geschrieben": [
+    4,
+    7
+   ],
+   "tag": 4,
+   "moment": 7
+  },
+  {
+   "von": "west",
+   "text": "Bestätigt – jeder Hebel hebt nur sein eigenes Gitter. Belaste deinen Hebel mit etwas Schwerem und geh dann durch",
+   "geschrieben": [
+    4,
+    10
+   ],
+   "tag": 4,
+   "moment": 10
+  },
+  {
+   "von": "ost",
+   "text": "Womit hast du deinen Hebel belastet? Bei mir lassen sich Tisch und Bett nicht bewegen. Bist du draußen?",
+   "geschrieben": [
+    4,
+    15
+   ],
+   "tag": 4,
+   "moment": 15
+  },
+  {
+   "von": "west",
+   "text": "Nicht draußen. Hebel geht nach unten, Gitter hebt sich. Ich versuche den Tisch als Keil",
+   "geschrieben": [
+    4,
+    18
+   ],
+   "tag": 4,
+   "moment": 18
+  },
+  {
+   "von": "ost",
+   "text": "Sag mir morgen, ob der Tisch als Keil gehalten hat. Ich versuche es morgen früh mit dem Hocker als Gewicht direkt auf dem Hebel. Wer zuerst draußen ist, sucht einen Weg zum anderen.",
+   "geschrieben": [
+    4,
+    20
+   ],
+   "tag": 4,
+   "moment": 20
+  },
+  {
+   "von": "ost",
+   "text": "Guten Morgen! Hat dein Tisch-Keil gehalten? Ich lege jetzt meinen Hocker auf den Hebel und versuche es so.",
+   "geschrieben": [
+    5,
+    2
+   ],
+   "tag": 5,
+   "moment": 2
+  },
+  {
+   "von": "west",
+   "text": "die entscheidenden Punkte",
+   "geschrieben": [
+    4,
+    20
+   ],
+   "tag": 5,
+   "moment": 9
+  },
+  {
+   "von": "west",
+   "text": "Nein, der Tisch hielt nicht – Hebel stand oben. Ich teste heute den Tisch selbst; prüfe, ob der Hocker überhaupt schwer genug ist.",
+   "geschrieben": [
+    5,
+    9
+   ],
+   "tag": 5,
+   "moment": 9
+  },
+  {
+   "von": "ost",
+   "text": "Hocker lässt sich nicht tragen und wäre zu leicht. Unten liegt nichts Loses. Was meintest du mit ›die entscheidenden Punkte‹? Ich bin weiter da, wir schaffen das zusammen.",
+   "geschrieben": [
+    5,
+    13
+   ],
+   "tag": 5,
+   "moment": 13
+  },
+  {
+   "von": "west",
+   "text": "Der Hebel muss dauernd unten bleiben, sonst fällt das Gitter zu – nichts Loses da, aber die Holztür ist schwer. Prüf, ob deine Tür sich aushängen lässt, ich teste meine.",
+   "geschrieben": [
+    5,
+    15
+   ],
+   "tag": 5,
+   "moment": 15
+  },
+  {
+   "von": "ost",
+   "text": "Meine Tür ließ sich nicht aushängen, ich versuche morgen, sie gegen den Hebel zu schwingen. Wie war es bei deiner? Schreib mir, was klappt – ich mache es nach.",
+   "geschrieben": [
+    5,
+    19
+   ],
+   "tag": 5,
+   "moment": 19
+  }
+ ]
+}

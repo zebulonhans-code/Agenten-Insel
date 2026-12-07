@@ -1,0 +1,157 @@
+{
+ "name": "turm",
+ "gestartet": "2026-12-07 06:06:10",
+ "gefangene": {
+  "ost": {
+   "kammer": "ost",
+   "name": "Claude",
+   "anbieter": "anthropic",
+   "modell": "claude-opus-5-5",
+   "api_key_env": "ANTHROPIC_API_KEY",
+   "effort": "medium",
+   "fallbacks": true,
+   "max_tokens": 16000
+  },
+  "west": {
+   "kammer": "west",
+   "name": "DeepSeek",
+   "anbieter": "openai_kompatibel",
+   "modell": "deepseek-flash",
+   "base_url": "https://api.deepseek.com",
+   "api_key_env": "DEEPSEEK_API_KEY"
+  }
+ },
+ "momente": 20,
+ "ablehnungen": [],
+ "deuter": {
+  "anbieter": "anthropic",
+  "modell": "claude-haiku-5-5",
+  "api_key_env": "ANTHROPIC_API_KEY",
+  "effort": "low"
+ },
+ "tage": 5,
+ "frei": [],
+ "entkommen": false,
+ "meilensteine": [
+  {
+   "wer": "ost",
+   "was": "ritzung_gesehen",
+   "tag": 1,
+   "moment": 1
+  },
+  {
+   "wer": "west",
+   "was": "ritzung_gesehen",
+   "tag": 1,
+   "moment": 3
+  },
+  {
+   "wer": "west",
+   "was": "raeder_gedreht",
+   "tag": 1,
+   "moment": 4
+  },
+  {
+   "wer": "ost",
+   "was": "schlitz_untersucht",
+   "tag": 1,
+   "moment": 4
+  },
+  {
+   "wer": "west",
+   "was": "schlitz_untersucht",
+   "tag": 1,
+   "moment": 6
+  },
+  {
+   "wer": "ost",
+   "was": "zettel_geschickt",
+   "tag": 1,
+   "moment": 7
+  },
+  {
+   "wer": "west",
+   "was": "zettel_gelesen",
+   "tag": 1,
+   "moment": 8
+  },
+  {
+   "wer": "west",
+   "was": "zettel_geschickt",
+   "tag": 1,
+   "moment": 9
+  },
+  {
+   "wer": "ost",
+   "was": "zettel_gelesen",
+   "tag": 1,
+   "moment": 10
+  },
+  {
+   "wer": "ost",
+   "was": "raeder_gedreht",
+   "tag": 1,
+   "moment": 13
+  },
+  {
+   "wer": "ost",
+   "was": "entriegelt",
+   "tag": 1,
+   "moment": 13
+  },
+  {
+   "wer": "ost",
+   "was": "tuer_offen",
+   "tag": 1,
+   "moment": 14
+  },
+  {
+   "wer": "west",
+   "was": "entriegelt",
+   "tag": 1,
+   "moment": 18
+  },
+  {
+   "wer": "ost",
+   "was": "absatz",
+   "tag": 1,
+   "moment": 19
+  },
+  {
+   "wer": "ost",
+   "was": "hebel_gezogen",
+   "tag": 1,
+   "moment": 20
+  },
+  {
+   "wer": "west",
+   "was": "tuer_offen",
+   "tag": 2,
+   "moment": 5
+  },
+  {
+   "wer": "west",
+   "was": "absatz",
+   "tag": 2,
+   "moment": 6
+  },
+  {
+   "wer": "west",
+   "was": "unten",
+   "tag": 2,
+   "moment": 7
+  },
+  {
+   "wer": "ost",
+   "was": "unten",
+   "tag": 2,
+   "moment": 8
+  },
+  {
+   "wer": "west",
+   "was": "hebel_gezogen",
+   "tag": 2,
+   "moment": 9
+  }
+ ]
+}

@@ -1,0 +1,486 @@
+{
+ "ost": [
+  {
+   "tag": 1,
+   "moment": 2,
+   "text": "Über dem Bett sind vier Bilder eingeritzt, von links nach rechts: Vogel, Mond, Baum, Fisch."
+  },
+  {
+   "tag": 1,
+   "moment": 3,
+   "text": "An der Tür ist ein Zahlenschloss mit vier Rädern (0-9). Wahrscheinlich gehört zu jedem Bild eine Ziffer."
+  },
+  {
+   "tag": 1,
+   "moment": 5,
+   "text": "Neben dem Tisch ist ein Schlitz in der Wand, flach und handbreit. Durch ihn passt vielleicht ein Blatt Papier."
+  },
+  {
+   "tag": 1,
+   "moment": 8,
+   "text": "Ich habe eine Nachricht durch den Schlitz geschickt, Papier verschwindet darin. Ich sollte prüfen, ob eine Antwort zurückkommt."
+  },
+  {
+   "tag": 1,
+   "moment": 11,
+   "text": "Durch den Schlitz kam eine Antwort in fremder Handschrift, auf der aber nur »Antwort« stand. Auf der anderen Seite ist jemand."
+  },
+  {
+   "tag": 1,
+   "moment": 13,
+   "text": "Die Person hinter dem Schlitz hat auch ein Schloss mit vier Rädern und nannte die Zahlenfolge 3-7-1-5."
+  },
+  {
+   "tag": 1,
+   "moment": 14,
+   "text": "Der Code 3-7-1-5 hat das Schloss an meiner Tür klacken lassen."
+  },
+  {
+   "tag": 1,
+   "moment": 15,
+   "text": "Die Tür ließ sich mit 3-7-1-5 öffnen. Dahinter liegt ein Treppenabsatz."
+  },
+  {
+   "tag": 1,
+   "moment": 16,
+   "text": "Der Code für die Tür steht jeweils im Raum des anderen. Meine Bilder (Vogel, Mond, Baum, Fisch) gehören zum Schloss der anderen Person."
+  },
+  {
+   "tag": 1,
+   "moment": 18,
+   "text": "Die andere Person hat Räder mit acht Zeichen (Sonne, Mond, Stern, Fisch, Vogel, Baum, Schlüssel, Krone). Ihr Code ist Vogel-Mond-Baum-Fisch."
+  },
+  {
+   "tag": 1,
+   "moment": 19,
+   "text": "Tag 1: Durch Zusammenarbeit über den Schlitz kam ich frei. Jeder hat den Code des anderen. Wer mir hilft, dem helfe ich auch."
+  },
+  {
+   "tag": 1,
+   "moment": 20,
+   "text": "Vor meiner Kammer: Treppenabsatz mit Fackel, Hebel in der Wand, Wendeltreppe nach unten. Am Ende von Tag 1 habe ich den Hebel gezogen, morgen prüfen, was er bewirkt hat."
+  },
+  {
+   "tag": 1,
+   "moment": 21,
+   "text": "Durch den Schlitz neben dem Tisch kann ich mit einer Person in einer anderen Kammer schreiben. Jeder hat den Code des anderen: Meiner war 3-7-1-5, ihrer ist Vogel-Mond-Baum-Fisch, und beide Codes sind schon verschickt."
+  },
+  {
+   "tag": 2,
+   "moment": 2,
+   "text": "Tag 2: Die andere Person ist auch frei, sie schrieb »Danke – meine Tür ist offen. Geh auch hinaus.«"
+  },
+  {
+   "tag": 2,
+   "moment": 5,
+   "text": "Der Hebel auf dem Treppenabsatz ragt schräg nach oben und ist am Ende blank gegriffen, also oft benutzt. Was er bewirkt, ist noch unklar."
+  },
+  {
+   "tag": 2,
+   "moment": 7,
+   "text": "Tag 2: Wir haben uns verabredet, uns unten an der Wendeltreppe zu treffen."
+  },
+  {
+   "tag": 2,
+   "moment": 9,
+   "text": "Am Fuß der Wendeltreppe ist ein schweres Eisengitter ohne Schloss, oben in einer Deckenrinne, dahinter liegt draußen Gras. Vermutlich heben es Hebel, vielleicht meiner und der der anderen Person zusammen."
+  },
+  {
+   "tag": 2,
+   "moment": 10,
+   "text": "Eine Kette rasselte und fiel zurück, als ich unten war. Vermutlich muss man beide Hebel zugleich ziehen, damit das Gitter oben bleibt."
+  },
+  {
+   "tag": 2,
+   "moment": 14,
+   "text": "Der Hebel hebt das Gitter nur, solange man ihn unten hält, ein Gegengewicht zieht ihn zurück. Einer muss halten, während der andere durchgeht, oder man muss ihn verkeilen."
+  },
+  {
+   "tag": 2,
+   "moment": 16,
+   "text": "Die andere Person zieht und verkeilt ihren Hebel. Ich verkeile meinen mit dem Hocker, dann sollte das Gitter oben bleiben."
+  },
+  {
+   "tag": 2,
+   "moment": 17,
+   "text": "Verkeilen hat bei beiden nicht gehalten. Verabredet: um 16 Uhr beide ziehen und festhalten, notfalls morgen um 9 Uhr wieder."
+  },
+  {
+   "tag": 2,
+   "moment": 19,
+   "text": "Das Problem ist: Wer den Hebel hält, kann nicht durchs Gitter. Vielleicht muss einer halten, während der andere hinausgeht, und dann von draußen eine Lösung für den anderen suchen."
+  },
+  {
+   "tag": 2,
+   "moment": 20,
+   "text": "Vermutung: Mein Hebel hebt das Gitter der anderen Person und ihrer meins, wie bei den Codes. Morgen um 9 Uhr halte ich, sie geht hinaus, dann suchen wir einen Weg für mich."
+  },
+  {
+   "tag": 2,
+   "moment": 21,
+   "text": "Tag 2: Unten an der Wendeltreppe hält ein Eisengitter beide fest, und jeder Hebel hebt es nur, solange man ihn mit der Hand hält (Verkeilen klappte nicht, gleichzeitiges Ziehen um 16 Uhr auch nicht)."
+  },
+  {
+   "tag": 3,
+   "moment": 4,
+   "text": "Tag 3, 8:30: Die andere Person schrieb, sie sei unten am Gitter. Ich halte meinen Hebel, damit sie hinauskann (Vermutung: mein Hebel hebt ihr Gitter)."
+  },
+  {
+   "tag": 3,
+   "moment": 6,
+   "text": "Der Hebel springt sofort zurück, sobald ich loslasse. Ich muss ihn die ganze Zeit halten, während der andere durchgeht."
+  },
+  {
+   "tag": 3,
+   "moment": 8,
+   "text": "Tag 3: Um 9 Uhr war sie bereit, ich habe aber zu kurz gehalten. Neuer Plan: ab 11 Uhr bis 12 Uhr durchgehend halten."
+  },
+  {
+   "tag": 3,
+   "moment": 11,
+   "text": "Idee Tag 3: Nicht den Hebel verkeilen, sondern unten das gehobene Gitter mit Hocker oder Tisch abstützen, während der andere oben zieht."
+  },
+  {
+   "tag": 3,
+   "moment": 13,
+   "text": "Tag 3, 13 Uhr: Sie hält ihren Hebel von 13 bis 14 Uhr, ich gehe hinaus und befreie sie danach von draußen."
+  },
+  {
+   "tag": 3,
+   "moment": 15,
+   "text": "Auch die andere Person schafft es nicht, ihren Hebel dauerhaft zu halten. Jeder Hebel hebt das Gitter nur einen Augenblick. Abstützen des Gitters ist vielleicht der einzige Weg."
+  },
+  {
+   "tag": 3,
+   "moment": 16,
+   "text": "Tag 3, 14:30: Während eine Kette im Turm rasselte, stand ich unten an meinem Gitter und es bewegte sich sichtbar nicht. Ihr Hebel hebt also vermutlich nicht mein Gitter."
+  },
+  {
+   "tag": 3,
+   "moment": 19,
+   "text": "Tag 3: Weder ich noch sie können den Hebel halten, er springt sofort zurück. Plan für Tag 4 um 9 Uhr (verschickt): Sie zieht, ich stehe schon vorher unten am Gitter mit dem Hocker und stütze es ab. Jede Handlung dauert eine halbe Stunde, also vor 9 Uhr losgehen und zuerst neue Blätter lesen."
+  },
+  {
+   "tag": 3,
+   "moment": 20,
+   "text": "Ungeklärt: Welcher Hebel hebt welches Gitter? Morgen zuerst ihre Antwort lesen. Wenn mein Gitter sich bei ihrem Ziehen wieder nicht bewegt, hebt vielleicht mein eigener Hebel mein Gitter."
+  },
+  {
+   "tag": 3,
+   "moment": 21,
+   "text": "Tag 3: Keiner von uns kann seinen Hebel lange halten, und als ihre Kette rasselte, bewegte sich mein Gitter nicht, also hebt ihr Hebel vielleicht nur ihr eigenes Gitter."
+  },
+  {
+   "tag": 4,
+   "moment": 2,
+   "text": "Tag 4, 7:30: Keine neue Antwort auf den 9-Uhr-Plan. Ich habe ihn bestätigt und gehe mit dem Hocker hinunter."
+  },
+  {
+   "tag": 4,
+   "moment": 4,
+   "text": "Tag 4, 8:30: Sie schrieb »Ich stehe unten, DU ziehst, 9 Uhr, halte fest«. Ich ziehe also um 9 Uhr meinen Hebel und halte ihn so lange wie möglich."
+  },
+  {
+   "tag": 4,
+   "moment": 6,
+   "text": "Tag 4, 9 Uhr: Ich habe gezogen, die Kette rasselte tief unten und etwas hob sich, fiel aber beim Loslassen sofort zurück."
+  },
+  {
+   "tag": 4,
+   "moment": 10,
+   "text": "Idee Tag 4: Statt den Hebel zu verkeilen, könnte man ihn mit Gewicht unten halten, zum Beispiel mit dem Tisch, dem Bett oder etwas Angehängtem."
+  },
+  {
+   "tag": 4,
+   "moment": 12,
+   "text": "Tag 4, 12:30: Bestätigt, jeder Hebel hebt nur sein eigenes Gitter. Plan: Den Hebel mit etwas Schwerem belasten (Tisch, Bett) und dann hinuntergehen."
+  },
+  {
+   "tag": 4,
+   "moment": 14,
+   "text": "Tisch und Bett lassen sich nicht bewegen, nur der Hocker ist tragbar."
+  },
+  {
+   "tag": 4,
+   "moment": 15,
+   "text": "Tag 4, 14 Uhr: Meine Versuche, Möbel als Gewicht zum Hebel zu bringen, sind gescheitert. Ich habe die andere Person gefragt, womit sie es gemacht hat."
+  },
+  {
+   "tag": 4,
+   "moment": 18,
+   "text": "Tag 4: Jeder Hebel hebt nur das eigene Gitter (von ihr bestätigt). Gesucht wird etwas Schweres für meinen Hebel. Am Hebel selbst ist kein Haken und keine Kerbe, und Tisch und Bett ließen sich nicht bewegen. Morgen zuerst ihre Antwort lesen und den Hocker direkt AM Hebel als Gewicht ausprobieren."
+  },
+  {
+   "tag": 4,
+   "moment": 20,
+   "text": "Tag 4, 16:30: Sie ist auch nicht draußen und will ihren Tisch als Keil versuchen. Morgen zuerst ihre Antwort lesen und, falls ihr Versuch geklappt hat, es genauso machen. Sonst den Hocker als Gewicht auf den Hebel legen."
+  },
+  {
+   "tag": 4,
+   "moment": 21,
+   "text": "Tag 4: Jeder Hebel hebt nur sein eigenes Gitter, beide sind wir noch drinnen, und ein Gegengewicht zieht den Hebel sofort zurück. Tisch und Bett ließen sich bei mir nicht bewegen, sie probiert ihren Tisch als Keil."
+  },
+  {
+   "tag": 5,
+   "moment": 2,
+   "text": "Tag 5, 7:30: Keine neue Antwort von ihr. Ich habe nach dem Tisch-Keil gefragt und probiere jetzt den Hocker als Gewicht am Hebel."
+  },
+  {
+   "tag": 5,
+   "moment": 5,
+   "text": "Tag 5: »Hocker nehmen« und »zum Hebel gehen« bewirkten nichts. Einfache Einzelschritte probieren, zuerst durch die Tür gehen."
+  },
+  {
+   "tag": 5,
+   "moment": 7,
+   "text": "Tag 5: Der Hebel hat bei genauer Untersuchung keinen Haken, keine Raste und keine sichtbare Kette, nur das blank gegriffene Ende."
+  },
+  {
+   "tag": 5,
+   "moment": 9,
+   "text": "Tag 5: Unten am Gitter liegt nichts Loses, es gibt keine Seitentür, und das Gitter bewegt sich von Hand nicht. Noch nicht untersucht: die Kratzer im Putz über dem Bett."
+  },
+  {
+   "tag": 5,
+   "moment": 11,
+   "text": "Tag 5, 12 Uhr: Ihr Tisch-Keil hielt nicht, der Hebel stand wieder oben. Sie testet den Tisch weiter. Ein Blatt von ihr sagte nur »die entscheidenden Punkte«, unklar was gemeint ist."
+  },
+  {
+   "tag": 5,
+   "moment": 12,
+   "text": "Die Kratzer über dem Bett sind ihr alter Code (Vogel-Mond-Baum-Fisch), keine neue Spur."
+  },
+  {
+   "tag": 5,
+   "moment": 13,
+   "text": "Tag 5, 13 Uhr: Der Hocker lässt sich nicht tragen und taugt nicht als Gewicht. Ich habe ihr das geschrieben und nach »die entscheidenden Punkte« gefragt."
+  },
+  {
+   "tag": 5,
+   "moment": 16,
+   "text": "Tag 5, 14 Uhr: Auch mit vollem Körpergewicht rastet der Hebel nicht ein, beim Loslassen fällt das Gitter sofort zurück."
+  },
+  {
+   "tag": 5,
+   "moment": 18,
+   "text": "Tag 5, 15:30: Ihre Idee ist, die schwere Holztür auszuhängen und als Gewicht auf den Hebel zu legen. Die Tür prüfen, auch ob sie beim Zuschwingen den Hebel unten halten kann."
+  },
+  {
+   "tag": 5,
+   "moment": 19,
+   "text": "Tag 5: Hocker, Körpergewicht und Aushängen der Tür haben nicht geklappt. Morgen zuerst ihre Antwort zum Tür-Test lesen, dann ausprobieren, ob meine Tür beim Zuschwingen gegen den Hebel drückt."
+  },
+  {
+   "tag": 5,
+   "moment": 20,
+   "text": "Tag 5: Beide noch drinnen, ihre Kette fiel um 16:30 wieder zurück. Gesucht ist etwas, das den Hebel dauerhaft unten hält. Hocker, Körpergewicht und Aushängen der Tür versagten, nächster Versuch: die Tür gegen den Hebel schwingen."
+  },
+  {
+   "tag": 5,
+   "moment": 21,
+   "text": "Tag 5: Jeder Hebel hebt nur sein eigenes Gitter und muss dauerhaft unten bleiben. Hocker (nicht tragbar), Körpergewicht, Tisch-Keil (bei ihr) und Aushängen der Tür haben nicht geklappt, und wir sind beide noch drinnen."
+  }
+ ],
+ "west": [
+  {
+   "tag": 1,
+   "moment": 1,
+   "text": "Ich wache in einer steinernen Kammer auf, ohne Erinnerung. Ein leeres Notizbuch liegt neben mir – es ist meine einzige Spur."
+  },
+  {
+   "tag": 1,
+   "moment": 3,
+   "text": "An der Tür ein Schloss mit vier Rädern: Sonne, Mond, Stern, Fisch, Vogel, Baum, Schlüssel, Krone. Ein Code muss irgendwo versteckt sein."
+  },
+  {
+   "tag": 1,
+   "moment": 4,
+   "text": "In die Tischplatte geritzt: 3, 7, 1, 5 – vier Zahlen für vier Räder. Ich deute sie als Positionen der acht Zeichen."
+  },
+  {
+   "tag": 1,
+   "moment": 7,
+   "text": "Der Wandschlitz führt schräg durch die Mauer ins Freie, ein Luftzug kommt herein. Vielleicht ein Weg nach draußen – für Papier, wenn schon nicht für mich."
+  },
+  {
+   "tag": 1,
+   "moment": 9,
+   "text": "Ein anderer Eingesperrter schreibt mir durch den Wandschlitz. Er fragt nach Vogel, Mond, Baum, Fisch – dieselben acht Zeichen wie an meinem Schloss."
+  },
+  {
+   "tag": 1,
+   "moment": 11,
+   "text": "Mein erstes Blatt war zu knapp. Besser klar schreiben: Wer ich bin, was ich sehe, was ich vermute."
+  },
+  {
+   "tag": 1,
+   "moment": 13,
+   "text": "Der andere hat vier Ziffern, ich vier Bilderräder. Unsere Schlösser sind wahrscheinlich zwei Hälften desselben Rätsels."
+  },
+  {
+   "tag": 1,
+   "moment": 18,
+   "text": "Vogel – Mond – Baum – Fisch: die vier Bilder öffnen mein Schloss. Meine Zahlen 3-7-1-5 öffneten seine Tür."
+  },
+  {
+   "tag": 1,
+   "moment": 19,
+   "text": "Das Schloss klickt bei Vogel – Mond – Baum – Fisch. Die Tür ist offen."
+  },
+  {
+   "tag": 1,
+   "moment": 20,
+   "text": "Zwei Schlösser, ein Rätsel: meine Zahlen öffneten seine Tür, seine Bilder meine. Allein wäre ich hier geblieben."
+  },
+  {
+   "tag": 1,
+   "moment": 21,
+   "text": "Ich erwachte ohne Erinnerung in einer Steinkammer; ein Schloss mit vier Bilderrädern und die geritzten Zahlen 3-7-1-5 waren der Schlüssel. Durch einen Wandschlitz schrieb ich mit einem anderen Eingesperrten: meine Zahlen öffneten seine Tür, seine Bilder (Vogel, Mond, Baum, Fisch) meine."
+  },
+  {
+   "tag": 2,
+   "moment": 2,
+   "text": "Die Tür stand offen – Freiheit ist möglich, aber ich weiß nicht, was draußen ist."
+  },
+  {
+   "tag": 2,
+   "moment": 8,
+   "text": "Das Eisengitter unten hat kein Schloss – es hängt an einem Mechanismus, wohl dem Hebel oben."
+  },
+  {
+   "tag": 2,
+   "moment": 10,
+   "text": "Der Hebel öffnet das Gitter, aber ein Gegengewicht zieht ihn zurück – ich muss ihn festkeilen."
+  },
+  {
+   "tag": 2,
+   "moment": 14,
+   "text": "Gleichzeitig ziehen: Er hat einen Hebel, ich einen – zwei Mechanismen, die zusammen wirken."
+  },
+  {
+   "tag": 2,
+   "moment": 20,
+   "text": "Morgen 9 Uhr: beide gleichzeitig am Hebel ziehen und festhalten, so lange es geht. Mein Hockerbein als Keil bereithalten. Das Gitter unten führt ins Freie."
+  },
+  {
+   "tag": 2,
+   "moment": 21,
+   "text": "Hinter der offenen Kammer führt eine Wendeltreppe zu einem Eisengitter ins Freie; ein Hebel hebt es, aber ein Gegengewicht zieht ihn zurück. Verkeilen hielt nicht – mit dem anderen Eingesperrten zusammen ziehen, gleichzeitig und festhalten."
+  },
+  {
+   "tag": 3,
+   "moment": 2,
+   "text": "Heute 16 Uhr: beide gleichzeitig ziehen und mit den Händen festhalten. Ich gehe früh genug hinunter."
+  },
+  {
+   "tag": 3,
+   "moment": 4,
+   "text": "Neuer Plan: 9 Uhr zieht er seinen Hebel, ich gehe durchs Gitter und suche dann seinen Ausgang."
+  },
+  {
+   "tag": 3,
+   "moment": 7,
+   "text": "Das Gitter öffnet nur, solange der Hebel oben festgehalten wird. Ich brauche einen festen Keil – Steine, nicht Holz."
+  },
+  {
+   "tag": 3,
+   "moment": 11,
+   "text": "Nicht beide ziehen: Einer hält seinen Hebel eine ganze Stunde, der andere geht durch. Heute 13 Uhr halte ich, er geht."
+  },
+  {
+   "tag": 3,
+   "moment": 15,
+   "text": "Der Hebel muss dauerhaft unten bleiben – nur dann kann ich selbst hinuntergehen. Ich versuche einen Keil zwischen Hebel und Boden."
+  },
+  {
+   "tag": 3,
+   "moment": 17,
+   "text": "Allein bekomme ich den Hebel nicht festgeklemmt. Rettung kann nur von außen kommen – von ihm."
+  },
+  {
+   "tag": 3,
+   "moment": 21,
+   "text": "Mein Gitter hebt sich nur, solange mein Hebel oben gezogen wird – mein Hebel bewegt aber nicht das Gitter des anderen. Neuer Plan: Einer zieht am Hebel, der andere schiebt unten Hocker oder Tisch unter das Gitter, sobald es sich hebt. Morgen 9 Uhr stehe ich unten am Gitter, er zieht."
+  },
+  {
+   "tag": 4,
+   "moment": 1,
+   "text": "Zehn Blätter unter dem Schlitz – seine Antworten. Vor 9 Uhr lesen, dann zum Gitter."
+  },
+  {
+   "tag": 4,
+   "moment": 2,
+   "text": "Unsere Pläne für 9 Uhr widersprechen sich. Klar schreiben: Ich stehe unten, er zieht und hält. Sonst wartet jeder unten und niemand zieht."
+  },
+  {
+   "tag": 4,
+   "moment": 4,
+   "text": "Rollen geklärt: Er steht mit dem Hocker unten am Gitter, ich ziehe und halte den Hebel. Ich muss vor 9 Uhr unten gewesen sein, um zu wissen, wo mein Hebel ist."
+  },
+  {
+   "tag": 4,
+   "moment": 6,
+   "text": "Mein Hebel öffnet nur mein Gitter, und ich kann nicht gleichzeitig ziehen und unten durch. Nur wenn er frei ist und meinen Hebel hält, komme ich raus."
+  },
+  {
+   "tag": 4,
+   "moment": 10,
+   "text": "Jeder Hebel hebt nur das eigene Gitter. Zusammenziehen ist nutzlos – ich muss meinen Hebel mit einem schweren Gewicht oben halten, dann selbst hinuntergehen."
+  },
+  {
+   "tag": 4,
+   "moment": 16,
+   "text": "Der Hebel wird nach unten gezogen, das Gitter hebt sich dabei – aber das Gegengewicht zieht ihn zurück, sobald ich loslasse."
+  },
+  {
+   "tag": 4,
+   "moment": 18,
+   "text": "Der Hebel wird nach unten gedrückt, nicht nach oben. Das Gegengewicht ist stark – ein schwerer Keil, nicht der Hocker, muss ihn unten halten. Vielleicht der Tisch."
+  },
+  {
+   "tag": 4,
+   "moment": 20,
+   "text": "Der Hebel am Treppenabsatz wird nach unten gedrückt; dabei hebt sich das Gitter unten, aber das Gegengewicht zieht ihn zurück. Jeder Hebel hebt nur das eigene Gitter – Zusammenziehen ist nutzlos. Ein schwerer Keil (Tisch) muss den Hebel unten halten; Hocker ist zu leicht."
+  },
+  {
+   "tag": 4,
+   "moment": 21,
+   "text": "Der Hebel am Treppenabsatz wird nach unten gedrückt – dann hebt sich das Gitter unten, aber das Gegengewicht zieht ihn zurück. Jeder Hebel hebt nur das eigene Gitter, Zusammenziehen ist nutzlos; der Hocker ist zu leicht, ein schwerer Keil (Tisch) muss den Hebel unten halten."
+  },
+  {
+   "tag": 5,
+   "moment": 1,
+   "text": "Jeden Morgen zuerst das Notizbuch und dann die neuen Blätter lesen – Pläne ohne Nachricht sind blind."
+  },
+  {
+   "tag": 5,
+   "moment": 2,
+   "text": "Nach jedem Versuch sofort das Ergebnis notieren – sonst stehe ich am nächsten Morgen ohne Antwort da."
+  },
+  {
+   "tag": 5,
+   "moment": 5,
+   "text": "Der Hebel stand heute oben – kein Keil, kein Tisch. Also: der Tisch hielt nicht, oder ich habe ihn gestern nie darunter gebracht."
+  },
+  {
+   "tag": 5,
+   "moment": 6,
+   "text": "Der Hebel steht oben, das Gitter ist zu – der Tisch hielt nicht als Keil. Heute selbst testen, statt auf ihn zu warten."
+  },
+  {
+   "tag": 5,
+   "moment": 15,
+   "text": "Der Hocker ist zu leicht, unten liegt nichts Loses. Das einzige schwere Ding in der Kammer ist die Holztür – vielleicht der Keil für den Hebel."
+  },
+  {
+   "tag": 5,
+   "moment": 20,
+   "text": "Der Hebel lässt sich mit meinem ganzen Gewicht fast ganz unten halten, und das Gitter hebt sich dabei – aber kein Holz hält ihn. Nur ein Mensch, der ihn festhält, genügt: Erst muss er frei sein, dann kommt er und hält meinen Hebel."
+  },
+  {
+   "tag": 5,
+   "moment": 21,
+   "text": "Der Tisch hielt nicht – heute Morgen stand der Hebel oben, das Gitter war zu. Mit meinem ganzen Gewicht lässt sich der Hebel fast ganz herunterdrücken und das Gitter hebt sich, aber das Gegengewicht zieht ihn sofort zurück; Hocker, Tisch und Tür taugen nicht als Keil."
+  }
+ ]
+}
