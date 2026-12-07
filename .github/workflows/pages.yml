@@ -28,7 +28,7 @@ jobs:
       - name: Seite zusammenstellen
         run: |
           mkdir _site
-          cp -r index.html viewer runs laender post turm _site/
+          cp -r index.html viewer runs laender post turm markt _site/
 
       - uses: actions/configure-pages@v5
 
