@@ -1,0 +1,466 @@
+{
+ "ost": [
+  {
+   "tag": 1,
+   "moment": 1,
+   "text": "Tag 1: Ich bin in einer runden Steinkammer aufgewacht, ohne Erinnerung. Um 7 Uhr schlägt über mir eine Glocke."
+  },
+  {
+   "tag": 1,
+   "moment": 2,
+   "text": "Über dem Bett sind vier Bilder eingeritzt, von links nach rechts: Vogel, Mond, Baum, Fisch. Vielleicht ein Code?"
+  },
+  {
+   "tag": 1,
+   "moment": 4,
+   "text": "Die Tür hat ein Zahlenschloss mit vier Rädern (0–9). Die vier Bilder über dem Bett gehören wahrscheinlich zum Code."
+  },
+  {
+   "tag": 1,
+   "moment": 5,
+   "text": "Neben dem Tisch ist ein flacher Schlitz in der Wand, durch den Luft zieht. Vielleicht passt ein Blatt Papier hindurch."
+  },
+  {
+   "tag": 1,
+   "moment": 8,
+   "text": "Durch den Schlitz kann ich Blätter mit Nachrichten schieben. Um 10 Uhr habe ich eine Frage hindurchgeschickt."
+  },
+  {
+   "tag": 1,
+   "moment": 10,
+   "text": "Code 5-4-4-5 (Buchstaben zählen) ist falsch. Auf der anderen Seite des Schlitzes ist jemand, der antwortet."
+  },
+  {
+   "tag": 1,
+   "moment": 11,
+   "text": "Hinter dem Schlitz ist ein anderer Gefangener, der auch nichts über die Zeichen weiß. Wir sollten unsere Hinweise austauschen."
+  },
+  {
+   "tag": 1,
+   "moment": 14,
+   "text": "Die Kammer gründlich abgesucht: Außer den vier Bildern, dem Zahlenschloss und dem Schlitz gibt es keine Hinweise."
+  },
+  {
+   "tag": 1,
+   "moment": 16,
+   "text": "Der Nachbar hat keine Zeichen, nur einen eisernen Kasten ohne sichtbares Schloss. Vielleicht liegt die Lösung in seinem Raum oder Ausblick."
+  },
+  {
+   "tag": 1,
+   "moment": 18,
+   "text": "Wichtig: Meine Bilder (Vogel-Mond-Baum-Fisch) sind der Code für das Bilderschloss meines Nachbarn. Mein Zifferncode ist wohl in seiner Kammer versteckt. Wir helfen einander."
+  },
+  {
+   "tag": 1,
+   "moment": 20,
+   "text": "CODE für meine Tür: 5-2-6-4 (Sonne1, Mond2, Stern3, Fisch4, Vogel5, Baum6, Schlüssel7, Krone8). Der Nachbar hinter dem Schlitz ist mein Verbündeter, schreib ihm!"
+  },
+  {
+   "tag": 1,
+   "moment": 21,
+   "text": "Ich bin eingesperrt, die Tür hat ein Zifferschloss mit 4 Rädern. Falsch waren 5445 und 5264. Der Nachbar hinter dem Schlitz (Blätter durchschieben!) hat ein Bilderschloss, für das meine Wandbilder Vogel-Mond-Baum-Fisch sein Code sein dürften."
+  },
+  {
+   "tag": 2,
+   "moment": 2,
+   "text": "Tag 2: Ich habe den Nachbarn gebeten, sein Bilderschloss auf Vogel-Mond-Baum-Fisch zu stellen und mir alle Zahlen und Hinweise aus seiner Kammer zu nennen."
+  },
+  {
+   "tag": 2,
+   "moment": 8,
+   "text": "Tag 2, 10 Uhr: Vogel-Mond-Baum-Fisch hat die Tür des Nachbarn geöffnet! Er ist frei und sucht nach meinen 4 Ziffern."
+  },
+  {
+   "tag": 2,
+   "moment": 17,
+   "text": "STAND Tag 2: Der Nachbar ist frei (sein Code war Vogel-Mond-Baum-Fisch). 5445 und 5264 sind NICHT mein Code. Er sucht meine Ziffern. Lies zuerst die Blätter unterm Schlitz und warte auf seine Antwort, er antwortet langsam."
+  },
+  {
+   "tag": 2,
+   "moment": 19,
+   "text": "Die Blätter liegen auf dem Tisch, das neueste obenauf. Neue Antworten landen auf dem Boden unter dem Schlitz."
+  },
+  {
+   "tag": 2,
+   "moment": 20,
+   "text": "Um 16:30 kam ein neues Blatt vom Nachbarn, vielleicht mit meinem Code. Lies es morgen zuerst und probier die Ziffern am Schloss aus!"
+  },
+  {
+   "tag": 2,
+   "moment": 21,
+   "text": "Der Nachbar ist frei, findet aber keine Ziffern für mich. Sein Hebel hebt unten ein Gitter zum Ausgang und schnappt beim Loslassen zurück, also muss einer halten, während der andere hinausgeht: Wir brauchen einander."
+  },
+  {
+   "tag": 3,
+   "moment": 2,
+   "text": "Tag 3, 7:30: Ich habe dem Nachbarn beschrieben, wo mein Schlitz und meine Tür sind. Er soll meine Tür von außen suchen, ich klopfe dagegen."
+  },
+  {
+   "tag": 3,
+   "moment": 5,
+   "text": "Der eiserne Kasten an meiner Tür IST das Ziffernschloss (4 Räder 0–9), keine weiteren Hinweise darauf."
+  },
+  {
+   "tag": 3,
+   "moment": 11,
+   "text": "Falsch sind auch: 4625. Bisher falsch: 5445, 5264, 4625."
+  },
+  {
+   "tag": 3,
+   "moment": 13,
+   "text": "Nachbar kommt NICHT zu meiner Tür (kein Weg). Er steht auf einem Treppenabsatz mit Hebel. Mein Code muss anders gefunden werden."
+  },
+  {
+   "tag": 3,
+   "moment": 14,
+   "text": "Durch den Schlitz kann man nicht hindurchsehen. Ich habe den Nachbarn gebeten, Hebel, Gitterstäbe, Stufen und seinen Bilderkasten auf Ziffern zu prüfen."
+  },
+  {
+   "tag": 3,
+   "moment": 17,
+   "text": "STAND Tag 3: Noch kein Code. Falsch: 5445, 5264, 4625. Nachbar sucht bei sich (Hebel, Gitter, Stufen, Bilderkasten). Neue Blätter fallen auf den Boden unter den Schlitz; die gelesenen liegen auf dem Tisch."
+  },
+  {
+   "tag": 3,
+   "moment": 19,
+   "text": "Für Tag 4: Zuerst neue Blätter unterm Schlitz lesen (alles über 7 ist neu). Idee: Der Hebel braucht einen Halter, vielleicht kann der Nachbar so lange nichts tun, bis ich frei bin. Frag ihn nach jeder Zahl, die er sieht."
+  },
+  {
+   "tag": 3,
+   "moment": 20,
+   "text": "Tag 3 Ende: Kein neues Blatt. Morgen zuerst den Boden unter dem Schlitz prüfen und dem Nachbarn weiter schreiben, wir kommen nur gemeinsam hinaus."
+  },
+  {
+   "tag": 3,
+   "moment": 21,
+   "text": "Tag 3: Noch kein Code. Falsch sind 5445, 5264 und 4625. Der Nachbar kann nicht zu meiner Tür und sucht bei sich nach Zahlen (Hebel, Gitter, Stufen, Bilderkasten); der Hebel braucht einen Halter, also kommen wir nur gemeinsam hinaus."
+  },
+  {
+   "tag": 4,
+   "moment": 6,
+   "text": "Tag 4: Falsch ist auch 4153 (Bilder ab 0 gezählt). Bisher falsch: 5445, 5264, 4625, 4153. Fenster zeigt nur graues Meer, nichts zu zählen."
+  },
+  {
+   "tag": 4,
+   "moment": 9,
+   "text": "Tag 4: Der Nachbar hat Striche in seiner Tischplatte gefunden: 3,7,1,5, das ist wohl mein Code. Probieren: 3-7-1-5."
+  },
+  {
+   "tag": 4,
+   "moment": 11,
+   "text": "Tag 4, 11:30: FREI! Mein Code war 3-7-1-5 (Striche auf dem Tisch des Nachbarn). Die Tür führt zu einem Treppenabsatz. Jetzt mit dem Nachbarn zum Gitter: Einer hält den Hebel, der andere geht durch."
+  },
+  {
+   "tag": 4,
+   "moment": 16,
+   "text": "Vor meiner Tür: Treppenabsatz mit Fackel, Hebel und Wendeltreppe nach unten. Der Hebel hebt unten ein Gitter, schnellt aber zurück; den Hocker als Keil zu verwenden, hat nicht funktioniert."
+  },
+  {
+   "tag": 4,
+   "moment": 17,
+   "text": "Unten an meiner Wendeltreppe ist ein Eisengitter, dahinter Gras und Himmel. Der Nachbar war nicht dort. Vielleicht hebt SEIN Hebel MEIN Gitter und umgekehrt?"
+  },
+  {
+   "tag": 4,
+   "moment": 18,
+   "text": "STAND Tag 4: Ich bin FREI (Code 3715). Ich habe eigenen Hebel, eigene Treppe und eigenes Gitter, also hat der Nachbar wohl einen eigenen Turm. Allein komme ich nicht hinaus, Verkeilen geht nicht."
+  },
+  {
+   "tag": 4,
+   "moment": 19,
+   "text": "Um 16 Uhr rasselte eine Kette im Turm, vielleicht der Hebel des Nachbarn. Plan: Um 10 Uhr stehe ich unten am Gitter, der Nachbar hält seinen Hebel. Morgen zuerst seine Antwort lesen!"
+  },
+  {
+   "tag": 4,
+   "moment": 20,
+   "text": "ENDE Tag 4: Meine Tür ist offen (3715). Vor ihr Absatz mit Hebel, unten Gitter ins Freie. Plan: 10 Uhr unten am Gitter warten, während der Nachbar seinen Hebel hält; wenn ich draußen bin, den Nachbarn NICHT zurücklassen, sondern ihm von außen helfen."
+  },
+  {
+   "tag": 4,
+   "moment": 21,
+   "text": "Tag 4: Ich bin FREI, mein Türcode war 3-7-1-5. Er kam vom Nachbarn, der die Zahlen auf seinem Tisch fand. Vor meiner Tür liegt ein Absatz mit einem Hebel, der unten ein Gitter ins Freie hebt, aber zurückschnappt (der Hocker als Keil hilft nicht); der Nachbar hat wohl einen eigenen Turm."
+  },
+  {
+   "tag": 5,
+   "moment": 2,
+   "text": "Tag 5, 7:30: Dem Nachbarn geschrieben: 10 Uhr hält er seinen Hebel, ich warte unten am Gitter. Um 11 Uhr halte ich meinen Hebel für ihn, falls es nicht klappt."
+  },
+  {
+   "tag": 5,
+   "moment": 4,
+   "text": "Tag 5, 8:30: Nachbar ist EINVERSTANDEN, er hält um 10 Uhr seinen Hebel. Wenn ich draußen bin, muss ich von außen einen Weg zu seinem Hebel bzw. Turm finden, um ihn zu befreien."
+  },
+  {
+   "tag": 5,
+   "moment": 8,
+   "text": "Tag 5, 10:30: Als der Nachbar um 10 Uhr seinen Hebel hielt, rasselte eine Kette, aber MEIN Gitter blieb zu. Sein Hebel hebt also nicht mein Gitter."
+  },
+  {
+   "tag": 5,
+   "moment": 10,
+   "text": "Tag 5, 11:30: Mein Hebel hebt tief unten etwas (wohl mein eigenes Gitter), aber er schnellt zurück (Gegengewicht). Idee: den Hebel mit etwas Schwerem oder einem Seil festbinden."
+  },
+  {
+   "tag": 5,
+   "moment": 15,
+   "text": "Tag 5, 14 Uhr: Testplan: 15 Uhr zieht der Nachbar, ich schaue an meinem Gitter. 16 Uhr ziehe ich, er schaut an seinem Gitter (und geht hinaus, falls es offen ist). Idee: Wolldecke als Seil, um einen Hebel festzubinden."
+  },
+  {
+   "tag": 5,
+   "moment": 18,
+   "text": "Tag 5, 15:30: Bestätigt: Wenn der Nachbar zieht, rasselt eine Kette, aber MEIN Gitter bleibt zu. Sein Hebel hebt NICHT mein Gitter."
+  },
+  {
+   "tag": 5,
+   "moment": 19,
+   "text": "ENDE Tag 5: Sein Hebel hebt NICHT mein Gitter (zweimal geprüft). Um 16 Uhr habe ich meinen Hebel gehalten, damit er unten bei sich schaut. Morgen zuerst sein Blatt lesen: Hat sich sein Gitter gehoben? Idee: Wolldecke als Seil, um den Hebel festzubinden."
+  },
+  {
+   "tag": 5,
+   "moment": 20,
+   "text": "Tag 5: Hypothese: Jeder Hebel hebt das EIGENE Gitter (Nachbar sieht es nicht, weil er oben hält). Plan für morgen: Mit Wolldecke oder Seil den Hebel festbinden ODER herausfinden, ob mein Hebel sein Gitter hebt; zuerst sein neues Blatt lesen."
+  },
+  {
+   "tag": 5,
+   "moment": 21,
+   "text": "STAND Tag 5: Ich bin frei bis zum Treppenabsatz, aber MEIN Gitter hebt sich nicht, wenn der Nachbar seinen Hebel zieht (zweimal geprüft); mein eigener Hebel hebt wohl mein eigenes Gitter, schnellt aber zurück."
+  }
+ ],
+ "west": [
+  {
+   "tag": 1,
+   "moment": 1,
+   "text": "Ich erwache ohne Erinnerung in einer runden Steinkammer. Eine Glocke schlug sieben Mal."
+  },
+  {
+   "tag": 1,
+   "moment": 3,
+   "text": "An der Tür sitzt ein eiserner Kasten. Ich weiß noch nicht, ob Schloss oder Fach."
+  },
+  {
+   "tag": 1,
+   "moment": 5,
+   "text": "Die Tür ist verschlossen und bewegt sich nicht. Es gibt einen Schlitz in der Wand."
+  },
+  {
+   "tag": 1,
+   "moment": 6,
+   "text": "Der Wandschlitz führt schräg durch die Mauer, nur Luft kommt hindurch. Vielleicht ein Durchlass."
+  },
+  {
+   "tag": 1,
+   "moment": 8,
+   "text": "Durch den Wandschlitz kam ein gefaltetes Blatt. Jemand weiß, dass ich hier bin."
+  },
+  {
+   "tag": 1,
+   "moment": 9,
+   "text": "Antwort kam: Jemand anders ist eingesperrt und fragt nach Vogel, Mond, Baum und Fisch. Ich soll nach diesen Zeichen suchen."
+  },
+  {
+   "tag": 1,
+   "moment": 11,
+   "text": "Die Wände sind glatt, nur der eine Schlitz. Das Fenster zum Wald habe ich noch nicht geprüft."
+  },
+  {
+   "tag": 1,
+   "moment": 13,
+   "text": "Andere Zelle: Vogel, Mond, Baum, Fisch über dem Bett, 4-Räder-Zahlenschloss an der Tür."
+  },
+  {
+   "tag": 1,
+   "moment": 15,
+   "text": "Der Kasten an meiner Tür verdient eine zweite, genaue Prüfung."
+  },
+  {
+   "tag": 1,
+   "moment": 16,
+   "text": "Mein Schloss: 4 Räder, je 8 Bilder: Sonne, Mond, Stern, Fisch, Vogel, Baum, Schlüssel, Krone."
+  },
+  {
+   "tag": 1,
+   "moment": 18,
+   "text": "Bildreihenfolge meines Schlosses: Sonne1, Mond2, Stern3, Fisch4, Vogel5, Baum6, Schlüssel7, Krone8."
+  },
+  {
+   "tag": 1,
+   "moment": 20,
+   "text": "Andere Zelle: Schloss mit Ziffern 0-9, Code ist Vogel-Mond-Baum-Fisch = 5-2-6-4 (Bildreihenfolge Sonne,Mond,Stern,Fisch,Vogel,Baum,Schlüssel,Krone). Mein Schloss hat dieselben 8 Bilder, steht auf Sonne-Sonne-Sonne-Sonne."
+  },
+  {
+   "tag": 1,
+   "moment": 21,
+   "text": "Ich bin in einer Steinkammer eingesperrt, Tür mit 4-Räder-Bilderschloss (Sonne,Mond,Stern,Fisch,Vogel,Baum,Schlüssel,Krone), steht auf Sonne-Sonne-Sonne-Sonne. Durch einen Wandschlitz schreibe ich mit einem Mitgefangenen: Sein Zahlencode ist 5-2-6-4 (Vogel-Mond-Baum-Fisch)."
+  },
+  {
+   "tag": 2,
+   "moment": 4,
+   "text": "Der Andere: 5-2-6-4 ist bei ihm falsch. Ich muss bei mir vier Ziffern finden – am Kasten oder im Fensterblick."
+  },
+  {
+   "tag": 2,
+   "moment": 6,
+   "text": "Vogel-Mond-Baum-Fisch öffnet die Tür. Der Weg nach draußen ist frei."
+  },
+  {
+   "tag": 2,
+   "moment": 8,
+   "text": "Fenster: nur tiefer Wald, zu eng zum Hinaussteigen. Keine Zahlen zu sehen."
+  },
+  {
+   "tag": 2,
+   "moment": 12,
+   "text": "Der Kasten zeigt nur die vier Bilder, kein Fach, keine Ziffern."
+  },
+  {
+   "tag": 2,
+   "moment": 15,
+   "text": "Der Hebel hebt etwas unten, fällt aber zurück – braucht wohl ein Gewicht zum Festhalten."
+  },
+  {
+   "tag": 2,
+   "moment": 16,
+   "text": "Das Eisengitter öffnet sich nur, wenn der Hebel unten gehalten wird – einer allein kann nicht hindurch."
+  },
+  {
+   "tag": 2,
+   "moment": 19,
+   "text": "Keine Ziffern in meiner Kammer gefunden. Der Hebel hebt das Ausgangsgitter, muss aber gehalten werden."
+  },
+  {
+   "tag": 2,
+   "moment": 20,
+   "text": "Das Gitter am Treppenfuß öffnet nur der Hebel oben – er braucht jemanden, der ihn festhält. Ich habe in meiner Kammer keine Ziffern gefunden; suche am Treppenabsatz und unten weiter."
+  },
+  {
+   "tag": 2,
+   "moment": 21,
+   "text": "Vogel-Mond-Baum-Fisch öffnete mein Schloss, die Tür ist offen. Der Hebel am Treppenabsatz hebt unten das Ausgangsgitter, schnappt aber zurück – einer muss ihn halten, während der andere hinausgeht."
+  },
+  {
+   "tag": 3,
+   "moment": 1,
+   "text": "Sieben Blätter unter dem Schlitz – der Andere hat geschrieben, während ich schlief. Ich lese sie alle."
+  },
+  {
+   "tag": 3,
+   "moment": 4,
+   "text": "Sein Fenster zeigt das Meer, meines den Wald – seine Kammer liegt auf der anderen Seite, er klopft 6 Mal."
+  },
+  {
+   "tag": 3,
+   "moment": 7,
+   "text": "Unten am Treppenfuß ist nur das Gitter, keine Kammer. Suche oben am Absatz genauer nach einer zweiten Tür."
+  },
+  {
+   "tag": 3,
+   "moment": 8,
+   "text": "Der Hebel hebt unten das Gitter. Vielleicht ist seine Tür von außen zugänglich – ich suche mit der Fackel im Treppenhaus."
+  },
+  {
+   "tag": 3,
+   "moment": 9,
+   "text": "Nicht blind suchen – erst alle Beobachtungen mit dem Anderen tauschen. Der Hebel ist die einzige Mechanik hier."
+  },
+  {
+   "tag": 3,
+   "moment": 13,
+   "text": "Zählbare Dinge sind der Schlüssel: Treppenstufen, Gitterstäbe, Fackeln, Glockenschläge."
+  },
+  {
+   "tag": 3,
+   "moment": 16,
+   "text": "Das Ausgangsgitter hat elf Stäbe. Zwei Zahlen habe ich nun: Stufen und Stäbe – aber ich habe die Stufen nicht laut gezählt."
+  },
+  {
+   "tag": 3,
+   "moment": 18,
+   "text": "16 Stufen, 11 Gitterstäbe – vielleicht sind das die Ziffern für sein Schloss: 1-6-1-1?"
+  },
+  {
+   "tag": 3,
+   "moment": 20,
+   "text": "Tag 3: Frei, aber allein komme ich nicht hinaus – der Hebel braucht einen zweiten. Er sagt, sein Code sei bei mir versteckt, nicht in seinem Blickfeld. Stufen 16, Gitterstäbe 11, Hebel 1, Fackel 1."
+  },
+  {
+   "tag": 3,
+   "moment": 21,
+   "text": "Tag 3: Meine Tür ist offen, aber ich komme allein nicht hinaus – der Hebel oben hebt das Gitter unten und braucht einen, der ihn hält. Gezählt: 16 Stufen, 11 Gitterstäbe, 1 Hebel, 1 Fackel; keine Ziffern gefunden."
+  },
+  {
+   "tag": 4,
+   "moment": 1,
+   "text": "Zehn Blätter vom Anderen. Erst lesen, dann handeln – nicht wieder blind durchs Treppenhaus tasten."
+  },
+  {
+   "tag": 4,
+   "moment": 4,
+   "text": "Sein Code war mein Bilderkasten: Vogel-Mond-Baum-Fisch = 5-2-6-4. Mein Schloss hat sich beim Umstellen von selbst gedreht."
+  },
+  {
+   "tag": 4,
+   "moment": 5,
+   "text": "5-2-6-4 war schon falsch – nicht nochmal schicken. Prüfe die Kratzer auf der Tischplatte."
+  },
+  {
+   "tag": 4,
+   "moment": 6,
+   "text": "Der Code des Anderen: 3-7-1-5, als Strichgruppen in meine Tischplatte geritzt – 3, 7, 1, 5."
+  },
+  {
+   "tag": 4,
+   "moment": 9,
+   "text": "Durch den Schlitz kommen Zahlen anscheinend verdreht an – 3-7-1-5 wurde bei ihm zu 4153. Zahlen künftig in Worten schreiben."
+  },
+  {
+   "tag": 4,
+   "moment": 15,
+   "text": "3715 hat seine Tür geöffnet. Jetzt: zusammen zum Hebel und zum Gitter, er bringt einen Hocker zum Verkeilen."
+  },
+  {
+   "tag": 4,
+   "moment": 18,
+   "text": "Der Hebel allein lässt sich offenbar nicht mit dem Hocker verkeilen – er braucht weiterhin eine Hand. Also müssen wir beide gleichzeitig unten sein."
+  },
+  {
+   "tag": 4,
+   "moment": 19,
+   "text": "Der Hebel fällt nur zurück, wenn nichts ihn hält – ich habe den Hocker nun fest unter den tiefsten Punkt geklemmt. Falls das nicht hält, muss einer unten durchs Gitter und der andere oben den Hebel festhalten."
+  },
+  {
+   "tag": 4,
+   "moment": 20,
+   "text": "Der Hebel hält nicht – unten muss einer durchs Gitter, oben hält der andere. Ich habe die Nachricht noch nicht gelesen."
+  },
+  {
+   "tag": 4,
+   "moment": 21,
+   "text": "Der Code des Anderen war 3-7-1-5 (Strichgruppen in meiner Tischplatte); Zahlen in Worten durch den Schlitz schicken, sonst kommen sie verdreht an. Seine Tür ist offen, er sucht mich."
+  },
+  {
+   "tag": 5,
+   "moment": 4,
+   "text": "Er ist frei und kennt den Plan; um zehn halte ich den Hebel, um elf er für mich – falls meiner nichts tut."
+  },
+  {
+   "tag": 5,
+   "moment": 6,
+   "text": "Tag 5: Er ist frei. Um 10 halte ich den Hebel für ihn, um 11 er für mich."
+  },
+  {
+   "tag": 5,
+   "moment": 18,
+   "text": "Der Test läuft: Ich halte meinen Hebel, er schaut an seinem Gitter – und umgekehrt."
+  },
+  {
+   "tag": 5,
+   "moment": 20,
+   "text": "Tag 5: Das Gitter rührte sich nicht, als er um 16 Uhr zog – nur die Kette rasselte irgendwo im Turm. Der eiserne Kasten war nur das Türschloss. Vielleicht hebt der Hebel nicht das Gitter, sondern etwas anderes."
+  },
+  {
+   "tag": 5,
+   "moment": 21,
+   "text": "Tag 5: Er ist frei, unser Plan steht – Hebel für Hebel, Stunde für Stunde. Der Test um 16 Uhr zeigte: mein Gitter hebt sich nicht, nur die Kette rasselt irgendwo im Turm; das Gitter hat keine Klinke und lässt sich mit Händen nicht bewegen."
+  }
+ ]
+}
