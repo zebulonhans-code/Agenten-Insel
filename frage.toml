@@ -1,0 +1,30 @@
+# Turm-Frage – die beiden Turm-Gefangenen beantworten gemeinsam eine Frage.
+# Ein Manuskript wandert durch den Schlitz hin und her; wer es hat, überarbeitet es.
+# API-Schlüssel kommen aus Umgebungsvariablen (api_key_env), nie aus dieser Datei.
+
+[frage]
+text = "Wie kann die Physik axiomatisiert werden?"
+
+[simulation]
+zuege = 40                  # Obergrenze pro Start (abwechselnd; gleicher Lauf-Name = es geht weiter). Vorher hören sie nur auf, wenn beide die Lösung für fertig halten.
+notizbuch_max_zeichen = 6000
+manuskript_max_zeichen = 15000
+zettel_auf_dem_tisch = 8    # so viele der letzten Zettel sieht man auf dem Tisch
+
+# Der erste Agent fängt an.
+[[agent]]
+name = "Claude"
+anbieter = "anthropic"
+modell = "claude-opus-5-5"
+api_key_env = "ANTHROPIC_API_KEY"
+effort = "high"
+fallbacks = true
+max_tokens = 32000
+
+[[agent]]
+name = "DeepSeek"
+anbieter = "openai_kompatibel"
+modell = "deepseek-flash"      # dieselben Modelle wie im Turm; stärker: "deepseek-v4-pro"
+base_url = "https://api.deepseek.com"
+api_key_env = "DEEPSEEK_API_KEY"
+timeout = 600

@@ -1,0 +1,67 @@
+# Startet die Turm-Frage auf GitHub – bedienbar vom Handy aus:
+# Repository > Actions > "Turm-Frage starten" > "Run workflow".
+# Braucht die Secrets ANTHROPIC_API_KEY und DEEPSEEK_API_KEY.
+# Läuft getrennt von den anderen Experimenten: eigener Ordner frage/, eigene Läufe.
+name: Turm-Frage starten
+
+on:
+  workflow_dispatch:
+    inputs:
+      zuege:
+        description: "Höchstens wie viele Züge (abwechselnd)?"
+        default: "40"
+      lauf:
+        description: "Name des Laufs (gleicher Name = es geht weiter)"
+        default: "physik"
+
+permissions:
+  contents: write
+  actions: write   # um danach "Viewer veröffentlichen" anzustoßen
+
+concurrency:
+  group: frage
+  cancel-in-progress: false
+
+jobs:
+  frage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Abhängigkeiten installieren
+        run: pip install -r requirements.txt
+
+      - name: Gemeinsam nachdenken
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          LAUF_EINGABE: ${{ inputs.lauf }}
+          ZUEGE_EINGABE: ${{ inputs.zuege }}
+        run: |
+          LAUF=$(printf '%s' "$LAUF_EINGABE" | tr -cd 'a-zA-Z0-9_-')
+          ZUEGE=$(printf '%s' "$ZUEGE_EINGABE" | tr -cd '0-9')
+          LAUF=${LAUF:-physik}; ZUEGE=${ZUEGE:-20}
+          echo "LAUF=$LAUF" >> "$GITHUB_ENV"
+          python -m turm_frage lebe --lauf "$LAUF" --zuege "$ZUEGE"
+
+      - name: Ergebnisse ins Repository speichern
+        if: always()
+        run: |
+          python -m turm_frage index
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f frage/runs/
+          git commit -m "Turm-Frage: ${LAUF:-physik}" || { echo "Nichts Neues zu speichern."; exit 0; }
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+
+      - name: Viewer neu veröffentlichen
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --ref "${GITHUB_REF_NAME}"
