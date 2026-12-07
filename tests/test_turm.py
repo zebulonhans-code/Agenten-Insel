@@ -77,6 +77,23 @@ class TestTurm(unittest.TestCase):
         t.beende_moment()
         self.assertTrue(t.gitter_offen)
 
+    def test_zum_hebel_gehen_und_ziehen_in_einem_moment(self):
+        t = Turm()
+        t.kammern["ost"].tuer_offen = True
+        t.beginne_moment(1)
+        erg = t.fuehre_aus("ost", {"befehl": "ziehe_hebel"})
+        self.assertEqual(t.leute["ost"].ort, "absatz")
+        self.assertIn("Hebel", erg)
+        self.assertIn("ost", t._hebel)
+
+    def test_vom_absatz_aus_lesen(self):
+        t = Turm()
+        t.leute["west"].ort = "absatz"
+        tue(t, "ost", "Ich schreibe »Hallo« und schiebe es durch den Schlitz.")
+        erg = t.fuehre_aus("west", {"befehl": "lies"})
+        self.assertEqual(t.leute["west"].ort, "kammer")
+        self.assertIn("Hallo", erg)
+
     def test_speichern_und_laden(self):
         t = Turm()
         tue(t, "ost", "Ich schreibe »x« und schiebe es durch den Schlitz.")
