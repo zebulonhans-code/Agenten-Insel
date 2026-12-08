@@ -304,3 +304,15 @@ hat, die er gar nicht braucht, und sie danach weitergegeben hat.
 
 Wie bei Stille Post wird nichts still ersetzt: Lehnt Claude ab oder antwortet ein Modell dreimal unbrauchbar,
 wird der angefangene Tag verworfen, der Grund im Lauf vermerkt (im Viewer sichtbar) und der Lauf hält an.
+
+## Fünftes Experiment: Turm-Frage
+
+Die beiden Turm-Gefangenen (Claude und DeepSeek) sitzen wieder Wand an Wand und beantworten gemeinsam eine Frage,
+voreingestellt: **„Wie kann die Physik axiomatisiert werden?“** (Hilberts sechstes Problem). Es gibt genau ein
+Manuskript, das durch den Schlitz hin und her wandert: Wer es hat, überarbeitet es und schiebt es mit einem Zettel
+zurück. Jeder Zug ist ein neues Gespräch; erinnern können sie sich nur über ihr eigenes Notizbuch und die Zettel.
+Sie haben alle Freiheiten und hören erst auf, wenn beide nacheinander erklären, dass die Lösung fertig ist –
+spätestens nach der Obergrenze an Zügen pro Start (`zuege` in `frage.toml`, gleicher Lauf-Name = es geht weiter).
+
+* Starten: <https://github.com/zebulonhans-code/Agenten-Insel/actions/workflows/frage.yml>
+* Zuschauen: <https://zebulonhans-code.github.io/Agenten-Insel/frage/>

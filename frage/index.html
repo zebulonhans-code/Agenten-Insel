@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turm-Frage</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Turm-Frage</h1>
+  <label class="steuerung">Lauf <select id="lauf"></select></label>
+  <label class="steuerung">Stand nach Zug <select id="zug"></select></label>
+  <nav class="links"><a href="../turm/">Gefangen im Turm</a> · <a href="../viewer/">Insel</a></nav>
+</header>
+<main>
+  <p id="leer" hidden>Noch kein Lauf vorhanden. Starte einen über GitHub Actions („Turm-Frage starten“).</p>
+  <p id="abbruch" class="warnung" hidden></p>
+  <p id="status" class="erfolg" hidden></p>
+  <section class="box">
+    <h2>Die Frage auf dem Tisch</h2>
+    <p class="frage" id="frage"></p>
+    <p class="hinweis" id="wer"></p>
+  </section>
+  <section class="box">
+    <h2 id="ms-titel">Das gemeinsame Manuskript</h2>
+    <div id="manuskript" class="manuskript"></div>
+  </section>
+  <section class="box">
+    <h2>Durch den Schlitz</h2>
+    <p class="hinweis">Jeder Zug: einer hat das Manuskript, überarbeitet es und schiebt es mit einem Zettel zurück. Zwischen den Zügen erinnern sie sich nur über ihr Notizbuch.</p>
+    <div id="zuege"></div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
