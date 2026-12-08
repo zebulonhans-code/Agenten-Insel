@@ -74,7 +74,10 @@ def gespraech(system: str, cfg: dict) -> Gespraech:
     if cfg.get("anbieter") == "zufall":
         return ZufallGelehrter(system, cfg)
     if cfg.get("anbieter") == "anthropic":
-        return ClaudeStaat(system, cfg)
+        g = ClaudeStaat(system, cfg)
+        # Lange Antworten (hohes max_tokens): ohne eigenen Timeout verlangt das SDK Streaming
+        g.client = g.client.with_options(timeout=float(cfg.get("timeout", 900)))
+        return g
     return neues_gespraech(system, cfg)
 
 
