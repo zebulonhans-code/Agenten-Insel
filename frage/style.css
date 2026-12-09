@@ -116,3 +116,8 @@ main { max-width: 1200px; margin: 0 auto; padding: 14px; display: grid; gap: 14p
 .zug .notiz { font-size: 13px; color: var(--leise); font-style: italic; }
 .zug pre { white-space: pre-wrap; font: 13px/1.5 Georgia, serif; background: #23252f; padding: 8px; border-radius: 6px; }
 .a { --farbe: var(--ost); } .b { --farbe: var(--west); }
+
+.lean { white-space: pre; overflow-x: auto; font: 13px/1.45 ui-monospace, Menlo, monospace; background: #15161c; padding: 10px; border-radius: 6px; max-height: 70vh; }
+.marke { font-size: 12px; padding: 1px 7px; border-radius: 9px; background: #2a2c38; }
+.marke.ja { background: #1b3324; color: var(--gut); }
+.marke.nein { background: #3a1d1a; color: var(--warn); }

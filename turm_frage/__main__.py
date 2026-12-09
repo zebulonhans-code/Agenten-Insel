@@ -25,13 +25,19 @@ def main() -> None:
     s.add_argument("--zuege", type=int, default=None)
     s.add_argument("--config", default=str(WURZEL / "frage.toml"))
     sub.add_parser("index")
+    t = sub.add_parser("pruefe-lean", help="Prüfgerät mit einer guten und drei schlechten Dateien testen")
+    t.add_argument("--projekt", default=str(WURZEL / "lean_pruefer"))
     a = p.parse_args()
     RUNS.mkdir(parents=True, exist_ok=True)
     if a.befehl == "index":
         schreibe_index(RUNS)
         return
+    if a.befehl == "pruefe-lean":
+        from .lean import selbsttest
+        sys.exit(0 if selbsttest(Path(a.projekt)) else 1)
     with open(a.config, "rb") as f:
         config = tomllib.load(f)
+    config.setdefault("lean", {}).setdefault("projekt", str(WURZEL / "lean_pruefer"))
     runde = Gespraechsrunde(RUNS / a.lauf, config)
     fehlend = runde.fehlende_schluessel()
     if fehlend:

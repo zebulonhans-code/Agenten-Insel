@@ -41,13 +41,20 @@ Antworte ausschließlich mit einem JSON-Objekt, ohne weiteren Text:
 - "manuskript": das vollständige überarbeitete Manuskript – oder null, wenn du es unverändert weitergibst
 - "einverstanden": true nur, wenn du das Manuskript so, wie du es weitergibst, für die fertige Lösung hältst. Sobald ihr beide nacheinander einverstanden seid, ohne noch etwas zu ändern, ist eure Arbeit beendet."""
 
+LEAN_SYSTEM = """
+
+Zum Manuskript gehört eine Lean-4-Datei (mit Mathlib), die ebenfalls durch den Schlitz wandert. Nach jedem Zug, in dem sie sich ändert, prüft ein Prüfgerät im Turm die Datei mit Lean und legt das Protokoll dazu. Eure Arbeit darf erst enden, wenn Lean die Datei bestätigt. Bestätigt ist sie nur, wenn sie mit `import Mathlib` beginnt, fehlerfrei übersetzt wird, mindestens einen Satz (theorem) enthält, nirgends sorry oder admit benutzt und keine eigenen axiom-Deklarationen einführt; jeder Satz darf nur von den Standard-Axiomen (propext, Classical.choice, Quot.sound) abhängen. Eigene Annahmen gehören als Strukturen, Klassen oder Voraussetzungen in die Sätze. Schreibt im Manuskript genau, was Lean bestätigt hat und was nicht.
+
+Zusätzlich im JSON:
+- "lean": die vollständige Lean-Datei – oder null, wenn du sie unverändert weitergibst"""
+
 ZUG = """{notizbuch}
 
 {zettel}
 
 {manuskript}
 
-Das Manuskript liegt jetzt vor dir. Du bist dran."""
+{lean}Das Manuskript liegt jetzt vor dir. Du bist dran."""
 
 
 def notizbuch_text(eintraege: list[dict], max_zeichen: int) -> str:
@@ -102,11 +109,20 @@ class Gespraechsrunde:
         self.max_nb = int(self.sim.get("notizbuch_max_zeichen", 6000))
         self.max_ms = int(self.sim.get("manuskript_max_zeichen", 15000))
         self.zettel_sichtbar = int(self.sim.get("zettel_auf_dem_tisch", 8))
+        lean_cfg = config.get("lean", {})
+        self.meta.setdefault("lean", bool(lean_cfg.get("aktiv", False)))
+        self.lean_projekt = Path(lean_cfg.get("projekt", "lean_pruefer"))
+        self.lean_timeout = int(lean_cfg.get("timeout", 900))
+        self.lean_max = int(lean_cfg.get("datei_max_zeichen", 40000))
+        self.lean_pruefer = None   # für Tests austauschbar: Funktion code -> Ergebnis
         self.abbruch: str | None = None
 
     def speichern(self) -> None:
         self.meta["zuege"] = len(self.zuege)
         self.meta["manuskript"] = self.manuskript
+        if self.meta.get("lean"):
+            self.meta["lean_datei"] = self.lean_datei
+            self.meta["lean_bestaetigt"] = bool((self.lean_pruefung or {}).get("ok"))
         for name, daten in (("meta.json", self.meta), ("zuege.json", self.zuege)):
             (self.ordner / name).write_text(json.dumps(daten, ensure_ascii=False, indent=1), encoding="utf-8")
 
@@ -116,6 +132,42 @@ class Gespraechsrunde:
             if z.get("manuskript"):
                 return z["manuskript"]
         return ""
+
+    @property
+    def lean_datei(self) -> str:
+        for z in reversed(self.zuege):
+            if z.get("lean"):
+                return z["lean"]
+        return ""
+
+    @property
+    def lean_pruefung(self) -> dict | None:
+        """Ergebnis der Prüfung des aktuellen Stands der Lean-Datei."""
+        for z in reversed(self.zuege):
+            if z.get("lean_pruefung"):
+                return z["lean_pruefung"]
+        return None
+
+    def _pruefe_lean(self, code: str) -> dict:
+        if self.lean_pruefer:
+            return self.lean_pruefer(code)
+        from .lean import pruefe
+        return pruefe(code, self.lean_projekt, self.lean_timeout)
+
+    def _lean_text(self) -> str:
+        if not self.meta.get("lean"):
+            return ""
+        code = self.lean_datei
+        if not code:
+            return "Die Lean-Datei ist noch leer.\n\n"
+        p = self.lean_pruefung or {}
+        if p.get("ok"):
+            urteil = "Lean hat diesen Stand BESTÄTIGT. Geprüfte Sätze: " + ", ".join(p.get("saetze", []))
+        else:
+            urteil = "Lean hat diesen Stand NICHT bestätigt. Gründe: " + "; ".join(p.get("gruende", []) or ["unbekannt"])
+            if p.get("ausgabe"):
+                urteil += "\nProtokoll des Prüfgeräts (Ende):\n" + p["ausgabe"][-3500:]
+        return "Die Lean-Datei lautet derzeit:\n<<<\n" + code + "\n>>>\n\n" + urteil + "\n\n"
 
     def fehlende_schluessel(self) -> list[str]:
         return [a["name"] for a in self.meta["agenten"] if a.get("api_key_env") and not os.environ.get(a["api_key_env"])]
@@ -136,7 +188,7 @@ class Gespraechsrunde:
         if self.zuege and self.zuege[-1].get("einverstanden"):
             ms_text += "\n\nAuf dem letzten Zettel hat die andere Person vermerkt, dass sie mit diesem Stand einverstanden ist."
         return f"(Zug {nr})\n\n" + ZUG.format(notizbuch=notizbuch_text(eigene, self.max_nb), zettel=zettel_text,
-                                                manuskript=ms_text)
+                                                manuskript=ms_text, lean=self._lean_text())
 
     def _frage(self, cfg: dict, system: str, text: str) -> tuple[dict, str | None]:
         letzter = None
@@ -163,7 +215,7 @@ class Gespraechsrunde:
         nr = len(self.zuege) + 1
         idx = (nr - 1) % len(self.meta["agenten"])
         cfg = {**self.meta["agenten"][idx], "seed": f"{nr}"}
-        system = SYSTEM.format(frage=self.meta["frage"])
+        system = SYSTEM.format(frage=self.meta["frage"]) + (LEAN_SYSTEM if self.meta.get("lean") else "")
         a, fehler = self._frage(cfg, system, self._text_fuer(idx))
         if fehler:
             self.abbruch = f"Zug {nr} ({cfg['name']}): {fehler}"
@@ -179,16 +231,30 @@ class Gespraechsrunde:
         if ms == self.manuskript:
             ms = None
         einverstanden = a.get("einverstanden") is True
+        lean = a.get("lean") if self.meta.get("lean") else None
+        lean = lean.strip() if isinstance(lean, str) and lean.strip() and lean.strip().lower() != "null" else None
+        if lean and len(lean) > self.lean_max:
+            lean = lean[: self.lean_max]
+        if lean == self.lean_datei:
+            lean = None
+        pruefung = None
+        if self.meta.get("lean") and (lean or (self.lean_datei and not self.lean_pruefung)):
+            pruefung = self._pruefe_lean(lean or self.lean_datei)
+            print(f"  Lean: {'bestätigt' if pruefung['ok'] else 'nicht bestätigt – ' + '; '.join(pruefung['gruende'])}"
+                  f" ({pruefung.get('dauer', 0)} s)", flush=True)
         self.zuege.append({
             "zug": nr, "agent": idx, "name": cfg["name"], "modell": cfg.get("modell", cfg.get("anbieter")),
             "notiz": a.get("notiz") if isinstance(a.get("notiz"), str) else None,
             "zettel": a.get("zettel") if isinstance(a.get("zettel"), str) else None,
             "manuskript": ms, "gekuerzt": gekuerzt, "einverstanden": einverstanden,
+            "lean": lean, "lean_pruefung": pruefung,
             "denken": a.get("_denken"), "zeit": time.strftime("%Y-%m-%d %H:%M:%S"),
         })
         # Fertig: zwei Züge hintereinander einverstanden, und der zweite hat nichts mehr geändert
-        if einverstanden and ms is None and len(self.zuege) >= 2 and self.zuege[-2]["einverstanden"]:
-            self.meta["fertig"] = True
+        # Mit Lean zusätzlich: nichts an der Lean-Datei geändert und der aktuelle Stand ist bestätigt
+        if einverstanden and ms is None and lean is None and len(self.zuege) >= 2 and self.zuege[-2]["einverstanden"]:
+            if not self.meta.get("lean") or (self.lean_pruefung or {}).get("ok"):
+                self.meta["fertig"] = True
         self.meta.pop("abbruch", None)
         self.speichern()
         print(f"Zug {nr} ({cfg['name']}): Manuskript {'neu, ' + str(len(ms)) + ' Zeichen' if ms else 'unverändert'}"

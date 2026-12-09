@@ -6,3 +6,6 @@ __pycache__/
 runs/*
 !runs/demo/
 !runs/index.json
+
+# Lean-Projekt des Prüfgeräts (wird im Workflow erzeugt)
+lean_pruefer/

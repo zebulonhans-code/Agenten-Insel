@@ -63,6 +63,32 @@ class TestFrage(unittest.TestCase):
             r2 = sim.Gespraechsrunde(Path(d) / "p", self.config())
             self.assertEqual(r2.manuskript, "zwei")
 
+    def test_lean_muss_bestaetigen(self):
+        Fest.antworten = [
+            {"notiz": "", "zettel": "a", "manuskript": "M", "lean": "import Mathlib\ntheorem t : 1 = 1 := rfl", "einverstanden": True},
+            {"notiz": "", "zettel": "b", "manuskript": None, "lean": None, "einverstanden": True},   # Lean sagt nein
+            {"notiz": "", "zettel": "c", "manuskript": None, "lean": "import Mathlib\ntheorem t : 2 = 2 := rfl", "einverstanden": True},
+            {"notiz": "", "zettel": "d", "manuskript": None, "lean": None, "einverstanden": True},
+        ]
+        geprueft = []
+
+        def pruefer(code):
+            geprueft.append(code)
+            return {"ok": "2 = 2" in code, "gruende": [] if "2 = 2" in code else ["Lean meldet Fehler"],
+                    "ausgabe": "Gemeinsam.lean:2:0: error: x", "saetze": ["t"]}
+        cfg = {**self.config(), "lean": {"aktiv": True}}
+        with tempfile.TemporaryDirectory() as d:
+            r = sim.Gespraechsrunde(Path(d) / "p", cfg)
+            r.lean_pruefer = pruefer
+            r.lebe(10)
+            self.assertTrue(r.meta["fertig"])
+            self.assertEqual(len(r.zuege), 4)
+            self.assertEqual(len(geprueft), 2)
+            self.assertTrue(r.meta["lean_bestaetigt"])
+            self.assertIn("NICHT bestätigt", Fest.gesehen[1])
+            self.assertIn("error: x", Fest.gesehen[1])
+            self.assertIn("BESTÄTIGT", Fest.gesehen[3])
+
     def test_zufall_laeuft(self):
         sim.gespraech = self.alt
         cfg = {"frage": {"text": "Wie?"}, "agent": [{"name": "A", "anbieter": "zufall"}, {"name": "B", "anbieter": "zufall"}]}
@@ -74,3 +100,23 @@ class TestFrage(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestPruefgeraet(unittest.TestCase):
+    def test_saetze_mit_namespace(self):
+        from turm_frage.lean import saetze
+        code = "import Mathlib\nnamespace A\ntheorem x : True := trivial\nsection\nlemma y : True := trivial\nend\nend A\ntheorem z : True := trivial\n-- theorem kommentar : True\n"
+        self.assertEqual(saetze(code), ["A.x", "A.y", "z"])
+
+    def test_vorpruefung(self):
+        from turm_frage.lean import GUT, SCHLECHT, vorpruefung
+        self.assertEqual(vorpruefung(GUT), [])
+        self.assertIn("benutzt sorry", vorpruefung(SCHLECHT["sorry"]))
+        self.assertIn("führt ein eigenes axiom ein", vorpruefung(SCHLECHT["axiom"]))
+        self.assertTrue(vorpruefung("theorem t : True := trivial"))   # ohne import Mathlib
+
+    def test_axiome_lesen(self):
+        from turm_frage.lean import axiome_aus_ausgabe
+        a = axiome_aus_ausgabe("'P.t' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P.u' does not depend on any axioms")
+        self.assertEqual(a["P.t"], {"propext", "Classical.choice", "Quot.sound"})
+        self.assertEqual(a["P.u"], set())

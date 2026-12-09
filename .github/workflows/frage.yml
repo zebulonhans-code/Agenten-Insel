@@ -12,7 +12,7 @@ on:
         default: "40"
       lauf:
         description: "Name des Laufs (gleicher Name = es geht weiter)"
-        default: "physik"
+        default: "physik-lean"
 
 permissions:
   contents: write
@@ -36,6 +36,17 @@ jobs:
       - name: Abhängigkeiten installieren
         run: pip install -r requirements.txt
 
+      - name: Lean und Mathlib installieren
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          export PATH="$HOME/.elan/bin:$PATH"
+          lake +leanprover-community/mathlib4:lean-toolchain new lean_pruefer math
+          cd lean_pruefer && lake exe cache get
+
+      - name: Prüfgerät testen (erkennt es gute und schlechte Lean-Dateien?)
+        run: python -m turm_frage pruefe-lean
+
       - name: Gemeinsam nachdenken
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -47,7 +58,7 @@ jobs:
           ZUEGE=$(printf '%s' "$ZUEGE_EINGABE" | tr -cd '0-9')
           LAUF=${LAUF:-physik}; ZUEGE=${ZUEGE:-20}
           echo "LAUF=$LAUF" >> "$GITHUB_ENV"
-          python -m turm_frage lebe --lauf "$LAUF" --zuege "$ZUEGE"
+          python -u -m turm_frage lebe --lauf "$LAUF" --zuege "$ZUEGE"
 
       - name: Ergebnisse ins Repository speichern
         if: always()

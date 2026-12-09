@@ -316,3 +316,10 @@ spätestens nach der Obergrenze an Zügen pro Start (`zuege` in `frage.toml`, gl
 
 * Starten: <https://github.com/zebulonhans-code/Agenten-Insel/actions/workflows/frage.yml>
 * Zuschauen: <https://zebulonhans-code.github.io/Agenten-Insel/frage/>
+
+**Mit Lean:** In `frage.toml` ist `[lean] aktiv = true` gesetzt. Dann gehört zum Manuskript eine Lean-4-Datei
+(mit Mathlib), die nach jeder Änderung geprüft wird; das Protokoll liegt beim nächsten Zug auf dem Tisch.
+Fertig ist die Arbeit erst, wenn beide einverstanden sind **und** Lean den Stand bestätigt: fehlerfrei,
+kein `sorry`/`admit`, keine eigenen `axiom`-Deklarationen, jeder Satz nur mit den Standard-Axiomen
+(`propext`, `Classical.choice`, `Quot.sound`). Lean bestätigt damit, dass die Sätze aus den gewählten
+Definitionen folgen – nicht, dass diese die Natur richtig beschreiben.
