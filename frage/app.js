@@ -27,7 +27,7 @@ async function lade(lauf) {
   $("#abbruch").hidden = !meta.abbruch;
   if (meta.abbruch) $("#abbruch").textContent = "Der letzte Start wurde angehalten: " + meta.abbruch;
   $("#status").hidden = !meta.fertig;
-  if (meta.fertig) $("#status").textContent = `Beide sind einverstanden – die Antwort steht (nach ${zuege.length} Zügen).`;
+  if (meta.fertig) $("#status").textContent = `Beide sind einverstanden${meta.lean ? " und Lean hat die Datei bestätigt" : ""} – fertig nach ${zuege.length} Zügen.`;
   const sel = $("#zug");
   sel.replaceChildren();
   for (const z of zuege) sel.append(el("option", { value: z.zug }, `${z.zug} (${z.name})`));
@@ -37,8 +37,22 @@ async function lade(lauf) {
 }
 
 function zeigeManuskript(bis) {
-  let ms = "";
-  for (const z of daten.zuege) if (z.zug <= bis && z.manuskript) ms = z.manuskript;
+  let ms = "", lean = "", pruefung = null;
+  for (const z of daten.zuege) {
+    if (z.zug > bis) continue;
+    if (z.manuskript) ms = z.manuskript;
+    if (z.lean) lean = z.lean;
+    if (z.lean_pruefung) pruefung = z.lean_pruefung;
+  }
+  $("#lean-box").hidden = !daten.meta.lean;
+  if (daten.meta.lean) {
+    $("#lean").textContent = lean || "(noch leer)";
+    const u = $("#lean-urteil");
+    u.className = "marke " + (pruefung ? (pruefung.ok ? "ja" : "nein") : "");
+    u.textContent = !pruefung ? "noch nicht geprüft" : pruefung.ok ? "von Lean bestätigt" : "nicht bestätigt";
+    $("#lean-gruende").textContent = pruefung ? (pruefung.ok ? "Geprüfte Sätze: " + (pruefung.saetze || []).join(", ")
+      : "Gründe: " + (pruefung.gruende || []).join("; ")) : "";
+  }
   const box = $("#manuskript");
   box.classList.toggle("leer", !ms);
   box.textContent = ms || "(noch leer)";
@@ -54,11 +68,19 @@ function zeigeZuege() {
     k.append(el("span", { class: "name" }, `Zug ${z.zug} · ${z.name}`),
       el("span", { class: "marke" }, z.manuskript ? `Manuskript überarbeitet (${z.manuskript.length} Zeichen)` : "Manuskript unverändert"));
     if (z.einverstanden) k.append(el("span", { class: "marke ja" }, "einverstanden"));
+    if (z.lean_pruefung) k.append(el("span", { class: "marke " + (z.lean_pruefung.ok ? "ja" : "nein") },
+      z.lean_pruefung.ok ? "Lean ✓" : "Lean ✗ " + (z.lean_pruefung.gruende || []).join("; ")));
     d.append(k);
     if (z.zettel) d.append(el("div", { class: "zettel-text" }, "✉ »" + z.zettel + "«"));
     if (z.notiz) d.append(el("div", { class: "notiz" }, "Notizbuch: " + z.notiz));
     if (z.manuskript) {
       const det = el("details"); det.append(el("summary", {}, "Manuskript nach diesem Zug"), el("pre", {}, z.manuskript)); d.append(det);
+    }
+    if (z.lean) {
+      const det = el("details"); det.append(el("summary", {}, "Lean-Datei nach diesem Zug"), el("pre", { class: "lean" }, z.lean)); d.append(det);
+    }
+    if (z.lean_pruefung && z.lean_pruefung.ausgabe && !z.lean_pruefung.ok) {
+      const det = el("details"); det.append(el("summary", {}, "Protokoll des Prüfgeräts"), el("pre", { class: "lean" }, z.lean_pruefung.ausgabe)); d.append(det);
     }
     if (z.denken) {
       const det = el("details"); det.append(el("summary", {}, "Gedanken (Zusammenfassung des Modells)"), el("pre", {}, z.denken)); d.append(det);

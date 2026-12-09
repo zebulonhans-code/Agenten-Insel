@@ -28,3 +28,11 @@ modell = "deepseek-flash"      # dieselben Modelle wie im Turm; stärker: "deeps
 base_url = "https://api.deepseek.com"
 api_key_env = "DEEPSEEK_API_KEY"
 timeout = 600
+
+# Lean-Prüfung: Zum Manuskript gehört eine Lean-4-Datei (mit Mathlib). Fertig ist die Arbeit erst,
+# wenn beide einverstanden sind UND Lean den aktuellen Stand bestätigt (fehlerfrei, kein sorry,
+# keine eigenen axiom-Deklarationen, nur Standard-Axiome). Der Workflow installiert Lean und Mathlib.
+[lean]
+aktiv = true
+timeout = 900               # Sekunden pro Prüfung
+datei_max_zeichen = 40000
